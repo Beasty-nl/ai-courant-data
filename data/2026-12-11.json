@@ -6,7 +6,7 @@
   "2026-12-10",
   "2026-12-11"
  ],
- "sourceDoc": "AI-briefing 2026-12-11 + Tips voor de courant + vaste bronnen",
+ "sourceDoc": "AI-briefing 2026-12-11 (incl. aanvulling OpenAI) + Tips voor de courant + vaste bronnen",
  "lead": {
   "section": "rules",
   "impact": "high",
@@ -135,6 +135,33 @@
     }
    ],
    "date": "2026-12-10"
+  },
+  {
+   "section": "models",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Tools · OpenAI",
+    "en": "Tools · OpenAI"
+   },
+   "title": {
+    "nl": "OpenAI zet vandaag custom GPT's uit",
+    "en": "OpenAI switches off custom GPTs today"
+   },
+   "text": {
+    "nl": "Volgens het helpcentrum van OpenAI stoppen custom GPT's op 11 december met werken; nieuwe GPT's maken kon al sinds eind september niet meer. Plugins nemen hun plaats in. Bij het overzetten wordt de instructie van een GPT een 'skill' in een plugin en gaan gekoppelde apps mee; referentiebestanden en sjablonen moet je daarna nalopen. Eigen koppelingen met andere systemen (custom actions) gaan niet mee en moeten opnieuw worden gebouwd met een connector of eigen MCP-server. Eerdere gesprekken, gespreksstarters en het gekozen model worden mogelijk niet overgezet.",
+    "en": "According to OpenAI's help centre, custom GPTs stop working on 11 December; creating new GPTs has not been possible since late September. Plugins take their place. When migrating, a GPT's instructions become a 'skill' in a plugin and connected apps come along; reference files and templates should be checked afterwards. Custom actions linking to other systems do not carry over and must be rebuilt with a connector or a custom MCP server. Previous chats, conversation starters and the selected model may not transfer."
+   },
+   "status": {
+    "nl": "Uitfasering volgens OpenAI's helpcentrum; de genoemde data gelden voor Enterprise, andere abonnementen volgen een vergelijkbare tijdlijn",
+    "en": "Retirement per OpenAI's help centre; the dates given apply to Enterprise, other plans follow a similar timeline"
+   },
+   "sources": [
+    {
+     "name": "OpenAI Help Center",
+     "url": "https://help.openai.com/nl-nl/articles/20001519-custom-gpt-retirement-and-migration-faq"
+    }
+   ],
+   "date": "2026-12-11"
   },
   {
    "section": "security",
@@ -465,7 +492,7 @@
   ]
  },
  "linkedin": {
-  "nl": "De Tweede Kamer stemt in met geld voor een Nederlands AI-veiligheidsinstituut: oplopend tot 8 miljoen euro per jaar om de nieuwste AI-modellen te stresstesten.\n\nOok in De AI Courant van vandaag:\n• Britse rechter: een AI-model is geen kopie van de foto's waarop het is getraind\n• Kaspersky: drie keer zoveel aanvallen via nep-AI-tools\n• Anthropic stelt training van zijn volgende topmodel uit tot januari\n• Nieuw: de AI-Benchmark-pagina, met wie er bovenaan staat op drie ranglijsten: https://www.ai-courant.nl/benchmarks.php?utm_source=linkedin\n\nHet laatste AI-nieuws lees je dagelijks op De AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-11&utm_source=linkedin\n\n#AI #AIVeiligheid #Auteursrecht",
-  "en": "The Dutch parliament backs funding for a national AI safety institute: rising to 8 million euros a year to stress-test the latest AI models.\n\nAlso in today's AI Courant:\n• UK court: an AI model is not a copy of the photos it was trained on\n• Kaspersky: three times as many attacks via fake AI tools\n• Anthropic delays training its next frontier model until January\n• New: the AI Benchmark page, showing who is on top across three leaderboards: https://www.ai-courant.nl/benchmarks.php?lang=en&utm_source=linkedin\n\nRead the latest AI news every day in The AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-11&lang=en&utm_source=linkedin\n\n#AI #AISafety #Copyright"
+  "nl": "De Tweede Kamer stemt in met geld voor een Nederlands AI-veiligheidsinstituut: oplopend tot 8 miljoen euro per jaar om de nieuwste AI-modellen te stresstesten.\n\nOok in De AI Courant van vandaag:\n• Britse rechter: een AI-model is geen kopie van de foto's waarop het is getraind\n• OpenAI zet vandaag custom GPT's uit\n• Kaspersky: drie keer zoveel aanvallen via nep-AI-tools\n• Nieuw: de AI-Benchmark-pagina, met wie er bovenaan staat op drie ranglijsten: https://www.ai-courant.nl/benchmarks.php?utm_source=linkedin\n\nHet laatste AI-nieuws lees je dagelijks op De AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-11&utm_source=linkedin\n\n#AI #AIVeiligheid #Auteursrecht",
+  "en": "The Dutch parliament backs funding for a national AI safety institute: rising to 8 million euros a year to stress-test the latest AI models.\n\nAlso in today's AI Courant:\n• UK court: an AI model is not a copy of the photos it was trained on\n• OpenAI switches off custom GPTs today\n• Kaspersky: three times as many attacks via fake AI tools\n• New: the AI Benchmark page, showing who is on top across three leaderboards: https://www.ai-courant.nl/benchmarks.php?lang=en&utm_source=linkedin\n\nRead the latest AI news every day in The AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-11&lang=en&utm_source=linkedin\n\n#AI #AISafety #Copyright"
  }
 }
