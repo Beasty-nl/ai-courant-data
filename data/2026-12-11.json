@@ -1,0 +1,471 @@
+{
+ "format": 1,
+ "date": "2026-12-11",
+ "number": 3,
+ "covers": [
+  "2026-12-10",
+  "2026-12-11"
+ ],
+ "sourceDoc": "AI-briefing 2026-12-11 + Tips voor de courant + vaste bronnen",
+ "lead": {
+  "section": "rules",
+  "impact": "high",
+  "breaking": false,
+  "kicker": {
+   "nl": "Hoofdartikel · Nederland",
+   "en": "Lead story · Netherlands"
+  },
+  "title": {
+   "nl": "Tweede Kamer stemt in met geld voor Nederlands AI-veiligheidsinstituut",
+   "en": "Dutch parliament backs funding for a national AI safety institute"
+  },
+  "dek": {
+   "nl": "Een amendement van Volt en PRO is aangenomen: er komt geld voor een onafhankelijk instituut dat de nieuwste AI-modellen moet stresstesten, oplopend tot 8 miljoen euro per jaar.",
+   "en": "An amendment by Volt and PRO has passed: money is set aside for an independent institute to stress-test the latest AI models, rising to 8 million euros a year."
+  },
+  "status": {
+   "nl": "Amendement aangenomen door de Tweede Kamer op 10 december; de Eerste Kamer moet de begroting nog behandelen en het instituut moet nog worden opgezet",
+   "en": "Amendment adopted by the House of Representatives on 10 December; the Senate still has to approve the budget and the institute has yet to be set up"
+  },
+  "illustration": {
+   "icon": "shield",
+   "big": {
+    "nl": "€8 mln",
+    "en": "€8m"
+   },
+   "small": {
+    "nl": "per jaar vanaf 2030 voor een AI-veiligheidsinstituut",
+    "en": "a year from 2030 for an AI safety institute"
+   }
+  },
+  "body": {
+   "nl": [
+    "De Tweede Kamer heeft donderdag bij de stemmingen over de begroting van Economische Zaken een amendement van Laurens Dassen (Volt) en Jesse Klaver aangenomen dat het extra AI-geld anders verdeelt. Het kabinet had dat geld vorige maand toegezegd in de onderhandelingen over het belastingplan. Het bedrag loopt op van ongeveer 3 miljoen euro volgend jaar tot 10 miljoen euro per jaar vanaf 2030.",
+    "Daarvan gaat 8 miljoen euro per jaar naar een onafhankelijk AI-veiligheidsinstituut. Onderzoekers moeten daar digitale systemen in een gecontroleerde omgeving testen met de nieuwste AI-modellen en hun bevindingen in gewone taal delen met bedrijven, overheid en publiek. Verder gaat 1 miljoen euro naar een AI-adviseur voor het kabinet en 1 miljoen naar onderzoek en het aantrekken van talent. In ruil steunen Volt en PRO de begrotingen, tenzij er nog iets wezenlijks verandert."
+   ],
+   "en": [
+    "On Thursday, in the votes on the Economic Affairs budget, the Dutch House of Representatives adopted an amendment by Laurens Dassen (Volt) and Jesse Klaver that redistributes the extra AI money. The cabinet had promised that money last month during negotiations on the tax plan. The amount rises from about 3 million euros next year to 10 million euros a year from 2030.",
+    "Of that, 8 million euros a year goes to an independent AI safety institute. Researchers there are to test digital systems in a controlled environment using the latest AI models and share their findings in plain language with businesses, government and the public. A further 1 million euros goes to an AI adviser for the cabinet and 1 million to research and attracting talent. In return, Volt and PRO will support the budgets unless something significant changes."
+   ]
+  },
+  "why": {
+   "nl": "Nederland krijgt zo een eigen plek om de risico's van nieuwe AI-modellen te onderzoeken, zoals het VK, Frankrijk en Duitsland al hebben. Het instituut wordt geen toezichthouder: wie in Nederland toezicht houdt op de AI Act, moet nog in een aparte wet worden geregeld.",
+   "en": "This gives the Netherlands its own place to study the risks of new AI models, as the UK, France and Germany already have. The institute will not be a regulator: who supervises the AI Act in the Netherlands still has to be settled in a separate law."
+  },
+  "sources": [
+   {
+    "name": "Tweede Kamer (stemmingsuitslag)",
+    "url": "https://www.tweedekamer.nl/kamerstukken/stemmingsuitslagen/detail?did=2026P20784&id=2026P20784"
+   },
+   {
+    "name": "ANP via Nieuws.nl",
+    "url": "https://nieuws.nl/politiek/volt-en-pro-verdelen-miljoenen-voor-ai-8-miljoen-voor-instituut-b4VUf5"
+   }
+  ],
+  "date": "2026-12-10"
+ },
+ "europe": {
+  "kicker": {
+   "nl": "Europa · AI Act",
+   "en": "Europe · AI Act"
+  },
+  "title": {
+   "nl": "Trainingsdata en auteursrecht: in de EU ligt de plicht bij de modelmaker",
+   "en": "Training data and copyright: in the EU the duty lies with the model maker"
+  },
+  "text": {
+   "nl": "Waar de Britse rechter de bal bij de wetgever legt, heeft de EU al regels. Sinds 2 augustus 2025 moeten aanbieders van algemene AI-modellen een beleid hebben om het auteursrecht na te leven, inclusief het respecteren van opt-outs van rechthebbenden, en een openbare samenvatting publiceren van de inhoud waarmee ze trainden (AI Act, artikel 53, lid 1, onder c en d). In de afgelopen 48 uur kwam er geen nieuw besluit of richtsnoer van de Europese Commissie bij.",
+   "en": "Where the UK court hands the ball to lawmakers, the EU already has rules. Since 2 August 2025, providers of general-purpose AI models must have a policy to comply with copyright law, including respecting opt-outs by rights holders, and publish a summary of the content they trained on (AI Act, Article 53(1)(c) and (d)). No new decision or guideline from the European Commission appeared in the past 48 hours."
+  },
+  "sources": [
+   {
+    "name": "AI Act, artikel 53",
+    "url": "https://artificialintelligenceact.eu/article/53/"
+   },
+   {
+    "name": "AI Act (EUR-Lex)",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+   }
+  ]
+ },
+ "figure": {
+  "value": {
+   "nl": "3×",
+   "en": "3×"
+  },
+  "text": {
+   "nl": "Zoveel vaker kwamen aanvallen voor met malware en ongewenste software vermomd als populaire AI-tools dan in 2025, meldt Kaspersky in zijn jaarcijfers (november 2025 tot en met oktober 2026).",
+   "en": "That is how much more often attacks used malware and unwanted software disguised as popular AI tools than in 2025, Kaspersky reports in its annual figures (November 2025 to October 2026)."
+  },
+  "sources": [
+   {
+    "name": "Kaspersky",
+    "url": "https://www.kaspersky.com/about/press-releases/kaspersky-numbers-of-the-year-2026-522000-malicious-files-blocked-daily-and-a-threefold-increase-in-attacks-by-fake-ai-tools"
+   }
+  ]
+ },
+ "items": [
+  {
+   "section": "rules",
+   "impact": "high",
+   "kicker": {
+    "nl": "Auteursrecht · VK",
+    "en": "Copyright · UK"
+   },
+   "title": {
+    "nl": "Britse rechter: AI-model is geen kopie van de foto's waarop het is getraind",
+    "en": "UK court: an AI model is not a copy of the photos it was trained on"
+   },
+   "text": {
+    "nl": "Het Britse Court of Appeal heeft het hoger beroep van fotobureau Getty Images tegen Stability AI, de maker van Stable Diffusion, unaniem afgewezen. Volgens de rechters is een model alleen een inbreukmakende kopie als het de werken zelf opslaat, en dat doen de modelgewichten niet. Ook gelden de gebruikte wetsbepalingen volgens het hof alleen voor tastbare zaken, niet voor een download. De training zelf vond buiten het VK plaats en lag niet voor. Een beperkt merkenrechtelijk punt over watermerken bleef in Getty's voordeel.",
+    "en": "The UK Court of Appeal unanimously dismissed photo agency Getty Images' appeal against Stability AI, maker of Stable Diffusion. According to the judges, a model is only an infringing copy if it stores the works themselves, and the model weights do not. The court also held that the provisions relied on apply only to tangible articles, not to a download. The training itself took place outside the UK and was not at issue. A limited trademark point about watermarks stayed in Getty's favour."
+   },
+   "status": {
+    "nl": "Uitspraak van het Court of Appeal op 10 december 2026",
+    "en": "Court of Appeal judgment of 10 December 2026"
+   },
+   "sources": [
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/getty-images-loses-uk-copyright-appeal-over-model-weights/"
+    },
+    {
+     "name": "Crypto Briefing (op basis van Reuters)",
+     "url": "https://cryptobriefing.com/getty-images-loses-uk-appeal-stability-ai/"
+    }
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "section": "security",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Beveiliging",
+    "en": "Security"
+   },
+   "title": {
+    "nl": "Kaspersky: drie keer zoveel aanvallen via nep-AI-tools",
+    "en": "Kaspersky: three times as many attacks via fake AI tools"
+   },
+   "text": {
+    "nl": "In zijn jaarcijfers meldt Kaspersky dat aanvallen met malware vermomd als populaire AI-tools verdrievoudigden ten opzichte van 2025. Het bedrijf vond gemiddeld 522.000 nieuwe kwaadaardige bestanden per dag, 4,4 procent meer dan een jaar eerder. Het aantal gedetecteerde exploits steeg wereldwijd met 15 procent. Wie AI-tools wil gebruiken, haalt ze dus het best alleen van de officiële website of uit de app store.",
+    "en": "In its annual figures, Kaspersky reports that attacks using malware disguised as popular AI tools tripled compared with 2025. The company found an average of 522,000 new malicious files a day, 4.4 percent more than a year earlier. Detected exploits rose 15 percent worldwide. Anyone wanting to use AI tools is best off getting them only from the official website or app store."
+   },
+   "status": {
+    "nl": "Cijfers van Kaspersky op basis van eigen meetgegevens; niet onafhankelijk bevestigd",
+    "en": "Kaspersky figures based on its own telemetry; not independently confirmed"
+   },
+   "sources": [
+    {
+     "name": "Kaspersky",
+     "url": "https://www.kaspersky.com/about/press-releases/kaspersky-numbers-of-the-year-2026-522000-malicious-files-blocked-daily-and-a-threefold-increase-in-attacks-by-fake-ai-tools"
+    }
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "section": "research",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Veiligheid · Anthropic",
+    "en": "Safety · Anthropic"
+   },
+   "title": {
+    "nl": "Anthropic stelt training van volgend topmodel uit tot januari",
+    "en": "Anthropic delays training its next frontier model until January"
+   },
+   "text": {
+    "nl": "Anthropic heeft zijn risicorapport van augustus bijgewerkt. Het risico dat een model zich anders gedraagt dan bedoeld noemt het bedrijf nog steeds laag, maar wel hoger dan in augustus, vooral omdat het nieuwste model veel krachtiger is. Het risico rond geautomatiseerd AI-onderzoek ging van laag naar onzeker, onder meer door zorgen over diefstal van modelgewichten. Anthropic begint daarom pas in januari met het voortrainen van zijn volgende topmodel en test een wachttijd van 14 dagen voordat nieuwe modellen voor eigen onderzoek worden ingezet.",
+    "en": "Anthropic has updated its August risk report. It still rates the risk of a model behaving other than intended as low, but higher than in August, mainly because its newest model is much more capable. The risk around automated AI research moved from low to uncertain, partly due to concerns about theft of model weights. Anthropic is therefore delaying pretraining of its next frontier model until January and is testing a 14-day waiting period before new models are used for its own research."
+   },
+   "status": {
+    "nl": "Eigen beoordeling van Anthropic",
+    "en": "Anthropic's own assessment"
+   },
+   "sources": [
+    {
+     "name": "Anthropic",
+     "url": "https://www.anthropic.com/news/risk-report-updates"
+    }
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "section": "business",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Subsidie · Nederland",
+    "en": "Funding · Netherlands"
+   },
+   "title": {
+    "nl": "KIEM AI 2027: tot 40.000 euro voor AI-proeven met het mkb",
+    "en": "KIEM AI 2027: up to 40,000 euros for AI trials with small businesses"
+   },
+   "text": {
+    "nl": "Regieorgaan SIA heeft met Digital Holland de subsidieronde KIEM AI 2027 geopend. Hogescholen en andere kennisinstellingen kunnen tot 40.000 euro aanvragen voor praktijkonderzoek naar bestaande AI-toepassingen op de werkvloer. Er zijn minstens twee praktijkpartners nodig, waaronder minstens één Nederlands mkb-bedrijf; samen dragen zij minstens 25 procent bij, in geld of uren. Het budget is 1,8 miljoen euro, genoeg voor ongeveer 50 projecten; indienen kan tot 23 maart en 14 september 2027.",
+    "en": "The Dutch funding body Regieorgaan SIA and Digital Holland have opened the KIEM AI 2027 round. Universities of applied sciences and other research institutions can apply for up to 40,000 euros for practical research into existing AI applications in the workplace. At least two practice partners are required, including at least one Dutch SME; together they contribute at least 25 percent, in cash or hours. The budget is 1.8 million euros, enough for about 50 projects; deadlines are 23 March and 14 September 2027."
+   },
+   "status": {
+    "nl": "Regeling open sinds 8 december 2026",
+    "en": "Scheme open since 8 December 2026"
+   },
+   "sources": [
+    {
+     "name": "Regieorgaan SIA",
+     "url": "https://regieorgaan-sia.nl/calls/kiem-ai-2027"
+    }
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "section": "models",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Spraak · Google",
+    "en": "Speech · Google"
+   },
+   "title": {
+    "nl": "Google brengt eigen modellen voor spraak naar tekst uit",
+    "en": "Google releases its own speech-to-text models"
+   },
+   "text": {
+    "nl": "Gemini Transcribe 1 schrijft opnames tot 8 uur uit in 93 talen en houdt tot 8 sprekers uit elkaar; Transcribe Live 1 doet dat realtime, ook voor telefoongesprekken, in 88 talen. Beide kunnen een eigen woordenlijst van maximaal 1.000 termen gebruiken. Ze zitten nu in de Gemini-app en de automatische ondertiteling van YouTube, en zijn voor ontwikkelaars beschikbaar via de Gemini API en AI Studio.",
+    "en": "Gemini Transcribe 1 transcribes recordings up to 8 hours long in 93 languages and separates up to 8 speakers; Transcribe Live 1 does so in real time, including phone calls, in 88 languages. Both can use a custom vocabulary of up to 1,000 terms. They are now in the Gemini app and YouTube's automatic captions, and available to developers via the Gemini API and AI Studio."
+   },
+   "status": {
+    "nl": "Beschikbaar; uitrol naar Chrome en Antigravity loopt nog",
+    "en": "Available; rollout to Chrome and Antigravity still in progress"
+   },
+   "sources": [
+    {
+     "name": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    }
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "section": "models",
+   "impact": "low",
+   "kicker": {
+    "nl": "Nieuw op De AI Courant",
+    "en": "New on The AI Courant"
+   },
+   "title": {
+    "nl": "Nieuwe pagina AI-Benchmark: wie staat er bovenaan?",
+    "en": "New AI Benchmark page: who is on top?"
+   },
+   "text": {
+    "nl": "De AI Courant heeft een pagina die bijhoudt hoe AI-modellen scoren op drie onafhankelijke ranglijsten: Artificial Analysis, Arena en Epoch AI. Je ziet een koersbord met de 15 hoogst scorende modellen en hun weekverandering, een grafiek van prijs tegen score, de Arena-scores per maker sinds 2023 en de Epoch Capabilities Index. Stand 10 december: Artificial Analysis en Epoch AI zetten Claude Fable 5.2 van Anthropic bovenaan, op Arena staat Gemini 4 Carbon van Google bovenaan. De pagina wordt wekelijks bijgewerkt.",
+    "en": "The AI Courant has a page tracking how AI models score on three independent leaderboards: Artificial Analysis, Arena and Epoch AI. It shows a board of the 15 highest-scoring models with their weekly change, a price-versus-score chart, Arena scores per maker since 2023 and the Epoch Capabilities Index. As of 10 December, Artificial Analysis and Epoch AI put Anthropic's Claude Fable 5.2 on top, while Google's Gemini 4 Carbon leads on Arena. The page is updated weekly."
+   },
+   "status": {
+    "nl": "Stand van 10 december; de Arena-cijfers op de pagina zijn van 22 november",
+    "en": "As of 10 December; the Arena figures on the page date from 22 November"
+   },
+   "sources": [
+    {
+     "name": "De AI Courant – AI-Benchmark",
+     "url": "https://www.ai-courant.nl/benchmarks.php"
+    },
+    {
+     "name": "Artificial Analysis",
+     "url": "https://artificialanalysis.ai/leaderboards/models",
+     "official": false
+    }
+   ],
+   "date": "2026-12-10"
+  }
+ ],
+ "releases": {
+  "weekStart": "2026-12-07",
+  "list": [
+   {
+    "date": "2026-12-10",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini Transcribe 1 en Transcribe Live 1",
+     "en": "Gemini Transcribe 1 and Transcribe Live 1"
+    },
+    "text": {
+     "nl": "Twee spraak-naar-tekstmodellen: Transcribe 1 voor opnames tot 8 uur (93 talen, tot 8 sprekers uit elkaar gehouden) en Live 1 voor realtime gesprekken en telefonie (88 talen). Voor iedereen in de Gemini-app en bij YouTube-ondertiteling; ontwikkelaars via de Gemini API en AI Studio.",
+     "en": "Two speech-to-text models: Transcribe 1 for recordings up to 8 hours (93 languages, up to 8 speakers separated) and Live 1 for real-time conversations and telephony (88 languages). For everyone in the Gemini app and in YouTube captions; developers via the Gemini API and AI Studio."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "maker": "Google",
+    "name": {
+     "nl": "Plugins in de Gemini-app",
+     "en": "Plugins in the Gemini app"
+    },
+    "text": {
+     "nl": "Kant-en-klare pakketten van koppelingen en vaardigheden die je met een @ in een chat oproept, bijvoorbeeld voor productiviteit, reizen plannen en boeken, en zakelijke taken. Voor gebruikers van 18 jaar en ouder met een persoonlijk Google-account of Workspace; zelf aan te zetten.",
+     "en": "Ready-made bundles of connected apps and skills that you call up in a chat with an @ mention, for example for productivity, trip planning and booking, and business tasks. For users aged 18 and over with a personal Google account or Workspace; you switch them on yourself."
+    },
+    "sources": [
+     {
+      "name": "Google Workspace Updates",
+      "url": "http://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini-agent en 'minis' in Google Workspace",
+     "en": "Gemini agent and 'minis' in Google Workspace"
+    },
+    "text": {
+     "nl": "Een AI-agent die taken uitvoert in Gmail, Docs en Drive, plus 'minis': kleine agents voor een team of rol, met een eigen mailadres en opslag. Voor zakelijke Workspace-klanten; bestaande klanten volgen de komende weken.",
+     "en": "An AI agent that carries out tasks across Gmail, Docs and Drive, plus 'minis': small agents for a team or role, each with its own email address and storage. For business Workspace customers; existing customers follow over the coming weeks."
+    },
+    "sources": [
+     {
+      "name": "Google Workspace Blog",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Explore-pagina in Claude",
+     "en": "Explore page in Claude"
+    },
+    "text": {
+     "nl": "Een pagina waar je artifacts van collega's (documenten, dashboards, kleine apps) vindt en aanpast. In bèta voor Claude Team en Enterprise op web en desktop; nog niet in de EU en het VK.",
+     "en": "A page where you find and adapt colleagues' artifacts (documents, dashboards, small apps). In beta for Claude Team and Enterprise on web and desktop; not yet in the EU and the UK."
+    },
+    "sources": [
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity 2.39",
+     "en": "Antigravity 2.39"
+    },
+    "text": {
+     "nl": "Nieuwe versie van Googles programmeeromgeving met AI-agents: gesprekken afsplitsen om een andere aanpak te proberen, een eigen Gemini API-sleutel gebruiken met een persoonlijk Google-account, en een vernieuwde zijbalk. Voor ontwikkelaars.",
+     "en": "New version of Google's agent-based coding environment: fork conversations to try another approach, use your own Gemini API key with a personal Google account, and a redesigned sidebar. For developers."
+    },
+    "sources": [
+     {
+      "name": "Google Antigravity changelog",
+      "url": "https://antigravity.google/docs/changelog/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "maker": "Google",
+    "name": {
+     "nl": "Nano Banana 3",
+     "en": "Nano Banana 3"
+    },
+    "text": {
+     "nl": "Nieuw beeldmodel voor precies bewerken: objecten losmaken, afbeeldingen in lagen splitsen, transparante achtergronden en kleuren op hexcode. Voor iedereen in de Gemini-app; ontwikkelaars via de Gemini API en AI Studio.",
+     "en": "New image model for precise editing: isolating objects, splitting images into layers, transparent backgrounds and hex-code recolouring. For everyone in the Gemini app; developers via the Gemini API and AI Studio."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "maker": "Canva",
+    "name": {
+     "nl": "Cora",
+     "en": "Cora"
+    },
+    "text": {
+     "nl": "AI-assistent die complete ontwerpen bouwt in de Canva-editor, met je eigen huisstijl. Voor gebruikers van Canva Free en Pro.",
+     "en": "AI assistant that builds complete designs in the Canva editor, using your own brand style. For Canva Free and Pro users."
+    },
+    "sources": [
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "maker": "Intuit",
+    "name": {
+     "nl": "QuickBooks-plugin voor Claude",
+     "en": "QuickBooks plugin for Claude"
+    },
+    "text": {
+     "nl": "Boekhouden vanuit Claude: transacties indelen, rekeningen afletteren en facturen versturen, met goedkeuring vooraf. Voor kleine bedrijven met QuickBooks Online; alleen in de Verenigde Staten.",
+     "en": "Bookkeeping from Claude: categorising transactions, reconciling accounts and sending invoices, with approval first. For small businesses on QuickBooks Online; US only."
+    },
+    "sources": [
+     {
+      "name": "Intuit QuickBooks",
+      "url": "https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-07",
+    "maker": "Meta",
+    "name": {
+     "nl": "Muse Ember 1.1",
+     "en": "Muse Ember 1.1"
+    },
+    "text": {
+     "nl": "Sneller en 30 procent goedkoper model voor programmeer- en agenttaken. Voor ontwikkelaars, via de Meta Model API en Muse Code; tot en met 15 december gratis.",
+     "en": "Faster model for coding and agent tasks, 30 percent cheaper. For developers, via the Meta Model API and Muse Code; free until 15 December."
+    },
+    "sources": [
+     {
+      "name": "Meta",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-07",
+    "maker": "Cohere",
+    "name": {
+     "nl": "Transcribe 2",
+     "en": "Transcribe 2"
+    },
+    "text": {
+     "nl": "Open model voor spraak naar tekst in 14 talen, waaronder Nederlands, met een kleine Nano-versie die op een laptop of telefoon draait. Voor ontwikkelaars en bedrijven; vrij te gebruiken (Apache 2.0).",
+     "en": "Open speech-to-text model in 14 languages, including Dutch, with a small Nano version that runs on a laptop or phone. For developers and businesses; free to use (Apache 2.0)."
+    },
+    "sources": [
+     {
+      "name": "Cohere",
+      "url": "https://cohere.com/blog/transcribe-2"
+     }
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "nl": "De Tweede Kamer stemt in met geld voor een Nederlands AI-veiligheidsinstituut: oplopend tot 8 miljoen euro per jaar om de nieuwste AI-modellen te stresstesten.\n\nOok in De AI Courant van vandaag:\n• Britse rechter: een AI-model is geen kopie van de foto's waarop het is getraind\n• Kaspersky: drie keer zoveel aanvallen via nep-AI-tools\n• Anthropic stelt training van zijn volgende topmodel uit tot januari\n• Nieuw: de AI-Benchmark-pagina, met wie er bovenaan staat op drie ranglijsten: https://www.ai-courant.nl/benchmarks.php?utm_source=linkedin\n\nHet laatste AI-nieuws lees je dagelijks op De AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-11&utm_source=linkedin\n\n#AI #AIVeiligheid #Auteursrecht",
+  "en": "The Dutch parliament backs funding for a national AI safety institute: rising to 8 million euros a year to stress-test the latest AI models.\n\nAlso in today's AI Courant:\n• UK court: an AI model is not a copy of the photos it was trained on\n• Kaspersky: three times as many attacks via fake AI tools\n• Anthropic delays training its next frontier model until January\n• New: the AI Benchmark page, showing who is on top across three leaderboards: https://www.ai-courant.nl/benchmarks.php?lang=en&utm_source=linkedin\n\nRead the latest AI news every day in The AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-11&lang=en&utm_source=linkedin\n\n#AI #AISafety #Copyright"
+ }
+}
