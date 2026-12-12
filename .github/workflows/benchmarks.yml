@@ -1,0 +1,58 @@
+# De AI Courant - wekelijks de benchmarkcijfers verversen (opvolger van benchmarks-ophalen.ps1 op de pc).
+# De site www.ai-courant.nl haalt de nieuwe bestanden daarna zelf op (benchmarks-ophalen.php).
+# Handmatig starten: tabblad Actions > Benchmarks verversen > Run workflow.
+name: Benchmarks verversen
+
+on:
+  schedule:
+    - cron: '15 5 * * 1'   # elke maandag 05:15 UTC (06:15 Nederlandse wintertijd)
+  workflow_dispatch:
+    inputs:
+      forceer:
+        description: 'Alles opnieuw ophalen, ook als het recent is'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: benchmarks
+  cancel-in-progress: false
+
+jobs:
+  ophalen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Cijfers ophalen
+        id: ophalen
+        continue-on-error: true
+        env:
+          AA_API_KEY: ${{ secrets.AA_API_KEY }}
+        run: python scripts/benchmarks_ophalen.py ${{ inputs.forceer && '--forceer' || '' }}
+
+      - name: Opslaan in de repository
+        run: |
+          git add benchmarks/
+          if git diff --cached --quiet; then echo "Niets nieuws."; exit 0; fi
+          git config user.name "AI Courant benchmarks"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Benchmarks $(TZ=Europe/Amsterdam date +%F)"
+          for i in 1 2 3 4; do
+            git pull --rebase --quiet origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
+
+      - name: Melden als een bron mislukte
+        if: steps.ophalen.outcome == 'failure'
+        run: |
+          echo "::error::Een of meer bronnen konden niet worden opgehaald. De rest is wel opgeslagen; zie de stap 'Cijfers ophalen'."
+          exit 1
