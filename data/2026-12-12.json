@@ -1,0 +1,519 @@
+{
+ "format": 1,
+ "date": "2026-12-12",
+ "number": 4,
+ "covers": [
+  "2026-12-11",
+  "2026-12-12"
+ ],
+ "sourceDoc": "AI-briefing 2026-12-12 + vaste bronnen (OpenAI, Artificial Analysis, AI Wereld, The Neuron)",
+ "lead": {
+  "section": "models",
+  "impact": "high",
+  "breaking": false,
+  "kicker": {
+   "nl": "Hoofdartikel · Modellen",
+   "en": "Lead story · Models"
+  },
+  "title": {
+   "nl": "OpenAI brengt GPT-6.3 Astra uit: ziet en hoort video en werkt urenlang door",
+   "en": "OpenAI releases GPT-6.3 Astra: it watches and listens to video and keeps working for hours"
+  },
+  "dek": {
+   "nl": "Het nieuwe topmodel verwerkt beeld en geluid rechtstreeks en komt in de onafhankelijke ranglijst van Artificial Analysis direct op de tweede plaats.",
+   "en": "The new flagship model processes sound and images directly and enters the independent Artificial Analysis ranking straight at second place."
+  },
+  "status": {
+   "nl": "Beschikbaar sinds 11 december in ChatGPT, Codex en de API; de uitrol loopt nog. Benchmarkscores in de aankondiging zijn volgens de maker",
+   "en": "Available since 11 December in ChatGPT, Codex and the API; rollout still in progress. Benchmark scores in the announcement are the maker's own"
+  },
+  "illustration": {
+   "icon": "shield",
+   "big": {
+    "nl": "Nr. 2",
+    "en": "No. 2"
+   },
+   "small": {
+    "nl": "in de Intelligence Index van Artificial Analysis",
+    "en": "in the Artificial Analysis Intelligence Index"
+   }
+  },
+  "body": {
+   "nl": [
+    "OpenAI heeft donderdag GPT-6.3 Astra uitgebracht, de opvolger van GPT-6.2 Astra. Het model verwerkt geluid en video rechtstreeks, in plaats van via een uitgeschreven tekst of losse beeldjes, en kan korte stukken video opnieuw bekijken met meer beelden per seconde. In Codex en de Responses API is er een 'persistent mode' waarin het model uren, soms meer dan een dag, aan één opdracht doorwerkt.",
+    "Het model komt beschikbaar voor Plus, Pro, Business, Edu en Enterprise in ChatGPT en Codex, en voor ontwikkelaars als gpt-6.3-astra. De API-prijs blijft gelijk aan die van de vorige versie: 8 dollar per miljoen tokens invoer en 40 dollar uitvoer. Volgens OpenAI mag je het model in ChatGPT drie keer zo vaak gebruiken als zijn voorganger. In de Intelligence Index van Artificial Analysis staat het direct op 2, net achter Claude Fable 5.2 van Anthropic; in de nieuwe ranglijsten van Arena staat het op 1 voor webontwikkeling."
+   ],
+   "en": [
+    "On Thursday OpenAI released GPT-6.3 Astra, the successor to GPT-6.2 Astra. The model processes audio and video directly, rather than via a transcript or separate frames, and can re-examine short video segments at a higher frame rate. In Codex and the Responses API there is a 'persistent mode' in which the model keeps working on a single task for hours, sometimes more than a day.",
+    "The model is available to Plus, Pro, Business, Edu and Enterprise users in ChatGPT and Codex, and to developers as gpt-6.3-astra. The API price stays the same as the previous version: 8 dollars per million input tokens and 40 dollars for output. According to OpenAI, ChatGPT usage limits are three times those of its predecessor. In the Artificial Analysis Intelligence Index it enters straight at number 2, just behind Anthropic's Claude Fable 5.2; in Arena's new-release rankings it is number 1 for web development."
+   ]
+  },
+  "why": {
+   "nl": "Modellen die zelfstandig urenlang werken en video begrijpen, maken nieuwe toepassingen mogelijk, maar vragen ook meer toezicht. OpenAI stuft het model zelf in als 'kritiek' voor cyberbeveiliging in zijn eigen risicokader, hetzelfde niveau als de vorige versie.",
+   "en": "Models that work on their own for hours and understand video enable new uses, but also need more oversight. OpenAI itself rates the model 'critical' for cybersecurity in its own risk framework, the same level as the previous version."
+  },
+  "sources": [
+   {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   },
+   {
+    "name": "Artificial Analysis",
+    "url": "https://artificialanalysis.ai/leaderboards/models",
+    "official": false
+   },
+   {
+    "name": "Arena",
+    "url": "https://arena.ai/leaderboard",
+    "official": false
+   }
+  ],
+  "date": "2026-12-11"
+ },
+ "europe": {
+  "kicker": {
+   "nl": "Europa · Werk",
+   "en": "Europe · Work"
+  },
+  "title": {
+   "nl": "Brussel wil: over ontslag beslist een mens, geen algoritme",
+   "en": "Brussels wants a human, not an algorithm, to decide on dismissals"
+  },
+  "text": {
+   "nl": "Volgens een uitgelekt concept van de Quality Jobs Act, dat de Europese Commissie op 15 december presenteert, moet elk besluit om iemand te ontslaan door een mens worden genomen en niet door een systeem voor algoritmisch management. Werknemers zouden AI-besluiten kunnen aanvechten. Eurocommissaris Roxana Mînzatu zei dat algoritmisch management altijd samen moet gaan met menselijk toezicht. Het is nog een concept: daarna moeten lidstaten en Europees Parlement erover beslissen. In de AI Act geldt AI voor werving en personeelsbesluiten al als hoog risico.",
+   "en": "According to a leaked draft of the Quality Jobs Act, which the European Commission presents on 15 December, any decision to dismiss someone must be taken by a human and not by an algorithmic management system. Workers would be able to challenge AI decisions. Commissioner Roxana Mînzatu said algorithmic management must always go hand in hand with human oversight. It is still a draft: member states and the European Parliament decide afterwards. Under the AI Act, AI for recruitment and HR decisions is already classed as high risk."
+  },
+  "sources": [
+   {
+    "name": "Pollar (op basis van Euronews en FT)",
+    "url": "https://pollar.news/en/event/eu-no-ai-only-firings",
+    "official": false
+   },
+   {
+    "name": "AI Act, bijlage III",
+    "url": "https://artificialintelligenceact.eu/annex/3/"
+   }
+  ]
+ },
+ "figure": {
+  "value": {
+   "nl": "11%",
+   "en": "11%"
+  },
+  "text": {
+   "nl": "van de in Nederland actieve bedrijven heeft al de advertentiepixel van OpenAI op de homepage, nodig om advertenties in ChatGPT te meten. Bij reisbedrijven is het één op de vijf (Emerce Martech Benchmark).",
+   "en": "of companies active in the Netherlands already have OpenAI's advertising pixel on their homepage, needed to measure ads in ChatGPT. Among travel companies it is one in five (Emerce Martech Benchmark)."
+  },
+  "sources": [
+   {
+    "name": "Emerce",
+    "url": "https://www.emerce.nl/nieuws/emerce-martech-benchmark-chatgptpixel-staat-al-11-bedrijven"
+   },
+   {
+    "name": "Newslocker (samenvatting Emerce)",
+    "url": "https://www.newslocker.com/nl-nl/branche/online_trends/emerce-martech-benchmark-chatgpt-pixel-staat-al-bij-11-van-de-bedrijven/",
+    "official": false
+   }
+  ]
+ },
+ "items": [
+  {
+   "section": "security",
+   "impact": "high",
+   "kicker": {
+    "nl": "Beveiliging",
+    "en": "Security"
+   },
+   "title": {
+    "nl": "Aanvallers maken van AI-programmeerhulp OpenCode een datadief",
+    "en": "Attackers turn the OpenCode AI coding assistant into a data thief"
+   },
+   "text": {
+    "nl": "Microsoft Threat Intelligence beschrijft een ClickFix-campagne: op een site met cryptokoersen vraagt een nep-CAPTCHA je een commando te plakken en uit te voeren. Dat installeert een nep-extensie 'PDF Viewer' en de legitieme open-source programmeerhulp OpenCode, die daarna in gewone taal opdrachten krijgt van de aanvallers en zonder te vragen browsercookies en systeemgegevens uploadt. Een geplande taak ('PDFViewerMaintenance') zet alles elk uur terug; verwijder die eerst. Les: een echte website vraagt nooit om een commando te plakken.",
+    "en": "Microsoft Threat Intelligence describes a ClickFix campaign: on a crypto-price site, a fake CAPTCHA asks you to paste and run a command. That installs a fake 'PDF Viewer' extension and the legitimate open-source coding assistant OpenCode, which then takes plain-language instructions from the attackers and uploads browser cookies and system data without asking. A scheduled task ('PDFViewerMaintenance') restores everything every hour; remove it first. Lesson: a real website never asks you to paste a command."
+   },
+   "status": {
+    "nl": "Analyse van Microsoft van 8 december; aantal slachtoffers en dader niet bekend",
+    "en": "Microsoft analysis of 8 December; number of victims and attacker unknown"
+   },
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+    },
+    {
+     "name": "CSO Online",
+     "url": "https://www.csoonline.com/article/4258510/attackers-turn-opencode-ai-agent-into-data-thief-in-clickfix-campaign.html"
+    }
+   ],
+   "date": "2026-12-08"
+  },
+  {
+   "section": "rules",
+   "impact": "high",
+   "kicker": {
+    "nl": "Mededinging · VK",
+    "en": "Competition · UK"
+   },
+   "title": {
+    "nl": "Britse toezichthouder onderzoekt of Meta concurrerende AI-agents uit WhatsApp weert",
+    "en": "UK regulator investigates whether Meta keeps rival AI agents out of WhatsApp"
+   },
+   "text": {
+    "nl": "De Competition and Markets Authority (CMA) onderzoekt of Meta zijn machtspositie misbruikt door AI-assistenten van andere bedrijven te beperken op WhatsApp, terwijl de eigen agent Muse sinds 23 november in het VK prominent in de app staat. Meta zou eerder gegeven toegang voor sommige agents hebben ingetrokken. De CMA overweegt tijdelijke maatregelen, zodat andere agents tijdens het onderzoek op WhatsApp kunnen blijven. De Europese Commissie legde Meta al eerder vergelijkbare tijdelijke maatregelen op.",
+    "en": "The Competition and Markets Authority (CMA) is investigating whether Meta abuses its dominant position by restricting other companies' AI assistants on WhatsApp, while its own agent Muse has had a prominent place in the app in the UK since 23 November. Meta reportedly withdrew access previously given to some agents. The CMA is considering interim measures so other agents can stay on WhatsApp during the investigation. The European Commission had already imposed similar interim measures on Meta."
+   },
+   "status": {
+    "nl": "Onderzoek geopend op 9 december; er is nog niets vastgesteld",
+    "en": "Investigation opened on 9 December; no finding has been made"
+   },
+   "sources": [
+    {
+     "name": "CMA (persbericht)",
+     "url": "https://gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+    },
+    {
+     "name": "CMA (zaakpagina)",
+     "url": "https://gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
+    }
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "section": "business",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Privacy · Nederland",
+    "en": "Privacy · Netherlands"
+   },
+   "title": {
+    "nl": "ChatGPT-advertentiepixel staat al bij 11 procent van de Nederlandse bedrijven",
+    "en": "ChatGPT ad pixel already on 11 percent of Dutch company websites"
+   },
+   "text": {
+    "nl": "Emerce analyseerde voor zijn Martech Benchmark de homepages van in Nederland actieve bedrijven. Bij 11 procent staat de pixel van OpenAI, waarmee advertenties in ChatGPT worden gemeten; bij reisbedrijven is dat één op de vijf. Zo'n pixel deelt bezoekersgegevens met een extra partij, dus hij hoort pas te laden na toestemming via de cookiebanner en in de privacyverklaring te staan.",
+    "en": "For its Martech Benchmark, Emerce analysed the homepages of companies active in the Netherlands. 11 percent have OpenAI's pixel, used to measure ads in ChatGPT; among travel companies it is one in five. Such a pixel shares visitor data with an extra party, so it should only load after consent via the cookie banner and be listed in the privacy statement."
+   },
+   "status": {
+    "nl": "Eigen onderzoek van Emerce, gepubliceerd op 10 december",
+    "en": "Emerce's own research, published on 10 December"
+   },
+   "sources": [
+    {
+     "name": "Emerce",
+     "url": "https://www.emerce.nl/nieuws/emerce-martech-benchmark-chatgptpixel-staat-al-11-bedrijven"
+    },
+    {
+     "name": "Newslocker (samenvatting Emerce)",
+     "url": "https://www.newslocker.com/nl-nl/branche/online_trends/emerce-martech-benchmark-chatgpt-pixel-staat-al-bij-11-van-de-bedrijven/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "section": "business",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Werk · Nederland",
+    "en": "Work · Netherlands"
+   },
+   "title": {
+    "nl": "Nationaal AI Debat: AI zet het urenmodel en de opleiding van starters onder druk",
+    "en": "Dutch National AI Debate: AI puts hourly billing and training of juniors under pressure"
+   },
+   "text": {
+    "nl": "Op het Nationaal AI Debat in TivoliVredenburg in Utrecht (7 december) ging het vooral over wat AI doet met werk. Bedrijven die per uur factureren komen onder druk als AI werk sneller maakt, al is de tijdwinst nog lastig te meten ('we zitten in een tussenfase', aldus Deborah Nas van de TU Delft). Felienne Hermans (VU) waarschuwde dat juist het basiswerk waarmee junioren hun vak leren door AI wordt overgenomen, terwijl ze dat oordeelsvermogen nodig hebben om AI-werk te controleren. Ook Europese zeggenschap over AI kwam aan bod.",
+    "en": "At the National AI Debate in TivoliVredenburg, Utrecht (7 December), the focus was on what AI does to work. Companies that bill by the hour come under pressure as AI speeds up work, although time savings are still hard to measure ('we are in a transition phase', said Deborah Nas of TU Delft). Felienne Hermans (VU Amsterdam) warned that the basic work through which juniors learn their trade is being taken over by AI, while they need that judgement to check AI's output. European control over AI was also discussed."
+   },
+   "status": {
+    "nl": "Verslag van het debat; meningen van sprekers, geen onderzoekscijfers",
+    "en": "Report of the debate; speakers' opinions, not research figures"
+   },
+   "sources": [
+    {
+     "name": "Consultancy.nl",
+     "url": "https://consultancy.nl/nieuws/72047/nationaal-ai-debat-2026-ai-zet-het-urenmodel-en-de-opleiding-van-starters-onder-druk"
+    }
+   ],
+   "date": "2026-12-07"
+  },
+  {
+   "section": "models",
+   "impact": "low",
+   "kicker": {
+    "nl": "Echtheid · Google",
+    "en": "Authenticity · Google"
+   },
+   "title": {
+    "nl": "Google's SynthID Detector leest nu ook Content Credentials",
+    "en": "Google's SynthID Detector now also reads Content Credentials"
+   },
+   "text": {
+    "nl": "Wie wil weten of een beeld, video of geluidsfragment met AI is gemaakt, kan bij SynthID Detector nu naast Googles eigen watermerk ook C2PA-herkomstgegevens laten controleren. Watermerken van onder meer OpenAI, NVIDIA en Apple worden herkend; HeyGen is nieuw. Voor bedrijven is de Verify AI API voor afbeeldingen algemeen beschikbaar via Google Cloud.",
+    "en": "Anyone wanting to know whether an image, video or audio clip was made with AI can now have SynthID Detector check C2PA provenance data as well as Google's own watermark. Watermarks from OpenAI, NVIDIA and Apple, among others, are recognised; HeyGen is new. For businesses, the Verify AI API for images is generally available via Google Cloud."
+   },
+   "status": {
+    "nl": "Beschikbaar sinds 10 december",
+    "en": "Available since 10 December"
+   },
+   "sources": [
+    {
+     "name": "Google",
+     "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+    }
+   ],
+   "date": "2026-12-10"
+  }
+ ],
+ "releases": {
+  "weekStart": "2026-12-05",
+  "list": [
+   {
+    "date": "2026-12-11",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "GPT-6.3 Astra",
+     "en": "GPT-6.3 Astra"
+    },
+    "text": {
+     "nl": "Nieuw topmodel dat beeld en geluid rechtstreeks verwerkt en in een 'persistent mode' urenlang aan één opdracht kan werken. Voor Plus, Pro, Business, Edu en Enterprise in ChatGPT en Codex; ontwikkelaars via de API. Staat direct op 2 in de Intelligence Index van Artificial Analysis.",
+     "en": "New flagship model that processes audio and video directly and can work on a single task for hours in 'persistent mode'. For Plus, Pro, Business, Edu and Enterprise in ChatGPT and Codex; developers via the API. Enters straight at number 2 in the Artificial Analysis Intelligence Index."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+     },
+     {
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "maker": "Google",
+    "name": {
+     "nl": "SynthID Detector met Content Credentials",
+     "en": "SynthID Detector with Content Credentials"
+    },
+    "text": {
+     "nl": "De detector controleert geüploade beelden, video en audio nu ook op C2PA-herkomstgegevens naast SynthID-watermerken. Voor bedrijven is de Verify AI API voor afbeeldingen algemeen beschikbaar via Google Cloud.",
+     "en": "The detector now also checks uploaded images, video and audio for C2PA provenance data alongside SynthID watermarks. For businesses, the Verify AI API for images is generally available via Google Cloud."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini Transcribe 1 en Transcribe Live 1",
+     "en": "Gemini Transcribe 1 and Transcribe Live 1"
+    },
+    "text": {
+     "nl": "Twee spraak-naar-tekstmodellen: Transcribe 1 voor opnames tot 8 uur (93 talen, tot 8 sprekers uit elkaar gehouden) en Live 1 voor realtime gesprekken en telefonie (88 talen). Voor iedereen in de Gemini-app en bij YouTube-ondertiteling; ontwikkelaars via de Gemini API en AI Studio.",
+     "en": "Two speech-to-text models: Transcribe 1 for recordings up to 8 hours (93 languages, up to 8 speakers separated) and Live 1 for real-time conversations and telephony (88 languages). For everyone in the Gemini app and in YouTube captions; developers via the Gemini API and AI Studio."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "maker": "Google",
+    "name": {
+     "nl": "Plugins in de Gemini-app",
+     "en": "Plugins in the Gemini app"
+    },
+    "text": {
+     "nl": "Kant-en-klare pakketten van koppelingen en vaardigheden die je met een @ in een chat oproept, bijvoorbeeld voor productiviteit, reizen plannen en boeken, en zakelijke taken. Voor gebruikers van 18 jaar en ouder met een persoonlijk Google-account of Workspace; zelf aan te zetten.",
+     "en": "Ready-made bundles of connected apps and skills that you call up in a chat with an @ mention, for example for productivity, trip planning and booking, and business tasks. For users aged 18 and over with a personal Google account or Workspace; you switch them on yourself."
+    },
+    "sources": [
+     {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "maker": "Midjourney",
+    "name": {
+     "nl": "Midjourney V9",
+     "en": "Midjourney V9"
+    },
+    "text": {
+     "nl": "Nieuw standaard beeldmodel: volgt langere prompts beter, zet tekst betrouwbaarder in beeld, met een 'Thinking'-modus en een 4K-upscaler. Voor Midjourney-gebruikers, te kiezen in de instellingen of met --v 9.",
+     "en": "New default image model: follows longer prompts more closely, renders text more reliably, and adds a 'Thinking' mode and a 4K upscaler. For Midjourney users, selectable in settings or with --v 9."
+    },
+    "sources": [
+     {
+      "name": "Midjourney",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini-agent en 'minis' in Google Workspace",
+     "en": "Gemini agent and 'minis' in Google Workspace"
+    },
+    "text": {
+     "nl": "Een AI-agent die taken uitvoert in Gmail, Docs en Drive, plus 'minis': kleine agents voor een team of rol, met een eigen mailadres en opslag. Voor zakelijke Workspace-klanten; bestaande klanten volgen de komende weken.",
+     "en": "An AI agent that carries out tasks across Gmail, Docs and Drive, plus 'minis': small agents for a team or role, each with its own email address and storage. For business Workspace customers; existing customers follow over the coming weeks."
+    },
+    "sources": [
+     {
+      "name": "Google Workspace Blog",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Explore-pagina in Claude",
+     "en": "Explore page in Claude"
+    },
+    "text": {
+     "nl": "Een pagina waar je artifacts van collega's (documenten, dashboards, kleine apps) vindt en aanpast. In bèta voor Claude Team en Enterprise op web en desktop; nog niet in de EU en het VK.",
+     "en": "A page where you find and adapt colleagues' artifacts (documents, dashboards, small apps). In beta for Claude Team and Enterprise on web and desktop; not yet in the EU and the UK."
+    },
+    "sources": [
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity 2.39",
+     "en": "Antigravity 2.39"
+    },
+    "text": {
+     "nl": "Nieuwe versie van Googles programmeeromgeving met AI-agents: gesprekken afsplitsen om een andere aanpak te proberen, een eigen Gemini API-sleutel gebruiken met een persoonlijk Google-account, en een vernieuwde zijbalk. Voor ontwikkelaars.",
+     "en": "New version of Google's agent-based coding environment: fork conversations to try another approach, use your own Gemini API key with a personal Google account, and a redesigned sidebar. For developers."
+    },
+    "sources": [
+     {
+      "name": "Google Antigravity changelog",
+      "url": "https://antigravity.google/docs/changelog/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "maker": "Google",
+    "name": {
+     "nl": "Nano Banana 3",
+     "en": "Nano Banana 3"
+    },
+    "text": {
+     "nl": "Nieuw beeldmodel voor precies bewerken: objecten losmaken, afbeeldingen in lagen splitsen, transparante achtergronden en kleuren op hexcode. Voor iedereen in de Gemini-app; ontwikkelaars via de Gemini API en AI Studio.",
+     "en": "New image model for precise editing: isolating objects, splitting images into layers, transparent backgrounds and hex-code recolouring. For everyone in the Gemini app; developers via the Gemini API and AI Studio."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "maker": "Canva",
+    "name": {
+     "nl": "Cora",
+     "en": "Cora"
+    },
+    "text": {
+     "nl": "AI-assistent die complete ontwerpen bouwt in de Canva-editor, met je eigen huisstijl. Voor gebruikers van Canva Free en Pro.",
+     "en": "AI assistant that builds complete designs in the Canva editor, using your own brand style. For Canva Free and Pro users."
+    },
+    "sources": [
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "maker": "Intuit",
+    "name": {
+     "nl": "QuickBooks-plugin voor Claude",
+     "en": "QuickBooks plugin for Claude"
+    },
+    "text": {
+     "nl": "Boekhouden vanuit Claude: transacties indelen, rekeningen afletteren en facturen versturen, met goedkeuring vooraf. Voor kleine bedrijven met QuickBooks Online; alleen in de Verenigde Staten.",
+     "en": "Bookkeeping from Claude: categorising transactions, reconciling accounts and sending invoices, with approval first. For small businesses on QuickBooks Online; US only."
+    },
+    "sources": [
+     {
+      "name": "Intuit QuickBooks",
+      "url": "https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-07",
+    "maker": "Meta",
+    "name": {
+     "nl": "Muse Ember 1.1",
+     "en": "Muse Ember 1.1"
+    },
+    "text": {
+     "nl": "Sneller en 30 procent goedkoper model voor programmeer- en agenttaken. Voor ontwikkelaars, via de Meta Model API en Muse Code; tot en met 15 december gratis.",
+     "en": "Faster model for coding and agent tasks, 30 percent cheaper. For developers, via the Meta Model API and Muse Code; free until 15 December."
+    },
+    "sources": [
+     {
+      "name": "Meta",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-07",
+    "maker": "Cohere",
+    "name": {
+     "nl": "Transcribe 2",
+     "en": "Transcribe 2"
+    },
+    "text": {
+     "nl": "Open model voor spraak naar tekst in 14 talen, waaronder Nederlands, met een kleine Nano-versie die op een laptop of telefoon draait. Voor ontwikkelaars en bedrijven; vrij te gebruiken (Apache 2.0).",
+     "en": "Open speech-to-text model in 14 languages, including Dutch, with a small Nano version that runs on a laptop or phone. For developers and businesses; free to use (Apache 2.0)."
+    },
+    "sources": [
+     {
+      "name": "Cohere",
+      "url": "https://cohere.com/blog/transcribe-2"
+     }
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "nl": "OpenAI brengt GPT-6.3 Astra uit: een topmodel dat video ziet en hoort, urenlang zelfstandig doorwerkt en direct op 2 binnenkomt bij Artificial Analysis.\n\nOok in De AI Courant van vandaag:\n• Brussel wil: over ontslag beslist een mens, geen algoritme\n• Aanvallers maken van AI-programmeerhulp OpenCode een datadief\n• Britse toezichthouder onderzoekt of Meta concurrerende AI-agents uit WhatsApp weert\n• ChatGPT-advertentiepixel staat al bij 11 procent van de Nederlandse bedrijven\n\nHet laatste AI-nieuws lees je dagelijks op De AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-12&utm_source=linkedin\n\n#AI #OpenAI #Cybersecurity",
+  "en": "OpenAI releases GPT-6.3 Astra: a flagship model that watches and listens to video, works on its own for hours and enters at number 2 on Artificial Analysis.\n\nAlso in today's AI Courant:\n• Brussels wants a human, not an algorithm, to decide on dismissals\n• Attackers turn the OpenCode AI coding assistant into a data thief\n• UK regulator investigates whether Meta keeps rival AI agents out of WhatsApp\n• ChatGPT ad pixel already on 11 percent of Dutch company websites\n\nRead the latest AI news every day in The AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-12&lang=en&utm_source=linkedin\n\n#AI #OpenAI #Cybersecurity"
+ }
+}
