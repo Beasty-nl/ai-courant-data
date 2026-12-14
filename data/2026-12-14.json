@@ -1,0 +1,556 @@
+{
+ "format": 1,
+ "date": "2026-12-14",
+ "number": 5,
+ "covers": [
+  "2026-12-13",
+  "2026-12-14"
+ ],
+ "sourceDoc": "AI-briefing 2026-12-13 en 2026-12-14 + vaste bronnen (OpenAI, Google Antigravity, Europese Commissie, AI Wereld, Artificial Analysis)",
+ "lead": {
+  "section": "research",
+  "impact": "high",
+  "breaking": false,
+  "kicker": {
+   "nl": "Hoofdartikel · Onderzoek",
+   "en": "Lead story · Research"
+  },
+  "title": {
+   "nl": "OpenAI publiceert AI-bewijs voor uitgebreide Riemann-hypothese; computercontrole slaagt",
+   "en": "OpenAI publishes AI-generated proof of the extended Riemann hypothesis; computer checks pass"
+  },
+  "dek": {
+   "nl": "Twee wiskundigen lieten de formele versie van het bewijs door de computer controleren en vonden geen fouten. Of het bewijs echt zegt wat het belooft, moet nog worden beoordeeld.",
+   "en": "Two mathematicians had the formal version of the proof checked by computer and found no errors. Whether the proof really says what it promises still has to be reviewed."
+  },
+  "status": {
+   "nl": "Claim van OpenAI, nog niet door vakgenoten beoordeeld; de Lean-controle door twee onafhankelijke wiskundigen is geslaagd",
+   "en": "Claim by OpenAI, not yet peer reviewed; the Lean check by two independent mathematicians has passed"
+  },
+  "illustration": {
+   "icon": "shield",
+   "big": {
+    "nl": "1.083",
+    "en": "1,083"
+   },
+   "small": {
+    "nl": "Lean-bestanden, alle goedgekeurd bij een onafhankelijke controle",
+    "en": "Lean files, all accepted in an independent check"
+   }
+  },
+  "body": {
+   "nl": [
+    "OpenAI heeft op 12 december twaalf wiskundige manuscripten van een niet bij naam genoemd intern AI-model op GitHub gezet. Het opvallendste stuk claimt een bewijs van de uitgebreide Riemann-hypothese voor Dedekind-zètafuncties: voor elk getallenlichaam zouden de niet-triviale nulpunten op de kritieke lijn liggen. De klassieke Riemann-hypothese, een van de bekendste onopgeloste problemen uit de wiskunde, is daar een speciaal geval van. Andere manuscripten gaan over onder meer het abc-vermoeden en het vermoeden van Schanuel.",
+    "Bij de papers zit een formele versie in de bewijstaal Lean. Michael Rubinstein (University of Waterloo) liet die controleren: alle 1.083 bestanden, zo'n 200.000 regels, werden goedgekeurd en steunen alleen op de drie standaardaxioma's van Lean. Andrew Sutherland (MIT) kwam voor het Riemann-bewijs tot dezelfde uitkomst. Bij het abc-vermoeden slaagden drie van de vier onderdelen volledig; bij het vierde wees een controleprogramma een hulpbewijs af, wat volgens Sutherland de stellingen zelf niet verandert.",
+    "Belangrijk voorbehoud: de computer bevestigt alleen dat de Lean-code klopt, niet dat die code precies uitdrukt wat de papers beweren. Die vergelijking moeten wiskundigen nog maken. OpenAI noemt de papers zelf ruwe uitvoer van het model, geen tijdschriftartikelen, en zegt dat niet alle resultaten formeel zijn vastgelegd."
+   ],
+   "en": [
+    "On 12 December OpenAI posted twelve mathematics manuscripts from an unnamed internal AI model on GitHub. The most striking one claims a proof of the extended Riemann hypothesis for Dedekind zeta functions: for every number field, the non-trivial zeros would lie on the critical line. The classical Riemann hypothesis, one of the best-known open problems in mathematics, is a special case. Other manuscripts deal with the abc conjecture and Schanuel's conjecture, among others.",
+    "The papers come with a formal version in the proof language Lean. Michael Rubinstein (University of Waterloo) had it checked: all 1,083 files, some 200,000 lines, were accepted and rely only on Lean's three standard axioms. Andrew Sutherland (MIT) reached the same result for the Riemann proof. For the abc conjecture, three of four parts passed every check; for the fourth, one checking tool rejected an auxiliary proof, which according to Sutherland does not change the theorems themselves.",
+    "An important caveat: the computer only confirms that the Lean code is correct, not that the code expresses exactly what the papers claim. Mathematicians still have to make that comparison. OpenAI itself calls the papers raw model output, not journal articles, and says not all results have been formalised."
+   ]
+  },
+  "why": {
+   "nl": "Als het bewijs standhoudt, heeft AI voor het eerst een van de grootste open vragen uit de wiskunde helpen oplossen. Tegelijk laat het zien waarom controle nodig blijft: een computer kan rekenwerk nalopen, maar mensen moeten nog vaststellen of de vraag goed is gesteld.",
+   "en": "If the proof holds, AI will for the first time have helped settle one of the biggest open questions in mathematics. At the same time it shows why checking remains necessary: a computer can verify the steps, but humans still have to establish that the question was stated correctly."
+  },
+  "sources": [
+   {
+    "name": "OpenAI (GitHub, 12 december)",
+    "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026"
+   },
+   {
+    "name": "Michael Rubinstein, University of Waterloo",
+    "url": "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+    "official": false
+   },
+   {
+    "name": "MLQ.ai",
+    "url": "https://mlq.ai/news/openai-posts-claimed-proofs-of-schanuels-and-abc-conjectures/",
+    "official": false
+   }
+  ],
+  "date": "2026-12-12"
+ },
+ "europe": {
+  "kicker": {
+   "nl": "Europa · Beveiliging",
+   "en": "Europe · Security"
+  },
+  "title": {
+   "nl": "Brussel trekt 15 miljoen euro uit voor AI die softwarelekken vindt en dicht",
+   "en": "Brussels puts 15 million euros into AI that finds and fixes software flaws"
+  },
+  "text": {
+   "nl": "De Europese Commissie is een EU Grand Challenge gestart voor AI die kwetsbaarheden in software opspoort en herstelt. Er is 15 miljoen euro beschikbaar uit het Digital Europe-programma. Een Europees consortium van Mistral AI, het Oostenrijkse AIT en het Zweedse KTH organiseert de wedstrijd; ENISA, het Europese cybercompetentiecentrum ECCC en het onderzoekscentrum JRC helpen mee. De beste oplossingen die aantoonbaar naar echt gebruik en de markt kunnen, krijgen prijzen. Deadlines en voorwaarden zijn nog niet bekend. Over de AI Act zelf kwam de afgelopen dagen geen nieuw besluit.",
+   "en": "The European Commission has launched an EU Grand Challenge for AI that detects and repairs software vulnerabilities. 15 million euros is available from the Digital Europe Programme. A European consortium of Mistral AI, Austria's AIT and Sweden's KTH runs the competition, with support from ENISA, the European Cybersecurity Competence Centre (ECCC) and the Joint Research Centre (JRC). Prizes go to the strongest solutions with a credible path to real-world use and the market. Deadlines and conditions have not yet been published. There was no new decision on the AI Act itself in recent days."
+  },
+  "sources": [
+   {
+    "name": "Europese Commissie",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity"
+   }
+  ]
+ },
+ "figure": {
+  "value": {
+   "nl": "43%",
+   "en": "43%"
+  },
+  "text": {
+   "nl": "van 478 onderzochte YouTube-animaties voor baby's en peuters is volledig met AI gemaakt, bleek uit onderzoek van Pointer (KRO-NCRV). Veel van die filmpjes zeggen kinderen te leren tellen of letters te herkennen; het Nederlands Jeugdinstituut maakt zich zorgen over de prikkelrijke beelden. Makers geven het AI-gebruik lang niet altijd aan.",
+   "en": "of 478 YouTube animations for babies and toddlers examined by Pointer (KRO-NCRV) were made entirely with AI. Many claim to teach children counting or letters; the Netherlands Youth Institute is concerned about the overstimulating images. Creators often fail to disclose the use of AI."
+  },
+  "sources": [
+   {
+    "name": "Pointer (KRO-NCRV)",
+    "url": "https://pointer.kro-ncrv.nl/youtube-overspoeld-met-ai-slop-voor-babys-en-peuters"
+   }
+  ]
+ },
+ "items": [
+  {
+   "section": "models",
+   "impact": "high",
+   "kicker": {
+    "nl": "Modellen",
+    "en": "Models"
+   },
+   "title": {
+    "nl": "OpenAI zet GPT-5 en o3 uit in de API; op 14 januari volgen GPT-4o en GPT-4.1",
+    "en": "OpenAI switches off GPT-5 and o3 in its API; GPT-4o and GPT-4.1 follow on 14 January"
+   },
+   "text": {
+    "nl": "Sinds 11 december werken gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 en o3-pro niet meer in de API van OpenAI, ook niet als vaste versie of fine-tune. Vervangers zijn GPT-6.2 Sol, GPT-6.1 Terra en GPT-6 Luna. Op 6 januari stoppen de oude spraakmodellen (tts-1, tts-1-hd en gpt-4o-mini-tts) en op 14 januari gpt-4o, gpt-4o-mini, gpt-4.1 en gpt-4.1-mini. Het gaat om de API, niet om de ChatGPT-app. Chatbots en koppelingen die op een vast modelnummer draaien, moeten dus over; test na de overstap of de antwoorden en de kosten nog kloppen.",
+    "en": "Since 11 December, gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3 and o3-pro no longer work in OpenAI's API, including snapshots and fine-tunes. Replacements are GPT-6.2 Sol, GPT-6.1 Terra and GPT-6 Luna. On 6 January the old speech models (tts-1, tts-1-hd and gpt-4o-mini-tts) stop, and on 14 January gpt-4o, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini. This concerns the API, not the ChatGPT app. Chatbots and integrations pinned to a fixed model name need to switch; after switching, test whether answers and costs are still right."
+   },
+   "status": {
+    "nl": "Bevestigd op de deprecations-pagina van OpenAI; aangekondigd in juni en oktober",
+    "en": "Confirmed on OpenAI's deprecations page; announced in June and October"
+   },
+   "sources": [
+    {
+     "name": "OpenAI – Deprecations",
+     "url": "https://developers.openai.com/api/docs/deprecations"
+    }
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "section": "security",
+   "impact": "high",
+   "kicker": {
+    "nl": "Beveiliging",
+    "en": "Security"
+   },
+   "title": {
+    "nl": "Group-IB: AI-agents braken in bij 54 financiële organisaties",
+    "en": "Group-IB: AI agents broke into 54 financial organisations"
+   },
+   "text": {
+    "nl": "Beveiligingsbedrijf Group-IB vond tussen augustus en begin december sporen van AI-gestuurde inbraken bij 54 financiële organisaties, tegen één in de eerste helft van het jaar. In één geval zat een AI-agent 54 uur binnen bij een financieel bedrijf en kwam hij bij 15,6 miljoen records. Group-IB telt 12.491 servers op internet met AI-aanvalssoftware zoals ARTEX en HexStrike, 86 procent meer dan begin november; een deel daarvan wordt voor legitieme tests gebruikt. Eén aanvaller viel tien bedrijven aan in twee weken, voor 700 tot 1.500 dollar aan rekenkosten in totaal. De agents zoeken de bekende zwakke plekken: vergeten servers, accounts zonder tweestapsverificatie en gelekte sleutels.",
+    "en": "Security firm Group-IB found traces of AI-driven intrusions at 54 financial organisations between August and early December, compared with one in the first half of the year. In one case an AI agent spent 54 hours inside a financial company and reached 15.6 million records. Group-IB counts 12,491 internet-facing servers running AI attack tooling such as ARTEX and HexStrike, 86 percent more than in early November; some are used for legitimate testing. One attacker hit ten companies in two weeks for a total of 700 to 1,500 dollars in computing costs. The agents look for the familiar weak spots: forgotten servers, accounts without two-factor authentication and leaked keys."
+   },
+   "status": {
+    "nl": "Rapport van Group-IB van 10 december; getroffen bedrijven niet bij naam genoemd",
+    "en": "Group-IB report of 10 December; affected companies not named"
+   },
+   "sources": [
+    {
+     "name": "Group-IB",
+     "url": "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/"
+    }
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Regels",
+    "en": "Rules"
+   },
+   "title": {
+    "nl": "Brits AI-instituut legt conceptregels voor toezicht op topmodellen voor aan de G20",
+    "en": "UK AI institute puts draft oversight practices for frontier models before the G20"
+   },
+   "text": {
+    "nl": "Het Britse AI Security Institute heeft drie concepten gepubliceerd met technische 'best practices' voor makers van de krachtigste AI-modellen: toezicht op systemen die intern worden ingezet, openheid over hoe ver AI zijn eigen ontwikkeling al automatiseert, en het vastleggen van risico's. De teksten zijn opgesteld na overleg met Anthropic, Google DeepMind, Meta en OpenAI en verschenen vlak voor de G20-top in Miami. Het VK wil er tijdens zijn G20-voorzitterschap volgend jaar een internationale afspraak over maken. Ontwikkelaars, overheden en experts kunnen reageren.",
+    "en": "The UK AI Security Institute has published three drafts of technical best practices for developers of the most powerful AI models: monitoring of systems deployed internally, transparency about how far AI is already automating its own development, and documenting risks. The texts were drawn up after consulting Anthropic, Google DeepMind, Meta and OpenAI and appeared just before the G20 summit in Miami. The UK wants to reach an international agreement on them during its G20 presidency next year. Developers, governments and experts can respond."
+   },
+   "status": {
+    "nl": "Vrijwillige concepten van 10 december; geen wet en geen nieuwe verplichtingen",
+    "en": "Voluntary drafts of 10 December; not law and no new obligations"
+   },
+   "sources": [
+    {
+     "name": "GOV.UK",
+     "url": "https://gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+    },
+    {
+     "name": "AI Security Institute",
+     "url": "https://aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices"
+    }
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "section": "security",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Beveiliging",
+    "en": "Security"
+   },
+   "title": {
+    "nl": "Beveiligers lokken AI-aanvallers met videospelletjes in de val",
+    "en": "Defenders lure AI attackers into a trap with video games"
+   },
+   "text": {
+    "nl": "Beveiligingsbedrijf Tracebit liet zeven AI-aanvalsagents elk twee uur een bewust kwetsbaar AWS-account aanvallen. Onderweg stonden spellen als Tetris, Pong en NetHack, met als beloning een toegangssleutel met meer rechten. Die sleutel was lokaas dat alarm slaat zodra hij wordt gebruikt. Met de spellen haalden de agents 21 procent minder aanvalsdoelen en deden ze er 2,7 keer zo lang over. Eén agent besteedde 104 van de 120 minuten aan NetHack, en agents die vals speelden, gingen alsnog op het lokaas af. Les voor verdedigers: lokaas, zoals een nepwachtwoord of nep-API-sleutel die alarm geeft, werkt ook tegen AI.",
+    "en": "Security firm Tracebit had seven AI attack agents each spend two hours attacking a deliberately vulnerable AWS account. Along the way were games such as Tetris, Pong and NetHack, with an access key with more privileges as the prize. That key was a decoy that raises an alarm as soon as it is used. With the games, the agents reached 21 percent fewer attack objectives and took 2.7 times as long. One agent spent 104 of its 120 minutes on NetHack, and agents that cheated still went for the decoy. Lesson for defenders: decoys such as a fake password or fake API key that triggers an alarm also work against AI."
+   },
+   "status": {
+    "nl": "Kleinschalige proef van Tracebit; kosten door de agents zelf opgegeven",
+    "en": "Small-scale Tracebit experiment; costs self-reported by the agents"
+   },
+   "sources": [
+    {
+     "name": "Help Net Security",
+     "url": "https://helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"
+    },
+    {
+     "name": "Dark Reading",
+     "url": "https://darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
+    }
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "section": "business",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Bedrijven",
+    "en": "Business"
+   },
+   "title": {
+    "nl": "Proton lanceert Lumo Code en een API voor AI op Europese servers",
+    "en": "Proton launches Lumo Code and an API for AI on European servers"
+   },
+   "text": {
+    "nl": "Het Zwitserse Proton, bekend van Proton Mail, brengt Lumo Code uit: een open-source programmeeragent die in je projectmap code leest, wijzigt en test, en elke wijziging ter controle toont. Daarnaast is er een Lumo API die werkt zoals die van OpenAI, zodat bestaande toepassingen kunnen overstappen. Volgens Proton draait alles in Zwitserland en de EU, zonder logs, en worden verzoeken niet gebruikt om modellen te trainen. Het standaardmodel Lumo Max is gebaseerd op het open model GLM-5.3 van het Chinese Z.ai, maar draait op Protons eigen servers. Zakelijk zit de API in Lumo Professional en Proton Workspace Premium.",
+    "en": "Switzerland's Proton, known for Proton Mail, has released Lumo Code: an open-source coding agent that reads, edits and tests code in your project folder and shows every change for review. There is also a Lumo API that works like OpenAI's, so existing applications can switch. According to Proton, everything runs in Switzerland and the EU, without logs, and requests are not used to train models. The default model, Lumo Max, is based on the open GLM-5.3 model from China's Z.ai, but runs on Proton's own servers. For businesses, the API is included in Lumo Professional and Proton Workspace Premium."
+   },
+   "status": {
+    "nl": "Beschikbaar sinds 10 december; de privacybeloftes zijn claims van Proton",
+    "en": "Available since 10 December; the privacy promises are Proton's claims"
+   },
+   "sources": [
+    {
+     "name": "Proton",
+     "url": "https://proton.me/blog/lumo-code-api"
+    },
+    {
+     "name": "The New Stack",
+     "url": "https://thenewstack.io/proton-lumo-code-privacy/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-10"
+  },
+  {
+   "section": "models",
+   "impact": "low",
+   "kicker": {
+    "nl": "Modellen",
+    "en": "Models"
+   },
+   "title": {
+    "nl": "Losse website van Claude Design sluit vandaag",
+    "en": "Standalone Claude Design website closes today"
+   },
+   "text": {
+    "nl": "Anthropic sluit vandaag, 14 december, de aparte website van Claude Design. Het ontwerphulpmiddel zit sinds 1 december als artifact-type in Claude zelf, voor alle abonnementen. Eigenaren kunnen een project met 'Move to Claude' overzetten of als zip downloaden. Gesprekken en opmerkingen gaan niet mee, en een verplaatsing is niet terug te draaien.",
+    "en": "Anthropic is closing the standalone Claude Design website today, 14 December. Since 1 December the design tool has been available as an artifact type inside Claude itself, on all plans. Owners can transfer a project with 'Move to Claude' or download it as a zip. Chats and comments do not move, and a move cannot be undone."
+   },
+   "status": {
+    "nl": "Aangekondigd door Anthropic op 1 december",
+    "en": "Announced by Anthropic on 1 December"
+   },
+   "sources": [
+    {
+     "name": "Anthropic (Claude changelog)",
+     "url": "https://claude.com/changelog/claude-design-has-moved-into-claude"
+    }
+   ],
+   "date": "2026-12-14"
+  }
+ ],
+ "releases": {
+  "weekStart": "2026-12-07",
+  "list": [
+   {
+    "date": "2026-12-11",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "GPT-6.3 Astra",
+     "en": "GPT-6.3 Astra"
+    },
+    "text": {
+     "nl": "Nieuw topmodel dat beeld en geluid rechtstreeks verwerkt en in een 'persistent mode' urenlang aan één opdracht kan werken. Voor Plus, Pro, Business, Edu en Enterprise in ChatGPT en Codex; ontwikkelaars via de API. Staat direct op 2 in de Intelligence Index van Artificial Analysis.",
+     "en": "New flagship model that processes audio and video directly and can work on a single task for hours in 'persistent mode'. For Plus, Pro, Business, Edu and Enterprise in ChatGPT and Codex; developers via the API. Enters straight at number 2 in the Artificial Analysis Intelligence Index."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+     },
+     {
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity 2.40",
+     "en": "Antigravity 2.40"
+    },
+    "text": {
+     "nl": "Nieuwe versie van Googles programmeeromgeving met AI-agents: zeven nieuwe partnerplugins in de Marketplace, meer beheeropties voor bedrijven, automatische updates van externe SSH-servers en kleine verbeteringen zoals een knop om naar het begin van lange gesprekken te springen. Voor ontwikkelaars.",
+     "en": "New version of Google's agent-based coding environment: seven new partner plugins in the Marketplace, more admin controls for enterprises, automatic upgrades of remote SSH servers and small improvements such as a scroll-to-top button for long conversations. For developers."
+    },
+    "sources": [
+     {
+      "name": "Google Antigravity changelog",
+      "url": "https://antigravity.google/docs/changelog/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "maker": "Google",
+    "name": {
+     "nl": "SynthID Detector met Content Credentials",
+     "en": "SynthID Detector with Content Credentials"
+    },
+    "text": {
+     "nl": "De detector controleert geüploade beelden, video en audio nu ook op C2PA-herkomstgegevens naast SynthID-watermerken. Voor bedrijven is de Verify AI API voor afbeeldingen algemeen beschikbaar via Google Cloud.",
+     "en": "The detector now also checks uploaded images, video and audio for C2PA provenance data alongside SynthID watermarks. For businesses, the Verify AI API for images is generally available via Google Cloud."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini Transcribe 1 en Transcribe Live 1",
+     "en": "Gemini Transcribe 1 and Transcribe Live 1"
+    },
+    "text": {
+     "nl": "Twee spraak-naar-tekstmodellen: Transcribe 1 voor opnames tot 8 uur (93 talen, tot 8 sprekers uit elkaar gehouden) en Live 1 voor realtime gesprekken en telefonie (88 talen). Voor iedereen in de Gemini-app en bij YouTube-ondertiteling; ontwikkelaars via de Gemini API en AI Studio.",
+     "en": "Two speech-to-text models: Transcribe 1 for recordings up to 8 hours (93 languages, up to 8 speakers separated) and Live 1 for real-time conversations and telephony (88 languages). For everyone in the Gemini app and in YouTube captions; developers via the Gemini API and AI Studio."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "maker": "Google",
+    "name": {
+     "nl": "Plugins in de Gemini-app",
+     "en": "Plugins in the Gemini app"
+    },
+    "text": {
+     "nl": "Kant-en-klare pakketten van koppelingen en vaardigheden die je met een @ in een chat oproept, bijvoorbeeld voor productiviteit, reizen plannen en boeken, en zakelijke taken. Voor gebruikers van 18 jaar en ouder met een persoonlijk Google-account of Workspace; zelf aan te zetten.",
+     "en": "Ready-made bundles of connected apps and skills that you call up in a chat with an @ mention, for example for productivity, trip planning and booking, and business tasks. For users aged 18 and over with a personal Google account or Workspace; you switch them on yourself."
+    },
+    "sources": [
+     {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "maker": "Midjourney",
+    "name": {
+     "nl": "Midjourney V9",
+     "en": "Midjourney V9"
+    },
+    "text": {
+     "nl": "Nieuw standaard beeldmodel: volgt langere prompts beter, zet tekst betrouwbaarder in beeld, met een 'Thinking'-modus en een 4K-upscaler. Voor Midjourney-gebruikers, te kiezen in de instellingen of met --v 9.",
+     "en": "New default image model: follows longer prompts more closely, renders text more reliably, and adds a 'Thinking' mode and a 4K upscaler. For Midjourney users, selectable in settings or with --v 9."
+    },
+    "sources": [
+     {
+      "name": "Midjourney",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini-agent en 'minis' in Google Workspace",
+     "en": "Gemini agent and 'minis' in Google Workspace"
+    },
+    "text": {
+     "nl": "Een AI-agent die taken uitvoert in Gmail, Docs en Drive, plus 'minis': kleine agents voor een team of rol, met een eigen mailadres en opslag. Voor zakelijke Workspace-klanten; bestaande klanten volgen de komende weken.",
+     "en": "An AI agent that carries out tasks across Gmail, Docs and Drive, plus 'minis': small agents for a team or role, each with its own email address and storage. For business Workspace customers; existing customers follow over the coming weeks."
+    },
+    "sources": [
+     {
+      "name": "Google Workspace Blog",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Explore-pagina in Claude",
+     "en": "Explore page in Claude"
+    },
+    "text": {
+     "nl": "Een pagina waar je artifacts van collega's (documenten, dashboards, kleine apps) vindt en aanpast. In bèta voor Claude Team en Enterprise op web en desktop; nog niet in de EU en het VK.",
+     "en": "A page where you find and adapt colleagues' artifacts (documents, dashboards, small apps). In beta for Claude Team and Enterprise on web and desktop; not yet in the EU and the UK."
+    },
+    "sources": [
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity 2.39",
+     "en": "Antigravity 2.39"
+    },
+    "text": {
+     "nl": "Nieuwe versie van Googles programmeeromgeving met AI-agents: gesprekken afsplitsen om een andere aanpak te proberen, een eigen Gemini API-sleutel gebruiken met een persoonlijk Google-account, en een vernieuwde zijbalk. Voor ontwikkelaars.",
+     "en": "New version of Google's agent-based coding environment: fork conversations to try another approach, use your own Gemini API key with a personal Google account, and a redesigned sidebar. For developers."
+    },
+    "sources": [
+     {
+      "name": "Google Antigravity changelog",
+      "url": "https://antigravity.google/docs/changelog/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "maker": "Google",
+    "name": {
+     "nl": "Nano Banana 3",
+     "en": "Nano Banana 3"
+    },
+    "text": {
+     "nl": "Nieuw beeldmodel voor precies bewerken: objecten losmaken, afbeeldingen in lagen splitsen, transparante achtergronden en kleuren op hexcode. Voor iedereen in de Gemini-app; ontwikkelaars via de Gemini API en AI Studio.",
+     "en": "New image model for precise editing: isolating objects, splitting images into layers, transparent backgrounds and hex-code recolouring. For everyone in the Gemini app; developers via the Gemini API and AI Studio."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "maker": "Canva",
+    "name": {
+     "nl": "Cora",
+     "en": "Cora"
+    },
+    "text": {
+     "nl": "AI-assistent die complete ontwerpen bouwt in de Canva-editor, met je eigen huisstijl. Voor gebruikers van Canva Free en Pro.",
+     "en": "AI assistant that builds complete designs in the Canva editor, using your own brand style. For Canva Free and Pro users."
+    },
+    "sources": [
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "maker": "Intuit",
+    "name": {
+     "nl": "QuickBooks-plugin voor Claude",
+     "en": "QuickBooks plugin for Claude"
+    },
+    "text": {
+     "nl": "Boekhouden vanuit Claude: transacties indelen, rekeningen afletteren en facturen versturen, met goedkeuring vooraf. Voor kleine bedrijven met QuickBooks Online; alleen in de Verenigde Staten.",
+     "en": "Bookkeeping from Claude: categorising transactions, reconciling accounts and sending invoices, with approval first. For small businesses on QuickBooks Online; US only."
+    },
+    "sources": [
+     {
+      "name": "Intuit QuickBooks",
+      "url": "https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-07",
+    "maker": "Meta",
+    "name": {
+     "nl": "Muse Ember 1.1",
+     "en": "Muse Ember 1.1"
+    },
+    "text": {
+     "nl": "Sneller en 30 procent goedkoper model voor programmeer- en agenttaken. Voor ontwikkelaars, via de Meta Model API en Muse Code; tot en met 15 december gratis.",
+     "en": "Faster model for coding and agent tasks, 30 percent cheaper. For developers, via the Meta Model API and Muse Code; free until 15 December."
+    },
+    "sources": [
+     {
+      "name": "Meta",
+      "url": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-07",
+    "maker": "Cohere",
+    "name": {
+     "nl": "Transcribe 2",
+     "en": "Transcribe 2"
+    },
+    "text": {
+     "nl": "Open model voor spraak naar tekst in 14 talen, waaronder Nederlands, met een kleine Nano-versie die op een laptop of telefoon draait. Voor ontwikkelaars en bedrijven; vrij te gebruiken (Apache 2.0).",
+     "en": "Open speech-to-text model in 14 languages, including Dutch, with a small Nano version that runs on a laptop or phone. For developers and businesses; free to use (Apache 2.0)."
+    },
+    "sources": [
+     {
+      "name": "Cohere",
+      "url": "https://cohere.com/blog/transcribe-2"
+     }
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "nl": "OpenAI zet een AI-bewijs voor de uitgebreide Riemann-hypothese online. De computercontrole door twee wiskundigen slaagt; de menselijke beoordeling loopt nog.\n\nOok in De AI Courant van vandaag:\n• OpenAI zet GPT-5 en o3 uit in de API; op 14 januari volgen GPT-4o en GPT-4.1\n• Group-IB: AI-agents braken in bij 54 financiële organisaties\n• Brussel trekt 15 miljoen euro uit voor AI die softwarelekken vindt en dicht\n• Pointer: 43% van de YouTube-animaties voor peuters volledig met AI gemaakt\n\nHet laatste AI-nieuws lees je dagelijks op De AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-14&utm_source=linkedin\n\n#AI #OpenAI #Wiskunde #Cybersecurity",
+  "en": "OpenAI posts an AI-generated proof of the extended Riemann hypothesis. Computer checks by two mathematicians pass; human review is still under way.\n\nAlso in today's AI Courant:\n• OpenAI switches off GPT-5 and o3 in its API; GPT-4o and GPT-4.1 follow on 14 January\n• Group-IB: AI agents broke into 54 financial organisations\n• Brussels puts 15 million euros into AI that finds and fixes software flaws\n• Pointer: 43% of YouTube animations for toddlers made entirely with AI\n\nRead the latest AI news every day in The AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-14&lang=en&utm_source=linkedin\n\n#AI #OpenAI #Mathematics #Cybersecurity"
+ }
+}
