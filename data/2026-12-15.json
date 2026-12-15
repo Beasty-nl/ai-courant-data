@@ -1,0 +1,511 @@
+{
+ "format": 1,
+ "date": "2026-12-15",
+ "number": 6,
+ "covers": [
+  "2026-12-15"
+ ],
+ "sourceDoc": "AI-briefing 2026-12-15 + vaste bronnen (OpenAI, Google Gemini release notes, Europese Commissie, AI Wereld)",
+ "lead": {
+  "section": "models",
+  "impact": "high",
+  "breaking": false,
+  "kicker": {
+   "nl": "Hoofdartikel · Modellen",
+   "en": "Lead story · Models"
+  },
+  "title": {
+   "nl": "ChatGPT bedient met Skydive zelf je Mac, op stem of tekst",
+   "en": "With Skydive, ChatGPT operates your Mac itself, by voice or text"
+  },
+  "dek": {
+   "nl": "OpenAI laat ChatGPT meekijken op je scherm en klikken, typen en navigeren terwijl jij toekijkt. Gebruikers in Europa en het Verenigd Koninkrijk met een Pro-abonnement moeten nog wachten.",
+   "en": "OpenAI lets ChatGPT watch your screen and click, type and navigate while you look on. Pro users in Europe and the United Kingdom will have to wait."
+  },
+  "status": {
+   "nl": "Aangekondigd en uitgerold door OpenAI op 14 december; snelheidscijfers zijn metingen van de maker zelf",
+   "en": "Announced and rolling out by OpenAI on 14 December; speed figures are the maker's own measurements"
+  },
+  "illustration": {
+   "icon": "lock",
+   "big": {
+    "nl": "10×",
+    "en": "10×"
+   },
+   "small": {
+    "nl": "sneller dan de oude computerbesturing van ChatGPT, volgens OpenAI",
+    "en": "faster than ChatGPT's previous computer use, according to OpenAI"
+   }
+  },
+  "body": {
+   "nl": [
+    "OpenAI heeft op 14 december Skydive gepresenteerd, een nieuwe manier van werken in de ChatGPT-app voor macOS. ChatGPT kijkt mee op het scherm en bedient de computer zelf: het klikt, typt en schakelt tussen programma's, terwijl de gebruiker toekijkt en halverwege kan bijsturen. Opdrachten kunnen gesproken of getypt worden, en binnen één sessie kun je wisselen. Skydive kan ook aanwijzingen op het scherm tekenen, bijvoorbeeld een cirkel om de plek waar geklikt moet worden.",
+    "Voor gevoelige stappen, zoals een bericht versturen of bestanden verwijderen, pauzeert Skydive en vraagt het eerst om controle. De gebruiker kan de muissnelheid instellen en het geheel op elk moment stoppen. Volgens OpenAI is Skydive meer dan tien keer zo snel als de eerdere computerbesturing van ChatGPT: in een eigen test met OSWorld 2.1 kostte een taak ongeveer 2 minuten in plaats van 11, met vergelijkbare nauwkeurigheid.",
+    "Skydive werkt voorlopig alleen op de Mac; een Windows-versie volgt volgens OpenAI binnenkort. Het rolt uit naar alle Pro-gebruikers buiten de Europese Economische Ruimte, het Verenigd Koninkrijk en Zwitserland, en wereldwijd naar Business Premium. Pro-gebruikers in Nederland krijgen het later. Het gebruik is begrensd: van ongeveer 5 uur per week bij Pro 100 en Business Premium tot zo'n 25 uur bij Pro 500."
+   ],
+   "en": [
+    "On 14 December OpenAI presented Skydive, a new way of working in the ChatGPT app for macOS. ChatGPT watches the screen and operates the computer itself: it clicks, types and switches between programs while the user looks on and can change course midway. Instructions can be spoken or typed, and you can switch between the two within one session. Skydive can also draw pointers on the screen, such as a circle around the spot to click.",
+    "For sensitive steps, such as sending a message or deleting files, Skydive pauses and asks for a check first. Users can set the mouse speed and stop it at any moment. According to OpenAI, Skydive is more than ten times as fast as ChatGPT's earlier computer use: in its own OSWorld 2.1 test a task took about 2 minutes instead of 11, with similar accuracy.",
+    "For now Skydive only works on the Mac; OpenAI says a Windows version is coming soon. It is rolling out to all Pro users outside the European Economic Area, the United Kingdom and Switzerland, and to Business Premium worldwide. Pro users in the Netherlands will get it later. Usage is capped: from about 5 hours a week on Pro 100 and Business Premium to about 25 hours on Pro 500."
+   ]
+  },
+  "why": {
+   "nl": "AI die zelf een computer bedient, schuift op van experiment naar dagelijks gereedschap. Dat scheelt tijd, maar wie een assistent op zijn eigen scherm laat werken, moet goed nadenken over welke programma's, mappen en accounts daarbij open staan.",
+   "en": "AI that operates a computer itself is moving from experiment to everyday tool. That saves time, but anyone who lets an assistant work on their own screen should think carefully about which programs, folders and accounts are open while it does."
+  },
+  "sources": [
+   {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/meet-skydive/"
+   },
+   {
+    "name": "AI Wereld",
+    "url": "https://aiwereld.nl/nieuws/chatgpt-skydive-mac-bedienen-stem-nederland",
+    "official": false
+   }
+  ],
+  "date": "2026-12-14"
+ },
+ "europe": {
+  "kicker": {
+   "nl": "Europa · Werk",
+   "en": "Europe · Work"
+  },
+  "title": {
+   "nl": "Brussel presenteert vandaag de Quality Jobs Act: een mens moet beslissen over ontslag",
+   "en": "Brussels presents the Quality Jobs Act today: a human must decide on dismissals"
+  },
+  "text": {
+   "nl": "De Europese Commissie presenteert vandaag, 15 december, de Quality Jobs Act. Volgens een uitgelekt concept moet een mens beslissen over ontslag, niet een algoritme. De regels zouden gelden voor bijna alle software die werk volgt of beoordeelt, dus breder dan de AI Act. Het concept verbiedt onder meer het analyseren van emoties en hersendata van werknemers, en geeft vakbonden en ondernemingsraden het recht een systeem te laten toetsen. Het wordt een richtlijn: lidstaten en Europees Parlement moeten er nog over beslissen. Wat er vandaag precies op tafel komt, is nog niet bekend. Over de AI Act zelf kwam de afgelopen dagen geen nieuw besluit.",
+   "en": "The European Commission presents the Quality Jobs Act today, 15 December. According to a leaked draft, a human, not an algorithm, must decide on dismissals. The rules would cover almost any software that monitors or evaluates work, so wider than the AI Act. The draft bans, among other things, analysing workers' emotions and brain data, and gives unions and works councils the right to have a system reviewed. It will be a directive: member states and the European Parliament still have to decide on it. What exactly will be put on the table today is not yet known. There was no new decision on the AI Act itself in recent days."
+  },
+  "sources": [
+   {
+    "name": "Euronews",
+    "url": "https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking",
+    "official": false
+   }
+  ]
+ },
+ "figure": {
+  "value": {
+   "nl": "2 op 100",
+   "en": "2 in 100"
+  },
+  "text": {
+   "nl": "verloren zoekbezoeken komen terug als herkenbaar bezoek via een AI-assistent, blijkt uit onderzoek van Usermaven onder ruim 500 websites. Het zoekverkeer daalde in twee jaar met 28% bij de typische site.",
+   "en": "lost search visits come back as identifiable visits via an AI assistant, according to a Usermaven study of more than 500 websites. Search traffic fell by 28% over two years for the typical site."
+  },
+  "sources": [
+   {
+    "name": "Search Engine Journal",
+    "url": "https://searchenginejournal.com/45-of-sites-that-lost-search-visits-still-grew-total-traffic/601101",
+    "official": false
+   }
+  ]
+ },
+ "items": [
+  {
+   "section": "rules",
+   "impact": "high",
+   "kicker": {
+    "nl": "Auteursrecht",
+    "en": "Copyright"
+   },
+   "title": {
+    "nl": "Meta kocht miljoenen boeken om ze open te snijden en te scannen voor AI",
+    "en": "Meta bought millions of books to cut open and scan for AI"
+   },
+   "text": {
+    "nl": "In een Amerikaanse auteursrechtzaak zijn interne stukken van Meta vrijgegeven over 'Project Vellum'. Nadat Meta stopte met trainen op boeken uit illegale bronnen zoals LibGen en Anna's Archive, ging het boeken in bulk kopen, de rug eraf snijden en de pagina's scannen. Een interne slide noemt dat 'Fine'. Volgens een overzicht van oktober 2025 had Meta 2,39 miljoen boeken gekocht en 1,2 miljoen gescand; het doel was minstens 3 miljoen. In Nederland hebben Stichting Lira, de NVJ en de Auteursbond Meta op 9 december gedagvaard over training op werk uit illegale bronnen.",
+    "en": "Internal Meta documents about 'Project Vellum' have been unsealed in a US copyright case. After Meta stopped training on books from illegal sources such as LibGen and Anna's Archive, it began buying books in bulk, cutting off the spines and scanning the pages. An internal slide calls that 'Fine'. According to an October 2025 overview, Meta had bought 2.39 million books and scanned 1.2 million; the goal was at least 3 million. In the Netherlands, Stichting Lira, the journalists' union NVJ and the Auteursbond sued Meta on 9 December over training on works from illegal sources."
+   },
+   "status": {
+    "nl": "Bevestigd in vrijgegeven rechtbankstukken; welke modellen ermee getraind zijn, staat er niet in",
+    "en": "Confirmed in unsealed court documents; which models were trained on them is not stated"
+   },
+   "sources": [
+    {
+     "name": "404 Media",
+     "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+     "official": false
+    },
+    {
+     "name": "IO+ (dagvaarding Lira)",
+     "url": "https://ioplus.nl/nl/posts/nederlandse-makers-dagen-meta-voor-de-rechter-om-ai-training",
+     "official": false
+    }
+   ],
+   "date": "2026-12-14"
+  },
+  {
+   "section": "models",
+   "impact": "high",
+   "kicker": {
+    "nl": "Modellen",
+    "en": "Models"
+   },
+   "title": {
+    "nl": "Google lanceert Gemini-agent en een nieuwe Gemini Live, nog niet in Nederland",
+    "en": "Google launches Gemini agent and a new Gemini Live, not yet in the Netherlands"
+   },
+   "text": {
+    "nl": "Google heeft op 14 december een Gemini-agent gelanceerd: één doorlopend gesprek waarin Gemini zelfstandig taken uitvoert en met Gmail en Agenda werkt als je die koppelt. In de VS kan de agent ook lokale bedrijven bellen en afrekenen met Google Pay. Hij is gratis, voor 18-plussers met een persoonlijk account, in het Engels in de VS, Canada en Australië, in het Frans in Canada en in het Koreaans in Zuid-Korea. Daarnaast komt een nieuwe generatie Gemini Live voor Android en iOS, die meerdere taken op de achtergrond kan uitvoeren terwijl je praat. Die is niet beschikbaar in de EER, het VK, Zwitserland en Nigeria.",
+    "en": "On 14 December Google launched a Gemini agent: one continuous conversation in which Gemini carries out tasks on its own and works with Gmail and Calendar once you connect them. In the US the agent can also call local businesses and pay with Google Pay. It is free for adults with a personal account, in English in the US, Canada and Australia, in French in Canada and in Korean in South Korea. Google also released a new generation of Gemini Live for Android and iOS that can run several tasks in the background while you talk. It is not available in the EEA, the UK, Switzerland and Nigeria."
+   },
+   "status": {
+    "nl": "Beschikbaar sinds 14 december, alleen in de genoemde landen",
+    "en": "Available since 14 December, only in the countries listed"
+   },
+   "sources": [
+    {
+     "name": "Google Gemini release notes (14 december)",
+     "url": "https://gemini.google/release-notes/"
+    }
+   ],
+   "date": "2026-12-14"
+  },
+  {
+   "section": "security",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Beveiliging",
+    "en": "Security"
+   },
+   "title": {
+    "nl": "Trump laat federale diensten hun internetsystemen doorlichten vanwege AI-aanvallen",
+    "en": "Trump orders federal agencies to review their internet-facing systems over AI attacks"
+   },
+   "text": {
+    "nl": "President Trump heeft een veiligheidsmemorandum getekend (NSPM-19) dat Amerikaanse federale diensten opdraagt hun aan internet gekoppelde IT- en OT-systemen binnen 90 dagen door te lichten, met een plan en termijnen om de gaten te dichten. Verouderde systemen moeten binnen een jaar weg of vervangen zijn. Diensten moeten waar mogelijk AI inzetten om hun verdediging te verbeteren. De opdracht is een reactie op de dreiging van aanvallen met geavanceerde AI. Het memo geldt voor de Amerikaanse overheid, maar de les is breder: weet welke systemen van buitenaf bereikbaar zijn.",
+    "en": "President Trump has signed a security memorandum (NSPM-19) ordering US federal agencies to review their internet-facing IT and OT systems within 90 days, with a plan and deadlines to close the gaps. Outdated systems must be removed or replaced within a year. Agencies must use AI wherever possible to improve their defences. The order responds to the threat of attacks using advanced AI. The memo applies to the US government, but the lesson is broader: know which systems can be reached from outside."
+   },
+   "status": {
+    "nl": "Getekend en gepubliceerd door het Witte Huis",
+    "en": "Signed and published by the White House"
+   },
+   "sources": [
+    {
+     "name": "Federal News Network",
+     "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-11"
+  },
+  {
+   "section": "business",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Bedrijven",
+    "en": "Business"
+   },
+   "title": {
+    "nl": "Zoekverkeer naar websites daalt, maar bijna de helft krijgt toch meer bezoekers",
+    "en": "Search traffic to websites falls, but almost half still get more visitors"
+   },
+   "text": {
+    "nl": "Analysebedrijf Usermaven vergeleek ruim 500 websites, vooral van kleine en middelgrote bedrijven. Het bezoek via Google en andere zoekmachines daalde bij de typische site in twee jaar met 28%. Voor elke 100 verloren zoekbezoeken kwamen er maar ongeveer 2 herkenbare bezoeken uit AI-assistenten zoals ChatGPT terug. Toch had 45% van de sites die zoekverkeer verloren meer bezoekers in totaal dan twee jaar eerder, vooral doordat meer mensen de site rechtstreeks opzochten.",
+    "en": "Analytics firm Usermaven compared more than 500 websites, mostly of small and medium-sized businesses. Visits via Google and other search engines fell by 28% over two years for the typical site. For every 100 lost search visits, only about 2 identifiable visits came back from AI assistants such as ChatGPT. Yet 45% of the sites that lost search traffic had more visitors in total than two years earlier, mainly because more people went to the site directly."
+   },
+   "status": {
+    "nl": "Onderzoek van Usermaven, gemeld door Search Engine Journal; geen onafhankelijke peer review",
+    "en": "Usermaven study, reported by Search Engine Journal; not independently peer reviewed"
+   },
+   "sources": [
+    {
+     "name": "Search Engine Journal",
+     "url": "https://searchenginejournal.com/45-of-sites-that-lost-search-visits-still-grew-total-traffic/601101",
+     "official": false
+    }
+   ],
+   "date": "2026-12-11"
+  }
+ ],
+ "releases": {
+  "weekStart": "2026-12-08",
+  "list": [
+   {
+    "date": "2026-12-14",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "Skydive in ChatGPT",
+     "en": "Skydive in ChatGPT"
+    },
+    "text": {
+     "nl": "ChatGPT bedient je Mac zelf, op stem of tekst. Voor Pro-gebruikers buiten de EER, het VK en Zwitserland en voor Business Premium wereldwijd; alleen macOS, Windows volgt.",
+     "en": "ChatGPT operates your Mac itself, by voice or text. For Pro users outside the EEA, UK and Switzerland and for Business Premium worldwide; macOS only, Windows to follow."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/meet-skydive/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini-agent",
+     "en": "Gemini agent"
+    },
+    "text": {
+     "nl": "Gratis agent in één doorlopend gesprek, werkt met Gmail en Agenda. Voor consumenten in de VS, Canada, Australië en Zuid-Korea; nog niet in Nederland.",
+     "en": "Free agent in one continuous conversation, works with Gmail and Calendar. For consumers in the US, Canada, Australia and South Korea; not yet in the Netherlands."
+    },
+    "sources": [
+     {
+      "name": "Google Gemini release notes (14 december)",
+      "url": "https://gemini.google/release-notes/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "Google",
+    "name": {
+     "nl": "Nieuwe generatie Gemini Live",
+     "en": "Next-generation Gemini Live"
+    },
+    "text": {
+     "nl": "Spraakassistent die meerdere taken op de achtergrond uitvoert, op Android en iOS. Niet in de EER, het VK, Zwitserland en Nigeria.",
+     "en": "Voice assistant that runs several tasks in the background, on Android and iOS. Not in the EEA, UK, Switzerland and Nigeria."
+    },
+    "sources": [
+     {
+      "name": "Google Gemini release notes (14 december)",
+      "url": "https://gemini.google/release-notes/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "GPT-6.3 Astra",
+     "en": "GPT-6.3 Astra"
+    },
+    "text": {
+     "nl": "Nieuw topmodel dat beeld en geluid rechtstreeks verwerkt en in een 'persistent mode' urenlang aan één opdracht kan werken. Voor Plus, Pro, Business, Edu en Enterprise in ChatGPT en Codex; ontwikkelaars via de API. Staat direct op 2 in de Intelligence Index van Artificial Analysis.",
+     "en": "New flagship model that processes audio and video directly and can work on a single task for hours in 'persistent mode'. For Plus, Pro, Business, Edu and Enterprise in ChatGPT and Codex; developers via the API. Enters straight at number 2 in the Artificial Analysis Intelligence Index."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+     },
+     {
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity 2.40",
+     "en": "Antigravity 2.40"
+    },
+    "text": {
+     "nl": "Nieuwe versie van Googles programmeeromgeving met AI-agents: zeven nieuwe partnerplugins in de Marketplace, meer beheeropties voor bedrijven, automatische updates van externe SSH-servers en kleine verbeteringen zoals een knop om naar het begin van lange gesprekken te springen. Voor ontwikkelaars.",
+     "en": "New version of Google's agent-based coding environment: seven new partner plugins in the Marketplace, more admin controls for enterprises, automatic upgrades of remote SSH servers and small improvements such as a scroll-to-top button for long conversations. For developers."
+    },
+    "sources": [
+     {
+      "name": "Google Antigravity changelog",
+      "url": "https://antigravity.google/docs/changelog/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "maker": "Google",
+    "name": {
+     "nl": "SynthID Detector met Content Credentials",
+     "en": "SynthID Detector with Content Credentials"
+    },
+    "text": {
+     "nl": "De detector controleert geüploade beelden, video en audio nu ook op C2PA-herkomstgegevens naast SynthID-watermerken. Voor bedrijven is de Verify AI API voor afbeeldingen algemeen beschikbaar via Google Cloud.",
+     "en": "The detector now also checks uploaded images, video and audio for C2PA provenance data alongside SynthID watermarks. For businesses, the Verify AI API for images is generally available via Google Cloud."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini Transcribe 1 en Transcribe Live 1",
+     "en": "Gemini Transcribe 1 and Transcribe Live 1"
+    },
+    "text": {
+     "nl": "Twee spraak-naar-tekstmodellen: Transcribe 1 voor opnames tot 8 uur (93 talen, tot 8 sprekers uit elkaar gehouden) en Live 1 voor realtime gesprekken en telefonie (88 talen). Voor iedereen in de Gemini-app en bij YouTube-ondertiteling; ontwikkelaars via de Gemini API en AI Studio.",
+     "en": "Two speech-to-text models: Transcribe 1 for recordings up to 8 hours (93 languages, up to 8 speakers separated) and Live 1 for real-time conversations and telephony (88 languages). For everyone in the Gemini app and in YouTube captions; developers via the Gemini API and AI Studio."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "maker": "Google",
+    "name": {
+     "nl": "Plugins in de Gemini-app",
+     "en": "Plugins in the Gemini app"
+    },
+    "text": {
+     "nl": "Kant-en-klare pakketten van koppelingen en vaardigheden die je met een @ in een chat oproept, bijvoorbeeld voor productiviteit, reizen plannen en boeken, en zakelijke taken. Voor gebruikers van 18 jaar en ouder met een persoonlijk Google-account of Workspace; zelf aan te zetten.",
+     "en": "Ready-made bundles of connected apps and skills that you call up in a chat with an @ mention, for example for productivity, trip planning and booking, and business tasks. For users aged 18 and over with a personal Google account or Workspace; you switch them on yourself."
+    },
+    "sources": [
+     {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "maker": "Midjourney",
+    "name": {
+     "nl": "Midjourney V9",
+     "en": "Midjourney V9"
+    },
+    "text": {
+     "nl": "Nieuw standaard beeldmodel: volgt langere prompts beter, zet tekst betrouwbaarder in beeld, met een 'Thinking'-modus en een 4K-upscaler. Voor Midjourney-gebruikers, te kiezen in de instellingen of met --v 9.",
+     "en": "New default image model: follows longer prompts more closely, renders text more reliably, and adds a 'Thinking' mode and a 4K upscaler. For Midjourney users, selectable in settings or with --v 9."
+    },
+    "sources": [
+     {
+      "name": "Midjourney",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini-agent en 'minis' in Google Workspace",
+     "en": "Gemini agent and 'minis' in Google Workspace"
+    },
+    "text": {
+     "nl": "Een AI-agent die taken uitvoert in Gmail, Docs en Drive, plus 'minis': kleine agents voor een team of rol, met een eigen mailadres en opslag. Voor zakelijke Workspace-klanten; bestaande klanten volgen de komende weken.",
+     "en": "An AI agent that carries out tasks across Gmail, Docs and Drive, plus 'minis': small agents for a team or role, each with its own email address and storage. For business Workspace customers; existing customers follow over the coming weeks."
+    },
+    "sources": [
+     {
+      "name": "Google Workspace Blog",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Explore-pagina in Claude",
+     "en": "Explore page in Claude"
+    },
+    "text": {
+     "nl": "Een pagina waar je artifacts van collega's (documenten, dashboards, kleine apps) vindt en aanpast. In bèta voor Claude Team en Enterprise op web en desktop; nog niet in de EU en het VK.",
+     "en": "A page where you find and adapt colleagues' artifacts (documents, dashboards, small apps). In beta for Claude Team and Enterprise on web and desktop; not yet in the EU and the UK."
+    },
+    "sources": [
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity 2.39",
+     "en": "Antigravity 2.39"
+    },
+    "text": {
+     "nl": "Nieuwe versie van Googles programmeeromgeving met AI-agents: gesprekken afsplitsen om een andere aanpak te proberen, een eigen Gemini API-sleutel gebruiken met een persoonlijk Google-account, en een vernieuwde zijbalk. Voor ontwikkelaars.",
+     "en": "New version of Google's agent-based coding environment: fork conversations to try another approach, use your own Gemini API key with a personal Google account, and a redesigned sidebar. For developers."
+    },
+    "sources": [
+     {
+      "name": "Google Antigravity changelog",
+      "url": "https://antigravity.google/docs/changelog/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "maker": "Google",
+    "name": {
+     "nl": "Nano Banana 3",
+     "en": "Nano Banana 3"
+    },
+    "text": {
+     "nl": "Nieuw beeldmodel voor precies bewerken: objecten losmaken, afbeeldingen in lagen splitsen, transparante achtergronden en kleuren op hexcode. Voor iedereen in de Gemini-app; ontwikkelaars via de Gemini API en AI Studio.",
+     "en": "New image model for precise editing: isolating objects, splitting images into layers, transparent backgrounds and hex-code recolouring. For everyone in the Gemini app; developers via the Gemini API and AI Studio."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "maker": "Canva",
+    "name": {
+     "nl": "Cora",
+     "en": "Cora"
+    },
+    "text": {
+     "nl": "AI-assistent die complete ontwerpen bouwt in de Canva-editor, met je eigen huisstijl. Voor gebruikers van Canva Free en Pro.",
+     "en": "AI assistant that builds complete designs in the Canva editor, using your own brand style. For Canva Free and Pro users."
+    },
+    "sources": [
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-08",
+    "maker": "Intuit",
+    "name": {
+     "nl": "QuickBooks-plugin voor Claude",
+     "en": "QuickBooks plugin for Claude"
+    },
+    "text": {
+     "nl": "Boekhouden vanuit Claude: transacties indelen, rekeningen afletteren en facturen versturen, met goedkeuring vooraf. Voor kleine bedrijven met QuickBooks Online; alleen in de Verenigde Staten.",
+     "en": "Bookkeeping from Claude: categorising transactions, reconciling accounts and sending invoices, with approval first. For small businesses on QuickBooks Online; US only."
+    },
+    "sources": [
+     {
+      "name": "Intuit QuickBooks",
+      "url": "https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/"
+     }
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "nl": "ChatGPT gaat zelf je Mac bedienen: met Skydive klikt, typt en navigeert de assistent terwijl jij toekijkt. In Nederland moeten Pro-gebruikers nog even wachten.\n\nOok in De AI Courant van vandaag:\n• Meta kocht miljoenen boeken om ze open te snijden en te scannen voor AI\n• Google lanceert Gemini-agent en een nieuwe Gemini Live, nog niet in Nederland\n• Brussel presenteert vandaag de Quality Jobs Act: een mens moet beslissen over ontslag\n\nHet laatste AI-nieuws lees je dagelijks op De AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-15&utm_source=linkedin\n\n#AI #ChatGPT #Auteursrecht #EU",
+  "en": "ChatGPT will now operate your Mac itself: with Skydive the assistant clicks, types and navigates while you watch. Pro users in Europe will have to wait a little longer.\n\nAlso in today's AI Courant:\n• Meta bought millions of books to cut open and scan for AI\n• Google launches Gemini agent and a new Gemini Live, not yet in the Netherlands\n• Brussels presents the Quality Jobs Act today: a human must decide on dismissals\n\nRead the latest AI news every day in The AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-15&lang=en&utm_source=linkedin\n\n#AI #ChatGPT #Copyright #EU"
+ }
+}
