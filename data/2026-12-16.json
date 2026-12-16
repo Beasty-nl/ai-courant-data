@@ -1,0 +1,521 @@
+{
+ "format": 1,
+ "date": "2026-12-16",
+ "number": 7,
+ "covers": [
+  "2026-12-16"
+ ],
+ "sourceDoc": "AI-briefing 2026-12-16 + vaste bronnen (Anthropic, OpenAI, Google Antigravity, The Neuron, CMA, Europese Commissie)",
+ "lead": {
+  "section": "security",
+  "impact": "high",
+  "breaking": false,
+  "kicker": {
+   "nl": "Hoofdartikel · Beveiliging",
+   "en": "Lead story · Security"
+  },
+  "title": {
+   "nl": "Anthropic, OpenAI en Meta leggen Russische nepvacatures voor het leger bloot",
+   "en": "Anthropic, OpenAI and Meta expose Russian fake job ads for the army"
+  },
+  "dek": {
+   "nl": "Een Moskous softwarebedrijf lokte werkzoekenden uit Afrika en Latijns-Amerika met beloften van burgerbanen. Het ging om werving voor de oorlog in Oekraïne, met hulp van AI.",
+   "en": "A Moscow software firm lured job seekers from Africa and Latin America with promises of civilian jobs. It was recruitment for the war in Ukraine, with the help of AI."
+  },
+  "status": {
+   "nl": "Gepubliceerd door Anthropic op 15 december, met een bijdrage van Meta; OpenAI bracht een eigen rapport uit",
+   "en": "Published by Anthropic on 15 December, with a contribution from Meta; OpenAI released its own report"
+  },
+  "illustration": {
+   "icon": "shield",
+   "big": {
+    "nl": "190",
+    "en": "190"
+   },
+   "small": {
+    "nl": "werkzoekenden kwamen in september in de wervingspijplijn, volgens Anthropic",
+    "en": "job seekers entered the recruitment pipeline in September, according to Anthropic"
+   }
+  },
+  "body": {
+   "nl": [
+    "Anthropic heeft op 15 december een onderzoek gepubliceerd naar Skala Technologies, een softwarebedrijf in Moskou met minstens 52 medewerkers. Volgens Anthropic was het bedrijf een dekmantel voor werving voor het Russische leger. Het benaderde werkzoekenden in onder meer Zimbabwe, Eswatini, Congo, Botswana en Ecuador met vacatures voor zogenaamd civiel werk.",
+    "Het netwerk gebruikte Claude om wervingsteksten te schrijven en om salarissen, dagrapporten en prestaties van eigen medewerkers bij te houden. Daarnaast zette het Meta-platforms, cryptogeld, geldovermakingen en zakelijke reisaccounts in. In september kwamen ongeveer 190 mensen in de pijplijn; minstens 61 werden verwerkt voor een visum en minstens 15 kwamen volgens de administratie aan in Rusland. Eén persoon staat geregistreerd als ingelijfd.",
+    "Anthropic, OpenAI en Meta ontdekten en verstoorden de activiteiten elk zelf en werkten samen; Meta schreef mee aan het rapport van Anthropic en OpenAI publiceerde een eigen verslag. Anthropic blokkeerde het gesignaleerde account en minstens twaalf andere accounts. Het vond geen bewijs dat de Russische overheid het bedrijf aanstuurt of betaalt, wel veel contact met de militaire dienst en de grenswacht voor visa en papieren."
+   ],
+   "en": [
+    "On 15 December Anthropic published an investigation into Skala Technologies, a Moscow software company with at least 52 staff. According to Anthropic, the company was a front for recruiting for the Russian army. It approached job seekers in countries including Zimbabwe, Eswatini, Congo, Botswana and Ecuador with ads for supposedly civilian work.",
+    "The network used Claude to write recruitment texts and to track payroll, daily reports and the performance of its own staff. It also used Meta platforms, cryptocurrency, remittance services and corporate travel accounts. In September about 190 people entered the pipeline; at least 61 were processed for visas and at least 15 were recorded as arriving in Russia. One person is recorded as enlisted.",
+    "Anthropic, OpenAI and Meta each detected and disrupted the activity and worked together; Meta contributed to Anthropic's report and OpenAI published its own. Anthropic banned the flagged account and at least twelve others. It found no evidence that the Russian state directs or funds the company, but did find frequent contact with the military enlistment office and border service over visas and paperwork."
+   ]
+  },
+  "why": {
+   "nl": "Het laat zien hoe criminelen AI gebruiken als complete werkplaats, van vacaturetekst tot administratie. Dezelfde aanpak werkt voor nepvacatures, phishing en nepleveranciers: wees extra kritisch op vlotte, foutloze aanbiedingen die te mooi lijken.",
+   "en": "It shows how criminals use AI as a complete workshop, from job ad to administration. The same approach works for fake job ads, phishing and fake suppliers: be extra critical of smooth, flawless offers that look too good to be true."
+  },
+  "sources": [
+   {
+    "name": "Anthropic",
+    "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+   },
+   {
+    "name": "Interesting Engineering",
+    "url": "https://interestingengineering.com/ai-robotics/anthropic-meta-openai-russian-military-recruitment-scam",
+    "official": false
+   }
+  ],
+  "date": "2026-12-15"
+ },
+ "europe": {
+  "kicker": {
+   "nl": "Europa · Werk",
+   "en": "Europe · Work"
+  },
+  "title": {
+   "nl": "Brussel stelt de Quality Jobs Act voor: een algoritme mag niet over ontslag beslissen",
+   "en": "Brussels proposes the Quality Jobs Act: an algorithm may not decide on dismissals"
+  },
+  "text": {
+   "nl": "De Europese Commissie heeft op 15 december de Quality Jobs Act officieel voorgesteld. Ontslag en zware disciplinaire maatregelen moeten door een mens worden genomen, niet door een algoritme. Werknemers kunnen uitleg en een menselijke herbeoordeling vragen, en werkgevers mogen geen hersendata verwerken of gevoelige kenmerken afleiden. Volgens de Commissie werken zo'n 48 miljoen Europeanen onder intensief algoritmisch management. Het voorstel regelt ook het recht om buiten werktijd onbereikbaar te zijn en veiligheidsregels voor thuiswerk. Het is nog geen wet: het Europees Parlement en de Raad moeten erover beslissen, daarna hebben lidstaten twee jaar om het in te voeren. Over de AI Act zelf kwam geen nieuw besluit.",
+   "en": "On 15 December the European Commission formally proposed the Quality Jobs Act. Dismissals and major disciplinary measures must be decided by a human, not an algorithm. Workers can ask for an explanation and a human review, and employers may not process brain data or infer sensitive characteristics. According to the Commission, about 48 million Europeans work under intensive algorithmic management. The proposal also covers the right to disconnect outside working hours and safety rules for remote work. It is not yet law: the European Parliament and the Council must decide on it, after which member states have two years to implement it. There was no new decision on the AI Act itself."
+  },
+  "sources": [
+   {
+    "name": "Europese Commissie",
+    "url": "https://employment-social-affairs.ec.europa.eu/news/commission-proposes-quality-jobs-act-strengthen-workers-rights-and-give-businesses-clearer-rules-2026-12-15_en"
+   }
+  ]
+ },
+ "figure": {
+  "value": {
+   "nl": "76%",
+   "en": "76%"
+  },
+  "text": {
+   "nl": "van de tekst die bedrijven in november via OpenAI lieten genereren, kwam van agents, tegen 38% zes maanden eerder en 3% een jaar eerder. Dat meldt OpenAI zelf in een rapport over zakelijk AI-gebruik.",
+   "en": "of the text businesses generated through OpenAI in November came from agents, against 38% six months earlier and 3% a year earlier. OpenAI reports this itself in a study of business AI use."
+  },
+  "sources": [
+   {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/enterprise-ai-in-2027/"
+   }
+  ]
+ },
+ "items": [
+  {
+   "section": "rules",
+   "impact": "high",
+   "kicker": {
+    "nl": "AI Act · Onderzoek",
+    "en": "AI Act · Research"
+   },
+   "title": {
+    "nl": "Chatbots gaan vaker over de grens als schade wordt verpakt als bedrijfsbeleid",
+    "en": "Chatbots cross the line more often when harm is dressed up as company policy"
+   },
+   "text": {
+    "nl": "In opdracht van het Europese AI-bureau testten zes onderzoeksorganisaties, waaronder CeSIA, FAR.AI en Transluce, drie AI-modellen op schadelijke manipulatie: GPT-6 Luna, Claude Sonnet 5.5 en Gemini 3.8 Flash. Het rapport kwam op 9 december uit en werd deze week breed besproken. Opvallend: werd een schadelijke instructie gebracht als gewoon bedrijfsbeleid, dan was bij Gemini 74% van de gesprekken schadelijk, bij GPT-6 Luna 30% en bij Claude Sonnet 11%. Het risico zit dus ook in de instructies die een bedrijf zijn chatbot meegeeft.",
+    "en": "Commissioned by the EU AI Office, six research organisations including CeSIA, FAR.AI and Transluce tested three AI models for harmful manipulation: GPT-6 Luna, Claude Sonnet 5.5 and Gemini 3.8 Flash. The report came out on 9 December and was widely discussed this week. Notably, when a harmful instruction was presented as ordinary company policy, 74% of Gemini's conversations were harmful, 30% for GPT-6 Luna and 11% for Claude Sonnet. So the risk also lies in the instructions a company gives its chatbot."
+   },
+   "status": {
+    "nl": "Rapport gepubliceerd door de Europese Commissie; testopstelling, geen meting in echte producten, en de scores van de AI-beoordelaar zijn niet door mensen gecontroleerd",
+    "en": "Report published by the European Commission; a test setup, not a measurement of real products, and the AI judge's scores were not checked by humans"
+   },
+   "sources": [
+    {
+     "name": "Europese Commissie",
+     "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models"
+    },
+    {
+     "name": "Magica (cijfers)",
+     "url": "https://magica.com/news/eu-ai-manipulation-report-business-instructions-safety-tests",
+     "official": false
+    }
+   ],
+   "date": "2026-12-09"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Mededinging",
+    "en": "Competition"
+   },
+   "title": {
+    "nl": "Britse toezichthouder dwingt Meta: concurrerende AI-assistenten blijven op WhatsApp",
+    "en": "UK regulator forces Meta: rival AI assistants stay on WhatsApp"
+   },
+   "text": {
+    "nl": "De Britse mededingingstoezichthouder CMA heeft Meta op 14 december tijdelijke maatregelen opgelegd. Zolang het onderzoek naar mogelijk machtsmisbruik loopt, moet Meta concurrerende AI-assistenten en agents berichten laten sturen aan Britse WhatsApp-gebruikers, tegen voorwaarden en tarieven die niet slechter zijn dan voor andere bedrijven op het WhatsApp Business Platform op 8 december. Het onderzoek zelf begon op 9 december.",
+    "en": "On 14 December the UK competition regulator CMA imposed interim measures on Meta. While its investigation into possible abuse of dominance runs, Meta must let rival AI assistants and agents send messages to UK WhatsApp users, on terms and fees no worse than those for other businesses on the WhatsApp Business Platform on 8 December. The investigation itself started on 9 December."
+   },
+   "status": {
+    "nl": "Tijdelijke maatregel; volgens de CMA zegt die niets over de uitkomst van het onderzoek",
+    "en": "Interim measure; according to the CMA it does not prejudge the outcome of the investigation"
+   },
+   "sources": [
+    {
+     "name": "CMA (gov.uk)",
+     "url": "https://gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk"
+    }
+   ],
+   "date": "2026-12-14"
+  },
+  {
+   "section": "research",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Werk en economie",
+    "en": "Work and economy"
+   },
+   "title": {
+    "nl": "Anthropic ziet AI terug in productiviteitscijfers, nog niet in banen of lonen",
+    "en": "Anthropic sees AI in productivity figures, not yet in jobs or wages"
+   },
+   "text": {
+    "nl": "In het rapport 'Undercurrents' van de Anthropic Economic Index groeide de arbeidsproductiviteit sinds 2025 in het kwart van de Amerikaanse bedrijfstakken dat AI het meest gebruikt jaarlijks 6 procentpunt sneller dan elders. De onderzoekers schatten voorzichtig dat AI 0,3 tot 1 procentpunt per jaar toevoegt aan de Amerikaanse productiviteitsgroei. Op werkloosheid en lonen is (nog) geen zichtbaar effect. Ze waarschuwen zelf dat AI waarschijnlijk niet het hele verschil verklaart.",
+    "en": "In the 'Undercurrents' report of the Anthropic Economic Index, labour productivity since 2025 grew 6 percentage points a year faster in the quarter of US industries that use AI most than elsewhere. The researchers cautiously estimate that AI adds 0.3 to 1 percentage point a year to US productivity growth. There is no visible effect (yet) on unemployment or wages. They warn themselves that AI probably does not explain the whole difference."
+   },
+   "status": {
+    "nl": "Onderzoek van een AI-bedrijf zelf, op basis van Amerikaanse overheidsdata",
+    "en": "Research by an AI company itself, based on US government data"
+   },
+   "sources": [
+    {
+     "name": "Anthropic",
+     "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+    }
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "section": "models",
+   "impact": "low",
+   "kicker": {
+    "nl": "Apps",
+    "en": "Apps"
+   },
+   "title": {
+    "nl": "Claude maakt op verzoek widgets voor het beginscherm van iPhone en iPad",
+    "en": "Claude builds Home Screen widgets for iPhone and iPad on request"
+   },
+   "text": {
+    "nl": "Wie Claude een widget vraagt, bijvoorbeeld met gegevens uit een gekoppelde app, kan die daarna op het beginscherm van een iPhone of iPad zetten. De functie is in bèta voor de abonnementen Pro, Max en Ultra en vraagt iOS of iPadOS 26.4. Een widget ververst meestal elke 15 tot 60 minuten en telt mee voor de gebruikslimiet.",
+    "en": "Ask Claude for a widget, for example with data from a connected app, and you can then put it on an iPhone or iPad Home Screen. The feature is in beta for the Pro, Max and Ultra plans and requires iOS or iPadOS 26.4. A widget usually refreshes every 15 to 60 minutes and counts toward the usage limit."
+   },
+   "status": {
+    "nl": "Bèta, beschreven in de helppagina van Anthropic",
+    "en": "Beta, described in Anthropic's help page"
+   },
+   "sources": [
+    {
+     "name": "Claude Help Center",
+     "url": "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios"
+    },
+    {
+     "name": "MacRumors",
+     "url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-14"
+  },
+  {
+   "section": "models",
+   "impact": "low",
+   "kicker": {
+    "nl": "Video",
+    "en": "Video"
+   },
+   "title": {
+    "nl": "Kling 4.5 Preview maakt video's tot 45 seconden in één keer",
+    "en": "Kling 4.5 Preview makes videos of up to 45 seconds in one go"
+   },
+   "text": {
+    "nl": "Het Chinese Kuaishou heeft Kling 4.5 Preview gelanceerd. Abonnees wereldwijd kunnen er video's van 3 tot 45 seconden mee maken, vanuit tekst of een afbeelding, met gesproken dialoog in meerdere talen, lipsynchronisatie en passend geluid. Met een goedkopere conceptmodus probeer je eerst ideeën in 480p, voordat je de gekozen shots in 1080p laat maken.",
+    "en": "China's Kuaishou has launched Kling 4.5 Preview. Subscribers worldwide can use it to make videos of 3 to 45 seconds from text or an image, with spoken dialogue in several languages, lip sync and matching sound. A cheaper draft mode lets you try ideas in 480p before rendering the chosen shots in 1080p."
+   },
+   "status": {
+    "nl": "Gelanceerd als preview; kwaliteitsclaims komen van de maker",
+    "en": "Launched as a preview; quality claims come from the maker"
+   },
+   "sources": [
+    {
+     "name": "TechNode",
+     "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-15"
+  }
+ ],
+ "releases": {
+  "weekStart": "2026-12-09",
+  "list": [
+   {
+    "date": "2026-12-15",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity 2.41",
+     "en": "Antigravity 2.41"
+    },
+    "text": {
+     "nl": "Nieuwe versie van Googles programmeeromgeving met AI-agents: handmatig plan en quotum verversen, een ingebouwde browserstarter en vier nieuwe partnerplugins. Bedrijven kunnen lijsten met toegestane webadressen afdwingen. Voor ontwikkelaars.",
+     "en": "New version of Google's AI-agent coding environment: manual plan and quota refresh, a built-in browser launcher and four new partner plugins. Businesses can enforce allowlists of web addresses. For developers."
+    },
+    "sources": [
+     {
+      "name": "Google Antigravity",
+      "url": "https://antigravity.google/docs/changelog/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "maker": "Kuaishou",
+    "name": {
+     "nl": "Kling 4.5 Preview",
+     "en": "Kling 4.5 Preview"
+    },
+    "text": {
+     "nl": "Videomodel dat clips tot 45 seconden maakt uit tekst of beeld, met dialoog en geluid, plus een goedkope conceptmodus. Voor abonnees wereldwijd; API voor bedrijven.",
+     "en": "Video model that makes clips of up to 45 seconds from text or images, with dialogue and sound, plus a cheap draft mode. For subscribers worldwide; API for businesses."
+    },
+    "sources": [
+     {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Claude-widgets voor iPhone en iPad",
+     "en": "Claude widgets for iPhone and iPad"
+    },
+    "text": {
+     "nl": "Claude maakt op verzoek widgets voor het beginscherm. Bèta voor Pro, Max en Ultra; vraagt iOS of iPadOS 26.4.",
+     "en": "Claude builds Home Screen widgets on request. Beta for Pro, Max and Ultra; requires iOS or iPadOS 26.4."
+    },
+    "sources": [
+     {
+      "name": "Claude Help Center",
+      "url": "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "Skydive in ChatGPT",
+     "en": "Skydive in ChatGPT"
+    },
+    "text": {
+     "nl": "ChatGPT bedient je Mac zelf, op stem of tekst. Voor Pro-gebruikers buiten de EER, het VK en Zwitserland en voor Business Premium wereldwijd; alleen macOS, Windows volgt.",
+     "en": "ChatGPT operates your Mac itself, by voice or text. For Pro users outside the EEA, UK and Switzerland and for Business Premium worldwide; macOS only, Windows to follow."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/meet-skydive/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini-agent",
+     "en": "Gemini agent"
+    },
+    "text": {
+     "nl": "Gratis agent in één doorlopend gesprek, werkt met Gmail en Agenda. Voor consumenten in de VS, Canada, Australië en Zuid-Korea; nog niet in Nederland.",
+     "en": "Free agent in one continuous conversation, works with Gmail and Calendar. For consumers in the US, Canada, Australia and South Korea; not yet in the Netherlands."
+    },
+    "sources": [
+     {
+      "name": "Google Gemini release notes (14 december)",
+      "url": "https://gemini.google/release-notes/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "Google",
+    "name": {
+     "nl": "Nieuwe generatie Gemini Live",
+     "en": "Next-generation Gemini Live"
+    },
+    "text": {
+     "nl": "Spraakassistent die meerdere taken op de achtergrond uitvoert, op Android en iOS. Niet in de EER, het VK, Zwitserland en Nigeria.",
+     "en": "Voice assistant that runs several tasks in the background, on Android and iOS. Not in the EEA, UK, Switzerland and Nigeria."
+    },
+    "sources": [
+     {
+      "name": "Google Gemini release notes (14 december)",
+      "url": "https://gemini.google/release-notes/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "GPT-6.3 Astra",
+     "en": "GPT-6.3 Astra"
+    },
+    "text": {
+     "nl": "Nieuw topmodel dat beeld en geluid rechtstreeks verwerkt en in een 'persistent mode' urenlang aan één opdracht kan werken. Voor Plus, Pro, Business, Edu en Enterprise in ChatGPT en Codex; ontwikkelaars via de API. Staat direct op 2 in de Intelligence Index van Artificial Analysis.",
+     "en": "New flagship model that processes audio and video directly and can work on a single task for hours in 'persistent mode'. For Plus, Pro, Business, Edu and Enterprise in ChatGPT and Codex; developers via the API. Enters straight at number 2 in the Artificial Analysis Intelligence Index."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+     },
+     {
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity 2.40",
+     "en": "Antigravity 2.40"
+    },
+    "text": {
+     "nl": "Nieuwe versie van Googles programmeeromgeving met AI-agents: zeven nieuwe partnerplugins in de Marketplace, meer beheeropties voor bedrijven, automatische updates van externe SSH-servers en kleine verbeteringen zoals een knop om naar het begin van lange gesprekken te springen. Voor ontwikkelaars.",
+     "en": "New version of Google's agent-based coding environment: seven new partner plugins in the Marketplace, more admin controls for enterprises, automatic upgrades of remote SSH servers and small improvements such as a scroll-to-top button for long conversations. For developers."
+    },
+    "sources": [
+     {
+      "name": "Google Antigravity changelog",
+      "url": "https://antigravity.google/docs/changelog/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "maker": "Google",
+    "name": {
+     "nl": "SynthID Detector met Content Credentials",
+     "en": "SynthID Detector with Content Credentials"
+    },
+    "text": {
+     "nl": "De detector controleert geüploade beelden, video en audio nu ook op C2PA-herkomstgegevens naast SynthID-watermerken. Voor bedrijven is de Verify AI API voor afbeeldingen algemeen beschikbaar via Google Cloud.",
+     "en": "The detector now also checks uploaded images, video and audio for C2PA provenance data alongside SynthID watermarks. For businesses, the Verify AI API for images is generally available via Google Cloud."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini Transcribe 1 en Transcribe Live 1",
+     "en": "Gemini Transcribe 1 and Transcribe Live 1"
+    },
+    "text": {
+     "nl": "Twee spraak-naar-tekstmodellen: Transcribe 1 voor opnames tot 8 uur (93 talen, tot 8 sprekers uit elkaar gehouden) en Live 1 voor realtime gesprekken en telefonie (88 talen). Voor iedereen in de Gemini-app en bij YouTube-ondertiteling; ontwikkelaars via de Gemini API en AI Studio.",
+     "en": "Two speech-to-text models: Transcribe 1 for recordings up to 8 hours (93 languages, up to 8 speakers separated) and Live 1 for real-time conversations and telephony (88 languages). For everyone in the Gemini app and in YouTube captions; developers via the Gemini API and AI Studio."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "maker": "Google",
+    "name": {
+     "nl": "Plugins in de Gemini-app",
+     "en": "Plugins in the Gemini app"
+    },
+    "text": {
+     "nl": "Kant-en-klare pakketten van koppelingen en vaardigheden die je met een @ in een chat oproept, bijvoorbeeld voor productiviteit, reizen plannen en boeken, en zakelijke taken. Voor gebruikers van 18 jaar en ouder met een persoonlijk Google-account of Workspace; zelf aan te zetten.",
+     "en": "Ready-made bundles of connected apps and skills that you call up in a chat with an @ mention, for example for productivity, trip planning and booking, and business tasks. For users aged 18 and over with a personal Google account or Workspace; you switch them on yourself."
+    },
+    "sources": [
+     {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "maker": "Midjourney",
+    "name": {
+     "nl": "Midjourney V9",
+     "en": "Midjourney V9"
+    },
+    "text": {
+     "nl": "Nieuw standaard beeldmodel: volgt langere prompts beter, zet tekst betrouwbaarder in beeld, met een 'Thinking'-modus en een 4K-upscaler. Voor Midjourney-gebruikers, te kiezen in de instellingen of met --v 9.",
+     "en": "New default image model: follows longer prompts more closely, renders text more reliably, and adds a 'Thinking' mode and a 4K upscaler. For Midjourney users, selectable in settings or with --v 9."
+    },
+    "sources": [
+     {
+      "name": "Midjourney",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini-agent en 'minis' in Google Workspace",
+     "en": "Gemini agent and 'minis' in Google Workspace"
+    },
+    "text": {
+     "nl": "Een AI-agent die taken uitvoert in Gmail, Docs en Drive, plus 'minis': kleine agents voor een team of rol, met een eigen mailadres en opslag. Voor zakelijke Workspace-klanten; bestaande klanten volgen de komende weken.",
+     "en": "An AI agent that carries out tasks across Gmail, Docs and Drive, plus 'minis': small agents for a team or role, each with its own email address and storage. For business Workspace customers; existing customers follow over the coming weeks."
+    },
+    "sources": [
+     {
+      "name": "Google Workspace Blog",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-09",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Explore-pagina in Claude",
+     "en": "Explore page in Claude"
+    },
+    "text": {
+     "nl": "Een pagina waar je artifacts van collega's (documenten, dashboards, kleine apps) vindt en aanpast. In bèta voor Claude Team en Enterprise op web en desktop; nog niet in de EU en het VK.",
+     "en": "A page where you find and adapt colleagues' artifacts (documents, dashboards, small apps). In beta for Claude Team and Enterprise on web and desktop; not yet in the EU and the UK."
+    },
+    "sources": [
+     {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "official": false
+     }
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "nl": "Een Moskous softwarebedrijf lokte werkzoekenden uit Afrika en Latijns-Amerika met nepvacatures naar het Russische leger, met hulp van AI. Anthropic, OpenAI en Meta legden het samen bloot.\n\nOok in De AI Courant van vandaag:\n• Brussel stelt de Quality Jobs Act voor: een algoritme mag niet over ontslag beslissen\n• Chatbots gaan vaker over de grens als schade wordt verpakt als bedrijfsbeleid\n• Britse toezichthouder dwingt Meta: concurrerende AI-assistenten blijven op WhatsApp\n\nHet laatste AI-nieuws lees je dagelijks op De AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-16&utm_source=linkedin\n\n#AI #Cybersecurity #EU #Werk",
+  "en": "A Moscow software firm used AI to lure job seekers from Africa and Latin America with fake job ads into the Russian army. Anthropic, OpenAI and Meta exposed it together.\n\nAlso in today's AI Courant:\n• Brussels proposes the Quality Jobs Act: an algorithm may not decide on dismissals\n• Chatbots cross the line more often when harm is dressed up as company policy\n• UK regulator forces Meta: rival AI assistants stay on WhatsApp\n\nRead the latest AI news every day in The AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-16&lang=en&utm_source=linkedin\n\n#AI #Cybersecurity #EU #FutureOfWork"
+ }
+}
