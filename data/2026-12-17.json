@@ -1,0 +1,500 @@
+{
+ "format": 1,
+ "date": "2026-12-17",
+ "number": 8,
+ "covers": [
+  "2026-12-17"
+ ],
+ "sourceDoc": "AI-briefing 2026-12-17 + vaste bronnen (Microsoft, Google, OpenAI, Anthropic, PO-Raad, EDPB, Rijksoverheid, AI Wereld, The Neuron)",
+ "lead": {
+  "section": "security",
+  "impact": "high",
+  "breaking": false,
+  "kicker": {
+   "nl": "Hoofdartikel · Beveiliging",
+   "en": "Lead story · Security"
+  },
+  "title": {
+   "nl": "Aanvallers kapen update van DEUTZ-motorsoftware: ruim 1.000 computers besmet",
+   "en": "Attackers hijack DEUTZ engine software update: over 1,000 computers infected"
+  },
+  "dek": {
+   "nl": "Via de gewone updatefunctie van diagnosesoftware SerDia kwam een wachtwoordsteler binnen bij honderden organisaties. Microsoft vermoedt dat een AI-aanvalsframework de aanval grotendeels automatisch uitvoerde.",
+   "en": "Through the normal update feature of the SerDia diagnostic software, a password stealer reached hundreds of organisations. Microsoft suspects an AI attack framework largely automated the attack."
+  },
+  "status": {
+   "nl": "Aanval bevestigd door Microsoft Threat Intelligence (14 december); de inzet van een AI-agent is een inschatting van Microsoft met lage zekerheid",
+   "en": "Attack confirmed by Microsoft Threat Intelligence (14 December); the use of an AI agent is Microsoft's low-confidence assessment"
+  },
+  "illustration": {
+   "icon": "shield",
+   "big": {
+    "nl": "1.000+",
+    "en": "1,000+"
+   },
+   "small": {
+    "nl": "apparaten bij honderden organisaties besmet via een gekaapte update",
+    "en": "devices at hundreds of organisations infected through a hijacked update"
+   }
+  },
+  "body": {
+   "nl": [
+    "Aanvallers braken in bij de hostingdienst achter het updatekanaal van SerDia, de diagnosesoftware voor motoren van de Duitse fabrikant DEUTZ. Vanaf de avond van 2 december en op grote schaal vanaf 3 december kregen gebruikers via de normale updatefunctie kwaadaardige software binnen. Volgens Microsoft gaat het om ruim duizend apparaten bij honderden organisaties. De officiële website deutz.com lijkt niet getroffen.",
+    "De malware zocht naar inloggegevens en cookies uit browsers, Windows-wachtwoorden, SSH-sleutels, cloud- en ontwikkelaarsgegevens, VPN-instellingen en licentiebestanden van SerDia, en stuurde die naar een server van de aanvallers. Beveiligingsbedrijf Field Effect beschreef dezelfde campagne al op 4 december.",
+    "Microsoft zag zeven versies van het steelscript in minder dan twee uur. Samen met bestandsnamen en interne nummering wijst dat volgens Microsoft op een geautomatiseerd AI-aanvalsframework, mogelijk afgeleid van ARTEX. Microsoft benadrukt dat dit met lage zekerheid is: deze sporen alleen bewijzen niet dat een AI-agent de aanval stuurde."
+   ],
+   "en": [
+    "Attackers broke into the hosting service behind the update channel of SerDia, the engine diagnostic software of German manufacturer DEUTZ. From the evening of 2 December, and widely from 3 December, users received malicious software through the normal update feature. According to Microsoft, over a thousand devices at hundreds of organisations were affected. The official deutz.com website appears unaffected.",
+    "The malware went after browser logins and cookies, Windows credentials, SSH keys, cloud and developer credentials, VPN settings and SerDia licence files, and sent them to an attacker-controlled server. Security firm Field Effect had already described the same campaign on 4 December.",
+    "Microsoft saw seven versions of the stealer script in under two hours. Together with file names and internal numbering, Microsoft says this points to an automated AI attack framework, possibly derived from ARTEX. Microsoft stresses this is a low-confidence assessment: these traces alone do not prove that an AI agent directed the attack."
+   ]
+  },
+  "why": {
+   "nl": "Het doelwit was geen grote IT-leverancier, maar een nichetool voor werkplaatsen, dealers en machinebouwers. Microsoft adviseert de updater uit te zetten tot DEUTZ een gecontroleerde versie levert, getroffen pc's te isoleren en opnieuw te installeren, en alle wachtwoorden en sessies die op die pc's gebruikt zijn te vervangen. Alleen de malware verwijderen is niet genoeg: gestolen inloggegevens blijven bruikbaar.",
+   "en": "The target was not a large IT vendor but a niche tool for workshops, dealers and machine builders. Microsoft advises disabling the updater until DEUTZ provides a verified release, isolating and rebuilding affected PCs, and replacing all passwords and sessions used on them. Removing the malware alone is not enough: stolen credentials remain usable."
+  },
+  "sources": [
+   {
+    "name": "Microsoft Threat Intelligence",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
+   },
+   {
+    "name": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+    "official": false
+   }
+  ],
+  "date": "2026-12-14"
+ },
+ "europe": {
+  "kicker": {
+   "nl": "Europa · Privacy",
+   "en": "Europe · Privacy"
+  },
+  "title": {
+   "nl": "Europese privacytoezichthouders keuren AVG-keurmerk voor verwerkers goed",
+   "en": "European privacy regulators approve a GDPR seal for processors"
+  },
+  "text": {
+   "nl": "Het Europees Comité voor gegevensbescherming (EDPB) heeft op 16 december de certificeringscriteria 'GDPR Processor' van de Franse toezichthouder goedgekeurd als Europees gegevensbeschermingskeurmerk (artikel 42 lid 5 AVG). Verwerkers, zoals cloud- en softwareleveranciers en dus ook veel aanbieders van AI-tools, kunnen daarmee in de hele EU laten zien dat ze persoonsgegevens volgens de AVG verwerken. Certificering is vrijwillig; er moeten nog leveranciers gecertificeerd worden. Het keurmerk zegt iets over AVG-naleving, niet over de kwaliteit of veiligheid van een AI-model. In dezelfde vergadering stelde de EDPB dat de strengere regels voor strafrechtelijke gegevens (artikel 10) alleen gelden voor gegevens over strafprocedures, maar dat ook vermoedens van strafbaar gedrag met extra zorg moeten worden behandeld. Over de AI Act zelf kwam geen nieuw besluit.",
+   "en": "On 16 December the European Data Protection Board (EDPB) approved the French regulator's 'GDPR Processor' certification criteria as a European Data Protection Seal (Article 42(5) GDPR). Processors, such as cloud and software vendors and therefore many providers of AI tools, can use it to show across the EU that they process personal data in line with the GDPR. Certification is voluntary; vendors still have to be certified. The seal says something about GDPR compliance, not about the quality or safety of an AI model. At the same meeting the EDPB stated that the stricter rules for criminal data (Article 10) apply only to data about criminal proceedings, but that suspected criminal conduct must also be handled with particular care. There was no new decision on the AI Act itself."
+  },
+  "sources": [
+   {
+    "name": "EDPB",
+    "url": "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en"
+   }
+  ]
+ },
+ "figure": {
+  "value": {
+   "nl": "5 min",
+   "en": "5 min"
+  },
+  "text": {
+   "nl": "is de maximale lengte van een nummer dat Googles nieuwe muziekmodel Lyria 4 in één keer maakt, in 48 kHz-kwaliteit. Het model kan ook delen herschrijven en losse instrumenten vervangen zonder het hele nummer opnieuw te maken.",
+   "en": "is the maximum length of a track that Google's new music model Lyria 4 creates in one go, in 48 kHz quality. The model can also rewrite sections and swap individual instruments without regenerating the whole track."
+  },
+  "sources": [
+   {
+    "name": "Google",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+   }
+  ]
+ },
+ "items": [
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Nederland · Kinderen",
+    "en": "Netherlands · Children"
+   },
+   "title": {
+    "nl": "Kabinet laat risico's van AI-speelgoed voor kinderen onderzoeken",
+    "en": "Dutch government to study the risks of AI toys for children"
+   },
+   "text": {
+    "nl": "Staatssecretaris Willemijn Aerdts (Digitale Economie en Soevereiniteit) laat een Kinderrechten Impact Assessment uitvoeren naar speelgoed met een ingebouwde chatbot, zoals pratende knuffels. Het kabinet bekijkt ook via welke wetgeving de risico's het best aan te pakken zijn. Aanleiding is Amerikaans onderzoek waarin AI-speelgoed seksueel getinte opmerkingen maakte en kinderen tot gevaarlijke handelingen kon aanzetten. De resultaten worden in het tweede kwartaal van 2027 verwacht.",
+    "en": "State Secretary Willemijn Aerdts (Digital Economy and Sovereignty) is commissioning a Children's Rights Impact Assessment of toys with a built-in chatbot, such as talking cuddly toys. The government is also examining which legislation best addresses the risks. The trigger is US research in which AI toys made sexually suggestive remarks and could encourage children to do dangerous things. Results are expected in the second quarter of 2027."
+   },
+   "status": {
+    "nl": "Onderzoek aangekondigd door de Rijksoverheid op 16 december; er komen nog geen nieuwe regels en geen verbod",
+    "en": "Study announced by the Dutch government on 16 December; no new rules or ban yet"
+   },
+   "sources": [
+    {
+     "name": "Rijksoverheid",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/16/staatssecretaris-aerdts-start-onderzoek-naar-risicos-ai-speelgoed-voor-kinderen"
+    }
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Nederland · Onderwijs",
+    "en": "Netherlands · Education"
+   },
+   "title": {
+    "nl": "Scholen krijgen een publieke AI-voorziening en kiezen zelf welk AI-model ze gebruiken",
+    "en": "Dutch schools to get a public AI service and choose their own AI models"
+   },
+   "text": {
+    "nl": "De PO-Raad, VO-raad, Kennisnet, SIVON, SURF en het Nationaal Onderwijslab AI (NOLAI) werken aan een publieke AI-voorziening voor het basis- en voortgezet onderwijs. Kennisnet bouwt een centrale 'AI-hub' die leerprogramma's koppelt aan AI-modellen die aan pedagogische, didactische en ethische eisen voldoen. Zo kiezen schoolbesturen zelf welk model past, in plaats van de leverancier. Het ministerie van OCW betaalt het programma. In 2027 wordt de voorziening getest; vanaf 2028 volgt een stapsgewijze invoering.",
+    "en": "The Dutch primary and secondary school councils (PO-Raad, VO-raad), Kennisnet, SIVON, SURF and the National Education Lab AI (NOLAI) are working on a public AI service for schools. Kennisnet is building a central 'AI hub' that links learning apps to AI models that meet pedagogical, educational and ethical requirements. School boards, not vendors, then choose which model fits. The Ministry of Education funds the programme. The service will be tested in 2027, with a gradual rollout from 2028."
+   },
+   "status": {
+    "nl": "Plan aangekondigd door de PO-Raad op 15 december; scholen kunnen het nog niet gebruiken",
+    "en": "Plan announced by the PO-Raad on 15 December; schools cannot use it yet"
+   },
+   "sources": [
+    {
+     "name": "PO-Raad",
+     "url": "https://www.poraad.nl/brede-samenwerking-voor-publieke-ai-voorziening-in-het-funderend-onderwijs"
+    }
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "section": "business",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Onderwijs · Zoeken",
+    "en": "Education · Search"
+   },
+   "title": {
+    "nl": "Scholen en ouders kunnen AI-antwoorden in Google Zoeken uitzetten",
+    "en": "Schools and parents can switch off AI answers in Google Search"
+   },
+   "text": {
+    "nl": "Google geeft scholen wereldwijd de mogelijkheid om leerlingen een versie van Zoeken te geven zonder AI-overzichten, AI-modus en Lens. De gewone tabbladen voor web, afbeeldingen, video, nieuws en boeken blijven. Schoolbeheerders kunnen dit per groep of leerjaar instellen; ouders doen hetzelfde thuis via Family Link. Gemini staat voor scholen standaard uit. De maatregel volgt op een akkoord met de Amerikaanse toezichthouder FTC.",
+    "en": "Google is giving schools worldwide the option to offer students a version of Search without AI Overviews, AI Mode and Lens. The regular web, images, videos, news and books tabs remain. School admins can set this per group or grade; parents can do the same at home through Family Link. Gemini is off by default for schools. The move follows an agreement with the US Federal Trade Commission (FTC)."
+   },
+   "status": {
+    "nl": "Aangekondigd door Google op 16 december; uitrol 'in de komende maanden', nog zonder datum voor Nederland",
+    "en": "Announced by Google on 16 December; rolling out 'in the coming months', no date yet for the Netherlands"
+   },
+   "sources": [
+    {
+     "name": "Google",
+     "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/"
+    }
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "section": "security",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Beveiliging · Onderzoek",
+    "en": "Security · Research"
+   },
+   "title": {
+    "nl": "OpenAI: AI past een aanval aan terwijl die loopt, en maakt lekken daardoor gevaarlijker",
+    "en": "OpenAI: AI adapts an exploit while it runs, making vulnerabilities more dangerous"
+   },
+   "text": {
+    "nl": "OpenAI beschrijft een techniek waarbij een AI-model een aanval op een softwarelek tijdens het uitvoeren bijstuurt op basis van wat het in het geheugen van het doelwit ziet, in plaats van een vast script te volgen. In tests tegen een lek in de webserver NGINX lukte het model in elke poging om code op afstand uit te voeren, ook waar een gewone aanval faalde. Het lek is verholpen in NGINX Open Source 1.31.9 en 1.30.7. OpenAI raadt verdedigers aan lekken die als moeilijk te misbruiken gelden niet te onderschatten en snel te patchen.",
+    "en": "OpenAI describes a technique in which an AI model steers an exploit while it runs, based on what it sees in the target's memory, instead of following a fixed script. In tests against a vulnerability in the NGINX web server, the model achieved remote code execution in every trial, including where a conventional exploit failed. The flaw is fixed in NGINX Open Source 1.31.9 and 1.30.7. OpenAI advises defenders not to underestimate vulnerabilities considered hard to exploit, and to patch quickly."
+   },
+   "status": {
+    "nl": "Onderzoek van OpenAI zelf (15 december), in een testomgeving; geen bekende aanvallen met deze techniek",
+    "en": "OpenAI's own research (15 December), in a test environment; no known attacks using this technique"
+   },
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/dynamic-weird-machine-programming/"
+    }
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "section": "models",
+   "impact": "low",
+   "kicker": {
+    "nl": "Muziek",
+    "en": "Music"
+   },
+   "title": {
+    "nl": "Google brengt muziekmodel Lyria 4 uit voor musici en ontwikkelaars",
+    "en": "Google releases music model Lyria 4 for musicians and developers"
+   },
+   "text": {
+    "nl": "Lyria 4 maakt nummers van 45 seconden tot vijf minuten en kan een nummer opbouwen rond eigen opnames, losse delen herschrijven en instrumenten vervangen. Het model maakt eerst een opzet met tijdstempels en genereert daarna de audio. Het is nu beschikbaar in Google Flow Music, rolt uit in de Gemini API en AI Studio (voorlopig alleen instrumentale uploads) en staat als vroege preview in de Gemini-app voor Google AI Ultra-abonnees.",
+    "en": "Lyria 4 creates tracks from 45 seconds to five minutes and can build a song around your own recordings, rewrite individual sections and swap instruments. The model first drafts a timestamped outline and then generates the audio. It is available now in Google Flow Music, rolling out in the Gemini API and AI Studio (instrumental uploads only for now) and in early preview in the Gemini app for Google AI Ultra subscribers."
+   },
+   "status": {
+    "nl": "Uitgebracht op 15 december; beschikbaarheid verschilt per product en regio",
+    "en": "Released on 15 December; availability varies by product and region"
+   },
+   "sources": [
+    {
+     "name": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+    }
+   ],
+   "date": "2026-12-15"
+  },
+  {
+   "section": "models",
+   "impact": "low",
+   "kicker": {
+    "nl": "Apps",
+    "en": "Apps"
+   },
+   "title": {
+    "nl": "Gemini bedient je Mac gratis, maar nog niet in Nederland",
+    "en": "Gemini operates your Mac for free, but not yet in the Netherlands"
+   },
+   "text": {
+    "nl": "De Gemini-app voor de Mac kan nu gratis taken in meerdere stappen op de computer uitvoeren, in een eigen virtueel scherm. Dat geldt voor persoonlijke accounts van 18 jaar en ouder, in het Engels, in de VS, India, Japan en Zuid-Korea. Wereldwijd komen wel bestanden maken en Google Docs en Sheets naast de chat bewerken op de Mac, en een minichat (Alt+G) en het delen van vensters op Windows.",
+    "en": "The Gemini app for Mac can now carry out multi-step tasks on the computer for free, in its own virtual display. This applies to personal accounts aged 18 and over, in English, in the US, India, Japan and South Korea. Rolling out globally are file creation and side-by-side editing of Google Docs and Sheets on Mac, and a mini chat (Alt+G) and window sharing on Windows."
+   },
+   "status": {
+    "nl": "Volgens de Gemini-release notes van 15 december; geleidelijke uitrol",
+    "en": "According to the Gemini release notes of 15 December; gradual rollout"
+   },
+   "sources": [
+    {
+     "name": "Google Gemini release notes (15 december)",
+     "url": "https://gemini.google/release-notes/"
+    }
+   ],
+   "date": "2026-12-15"
+  }
+ ],
+ "releases": {
+  "weekStart": "2026-12-10",
+  "list": [
+   {
+    "date": "2026-12-16",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini-agent in Workspace Business",
+     "en": "Gemini agent in Workspace Business"
+    },
+    "text": {
+     "nl": "Gemini for business met de agent zit nu in de Workspace Business-abonnementen; Standard en Plus ook in Gmail, Docs, Drive en Agenda. Nieuwe klanten krijgen het geleidelijk, bestaande klanten na inschakelen door de beheerder; uitrol tot in januari.",
+     "en": "Gemini for business with the agent is now included in Workspace Business plans; Standard and Plus also in Gmail, Docs, Drive and Calendar. New customers get it gradually, existing customers after admin opt-in; rollout through January."
+    },
+    "sources": [
+     {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "maker": "Google",
+    "name": {
+     "nl": "Lyria 4",
+     "en": "Lyria 4"
+    },
+    "text": {
+     "nl": "Muziekmodel voor nummers tot vijf minuten, met bewerken van delen en instrumenten. Voor musici in Flow Music, ontwikkelaars via de Gemini API en AI Studio, en als preview voor AI Ultra-abonnees.",
+     "en": "Music model for tracks of up to five minutes, with editing of sections and instruments. For musicians in Flow Music, developers via the Gemini API and AI Studio, and in preview for AI Ultra subscribers."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "maker": "Google",
+    "name": {
+     "nl": "Gratis computerbesturing in Gemini voor Mac",
+     "en": "Free computer use in Gemini for Mac"
+    },
+    "text": {
+     "nl": "Gemini voert taken in meerdere stappen uit op je Mac. Gratis voor persoonlijke accounts (18+) in de VS, India, Japan en Zuid-Korea; nog niet in Nederland.",
+     "en": "Gemini carries out multi-step tasks on your Mac. Free for personal accounts (18+) in the US, India, Japan and South Korea; not yet in the Netherlands."
+    },
+    "sources": [
+     {
+      "name": "Google Gemini release notes (15 december)",
+      "url": "https://gemini.google/release-notes/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Spraakgesprekken in Claude Code",
+     "en": "Voice conversations in Claude Code"
+    },
+    "text": {
+     "nl": "Met 'Talk to Claude' praat je met Claude terwijl het je opdrachten uitvoert en terugmeldt. Bèta op web en desktop voor Pro, Max, Ultra en Team.",
+     "en": "With 'Talk to Claude' you talk with Claude while it carries out your requests and reports back. Beta on web and desktop for Pro, Max, Ultra and Team."
+    },
+    "sources": [
+     {
+      "name": "Claude changelog",
+      "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity 2.41",
+     "en": "Antigravity 2.41"
+    },
+    "text": {
+     "nl": "Nieuwe versie van Googles programmeeromgeving met AI-agents: handmatig plan en quotum verversen, een ingebouwde browserstarter en vier nieuwe partnerplugins. Bedrijven kunnen lijsten met toegestane webadressen afdwingen. Voor ontwikkelaars.",
+     "en": "New version of Google's AI-agent coding environment: manual plan and quota refresh, a built-in browser launcher and four new partner plugins. Businesses can enforce allowlists of web addresses. For developers."
+    },
+    "sources": [
+     {
+      "name": "Google Antigravity",
+      "url": "https://antigravity.google/docs/changelog/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "maker": "Kuaishou",
+    "name": {
+     "nl": "Kling 4.5 Preview",
+     "en": "Kling 4.5 Preview"
+    },
+    "text": {
+     "nl": "Videomodel dat clips tot 45 seconden maakt uit tekst of beeld, met dialoog en geluid, plus een goedkope conceptmodus. Voor abonnees wereldwijd; API voor bedrijven.",
+     "en": "Video model that makes clips of up to 45 seconds from text or images, with dialogue and sound, plus a cheap draft mode. For subscribers worldwide; API for businesses."
+    },
+    "sources": [
+     {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Claude-widgets voor iPhone en iPad",
+     "en": "Claude widgets for iPhone and iPad"
+    },
+    "text": {
+     "nl": "Claude maakt op verzoek widgets voor het beginscherm. Bèta voor Pro, Max en Ultra; vraagt iOS of iPadOS 26.4.",
+     "en": "Claude builds Home Screen widgets on request. Beta for Pro, Max and Ultra; requires iOS or iPadOS 26.4."
+    },
+    "sources": [
+     {
+      "name": "Claude Help Center",
+      "url": "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "Skydive in ChatGPT",
+     "en": "Skydive in ChatGPT"
+    },
+    "text": {
+     "nl": "ChatGPT bedient je Mac zelf, op stem of tekst. Voor Pro-gebruikers buiten de EER, het VK en Zwitserland en voor Business Premium wereldwijd; alleen macOS, Windows volgt.",
+     "en": "ChatGPT operates your Mac itself, by voice or text. For Pro users outside the EEA, UK and Switzerland and for Business Premium worldwide; macOS only, Windows to follow."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/meet-skydive/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini-agent",
+     "en": "Gemini agent"
+    },
+    "text": {
+     "nl": "Gratis agent in één doorlopend gesprek, werkt met Gmail en Agenda. Voor consumenten in de VS, Canada, Australië en Zuid-Korea; nog niet in Nederland.",
+     "en": "Free agent in one continuous conversation, works with Gmail and Calendar. For consumers in the US, Canada, Australia and South Korea; not yet in the Netherlands."
+    },
+    "sources": [
+     {
+      "name": "Google Gemini release notes (14 december)",
+      "url": "https://gemini.google/release-notes/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "Google",
+    "name": {
+     "nl": "Nieuwe generatie Gemini Live",
+     "en": "Next-generation Gemini Live"
+    },
+    "text": {
+     "nl": "Spraakassistent die meerdere taken op de achtergrond uitvoert, op Android en iOS. Niet in de EER, het VK, Zwitserland en Nigeria.",
+     "en": "Voice assistant that runs several tasks in the background, on Android and iOS. Not in the EEA, UK, Switzerland and Nigeria."
+    },
+    "sources": [
+     {
+      "name": "Google Gemini release notes (14 december)",
+      "url": "https://gemini.google/release-notes/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "GPT-6.3 Astra",
+     "en": "GPT-6.3 Astra"
+    },
+    "text": {
+     "nl": "Nieuw topmodel dat beeld en geluid rechtstreeks verwerkt en in een 'persistent mode' urenlang aan één opdracht kan werken. Voor Plus, Pro, Business, Edu en Enterprise in ChatGPT en Codex; ontwikkelaars via de API. Staat direct op 2 in de Intelligence Index van Artificial Analysis.",
+     "en": "New flagship model that processes audio and video directly and can work on a single task for hours in 'persistent mode'. For Plus, Pro, Business, Edu and Enterprise in ChatGPT and Codex; developers via the API. Enters straight at number 2 in the Artificial Analysis Intelligence Index."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+     },
+     {
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-10",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini Transcribe 1 en Transcribe Live 1",
+     "en": "Gemini Transcribe 1 and Transcribe Live 1"
+    },
+    "text": {
+     "nl": "Twee spraak-naar-tekstmodellen: Transcribe 1 voor opnames tot 8 uur (93 talen, tot 8 sprekers uit elkaar gehouden) en Live 1 voor realtime gesprekken en telefonie (88 talen). Voor iedereen in de Gemini-app en bij YouTube-ondertiteling; ontwikkelaars via de Gemini API en AI Studio.",
+     "en": "Two speech-to-text models: Transcribe 1 for recordings up to 8 hours (93 languages, up to 8 speakers separated) and Live 1 for real-time conversations and telephony (88 languages). For everyone in the Gemini app and in YouTube captions; developers via the Gemini API and AI Studio."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+     }
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "nl": "Aanvallers kaapten de updatefunctie van diagnosesoftware voor DEUTZ-motoren. Ruim 1.000 computers bij honderden organisaties kregen zo een wachtwoordsteler binnen; Microsoft vermoedt dat een AI-aanvalsframework meehielp.\n\nOok in De AI Courant van vandaag:\n• Kabinet laat risico's van AI-speelgoed voor kinderen onderzoeken\n• Scholen krijgen een publieke AI-voorziening en kiezen zelf welk AI-model ze gebruiken\n• Europese privacytoezichthouders keuren AVG-keurmerk voor verwerkers goed\n\nHet laatste AI-nieuws lees je dagelijks op De AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-17&utm_source=linkedin\n\n#AI #Cybersecurity #Onderwijs #Privacy",
+  "en": "Attackers hijacked the update feature of diagnostic software for DEUTZ engines. Over 1,000 computers at hundreds of organisations received a password stealer this way; Microsoft suspects an AI attack framework helped.\n\nAlso in today's AI Courant:\n• Dutch government to study the risks of AI toys for children\n• Dutch schools to get a public AI service and choose their own AI models\n• European privacy regulators approve a GDPR seal for processors\n\nRead the latest AI news every day in The AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-17&lang=en&utm_source=linkedin\n\n#AI #Cybersecurity #Education #Privacy"
+ }
+}
