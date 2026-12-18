@@ -1,0 +1,506 @@
+{
+ "format": 1,
+ "date": "2026-12-18",
+ "number": 9,
+ "covers": [
+  "2026-12-18"
+ ],
+ "sourceDoc": "AI-briefing 2026-12-18 + vaste bronnen (NCSC, Europese Commissie, Anthropic, Google, OpenAI, FTC, Rhode Island Attorney General)",
+ "lead": {
+  "section": "security",
+  "impact": "high",
+  "breaking": false,
+  "kicker": {
+   "nl": "Hoofdartikel · Beveiliging",
+   "en": "Lead story · Security"
+  },
+  "title": {
+   "nl": "Privacywaakhond telt ruim 500 datalekken door cyberaanvallen in één week en wijst naar AI",
+   "en": "Dutch privacy watchdog counts over 500 data breaches from cyberattacks in one week and points to AI"
+  },
+  "dek": {
+   "nl": "Over heel 2025 waren het er zo'n 2.500. Volgens de Autoriteit Persoonsgegevens maken aanvallers steeds vaker gebruik van AI-agents, waardoor aanvallen sneller en grootschaliger worden.",
+   "en": "In the whole of 2025 there were about 2,500. According to the Dutch Data Protection Authority, attackers increasingly use AI agents, making attacks faster and larger in scale."
+  },
+  "status": {
+   "nl": "Bevestigd door de Autoriteit Persoonsgegevens (17 december), gemeld door NOS en BNR",
+   "en": "Confirmed by the Dutch Data Protection Authority (17 December), reported by NOS and BNR"
+  },
+  "illustration": {
+   "icon": "shield",
+   "big": {
+    "nl": "500+",
+    "en": "500+"
+   },
+   "small": {
+    "nl": "datalekken door cyberaanvallen in één week, tegen zo'n 2.500 in heel 2025",
+    "en": "data breaches from cyberattacks in one week, against about 2,500 in all of 2025"
+   }
+  },
+  "body": {
+   "nl": [
+    "De Autoriteit Persoonsgegevens (AP) kreeg in één week meer dan 500 meldingen van datalekken die door een cyberaanval zijn ontstaan. Over heel 2025 waren dat er ongeveer 2.500, gemiddeld zo'n 47 per week.",
+    "In de meldingen ziet de AP aanwijzingen dat aanvallers AI inzetten. Criminelen gebruiken AI-agents: programma's die deels zelfstandig handelen en zo aanvallen sneller en op grotere schaal uitvoeren. Vorige maand ontving de AP een melding van een grote cyberaanval waarbij gegevens van bijna 3 miljoen mensen werden gestolen.",
+    "Vicevoorzitter Monique Verdier noemt AI-gestuurde aanvallen een serieuze dreiging: de vraag is niet óf zo'n aanval gebeurt, maar wanneer. De AP roept organisaties op digitale weerbaarheid voorrang te geven."
+   ],
+   "en": [
+    "The Dutch Data Protection Authority (AP) received more than 500 reports of data breaches caused by a cyberattack in a single week. In the whole of 2025 there were about 2,500, an average of some 47 a week.",
+    "In the reports, the AP sees signs that attackers use AI. Criminals deploy AI agents: programs that act partly on their own and so carry out attacks faster and at greater scale. Last month the AP received a report of a large cyberattack in which data of nearly 3 million people was stolen.",
+    "Vice-chair Monique Verdier calls AI-driven attacks a serious threat: the question is not whether such an attack happens, but when. The AP urges organisations to give digital resilience priority."
+   ]
+  },
+  "why": {
+   "nl": "Het is voor het eerst dat de Nederlandse privacytoezichthouder de sterke stijging van datalekken zo direct koppelt aan AI-agents. Ook organisaties die zelf nauwelijks AI gebruiken, krijgen ermee te maken. Een datalek met risico voor betrokkenen moet binnen 72 uur bij de AP worden gemeld.",
+   "en": "It is the first time the Dutch privacy regulator links the sharp rise in data breaches this directly to AI agents. Organisations that hardly use AI themselves are affected too. A breach that poses a risk to the people involved must be reported to the AP within 72 hours."
+  },
+  "sources": [
+   {
+    "name": "NOS",
+    "url": "https://nos.nl/artikel/2644306-aantal-datalekken-schiet-omhoog-door-ai-ruim-500-in-een-week",
+    "official": false
+   },
+   {
+    "name": "BNR",
+    "url": "https://www.bnr.nl/podcast/tech-update/60126682/autoriteit-persoonsgegevens-waarschuwt-ruim-500-datalekken-door-cyberaanvallen-in-een-week",
+    "official": false
+   }
+  ],
+  "date": "2026-12-17"
+ },
+ "europe": {
+  "kicker": {
+   "nl": "Europa · Digitale regels",
+   "en": "Europe · Digital rules"
+  },
+  "title": {
+   "nl": "Brussel beboet TikTok met 1,91 miljard euro om verslavend ontwerp",
+   "en": "Brussels fines TikTok 1.91 billion euros over addictive design"
+  },
+  "text": {
+   "nl": "De Europese Commissie heeft TikTok op 17 december een boete van 1,91 miljard euro opgelegd onder de Digital Services Act (DSA). Volgens de Commissie heeft TikTok de schadelijke gevolgen van zijn verslavende ontwerp voor de lichamelijke en geestelijke gezondheid van gebruikers, vooral minderjarigen, verwaarloosd. Genoemd worden oneindig scrollen, automatisch afspelen, korte video's en sterk gepersonaliseerde feeds. TikTok moet zijn ontwerp aanpassen en effectieve grenzen aan het gebruik stellen. Dit is een DSA-besluit, geen AI Act-besluit; over de AI Act zelf kwam de afgelopen 48 uur geen nieuw besluit.",
+   "en": "On 17 December the European Commission fined TikTok 1.91 billion euros under the Digital Services Act (DSA). According to the Commission, TikTok neglected the harmful effects of its addictive design on the physical and mental health of users, especially minors. It cites infinite scroll, autoplay, short videos and highly personalised feeds. TikTok must adapt its design and set effective limits on use. This is a DSA decision, not an AI Act decision; there was no new decision on the AI Act itself in the past 48 hours."
+  },
+  "sources": [
+   {
+    "name": "Europese Commissie",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+   }
+  ]
+ },
+ "figure": {
+  "value": {
+   "nl": "$1 mld",
+   "en": "$1bn"
+  },
+  "text": {
+   "nl": "is de schikking die Google volgens de Amerikaanse toezichthouder FTC betaalt omdat Gemini zonder toestemming van ouders aanstond bij kinderen onder de 13. Het is de hoogste boete ooit onder de Amerikaanse kinderprivacywet COPPA.",
+   "en": "is the settlement Google pays, according to the US regulator FTC, because Gemini was switched on for children under 13 without parental consent. It is the largest penalty ever under the US children's privacy law COPPA."
+  },
+  "sources": [
+   {
+    "name": "FTC",
+    "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+   }
+  ]
+ },
+ "items": [
+  {
+   "section": "security",
+   "impact": "high",
+   "kicker": {
+    "nl": "Beveiliging · Windows",
+    "en": "Security · Windows"
+   },
+   "title": {
+    "nl": "NCSC: ook lek in Windows HTTP.sys nu actief misbruikt, patchen en herstarten",
+    "en": "Dutch NCSC: Windows HTTP.sys flaw now actively exploited too, patch and restart"
+   },
+   "text": {
+    "nl": "Het Nationaal Cyber Security Centrum heeft op 17 december zijn waarschuwing over Microsoft .NET Framework en Windows HTTP.sys bijgewerkt. Microsoft bevestigt nu dat ook het HTTP.sys-lek (CVE-2026-145705), waarmee aanvallers geheimen zoals sleutels uit het servergeheugen kunnen lezen, actief wordt misbruikt. Het .NET-lek (CVE-2026-142748) werd al massaal misbruikt, onder meer door een worm. Het NCSC adviseert beide updates te installeren en de server te herstarten, ongepatchte systemen als gecompromitteerd te behandelen en te zoeken naar misbruik vanaf 8 december. Voor Windows Server 2012 en 2012 R2 is er geen patch.",
+    "en": "On 17 December the Dutch National Cyber Security Centre updated its warning about Microsoft .NET Framework and Windows HTTP.sys. Microsoft now confirms that the HTTP.sys flaw (CVE-2026-145705), which lets attackers read secrets such as keys from server memory, is also being actively exploited. The .NET flaw (CVE-2026-142748) was already being mass-exploited, including by a worm. The NCSC advises installing both updates and restarting the server, treating unpatched systems as compromised and checking for misuse from 8 December. There is no patch for Windows Server 2012 and 2012 R2."
+   },
+   "status": {
+    "nl": "Actief misbruik bevestigd; update van het NCSC-bericht op 17 december",
+    "en": "Active exploitation confirmed; NCSC alert updated on 17 December"
+   },
+   "sources": [
+    {
+     "name": "NCSC",
+     "url": "https://www.ncsc.nl/alerts/update-actief-misbruik-van-kwetsbaarheid-in-microsoft-net-framework"
+    }
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "section": "rules",
+   "impact": "high",
+   "kicker": {
+    "nl": "VS · Rechtszaak",
+    "en": "US · Lawsuit"
+   },
+   "title": {
+    "nl": "Vier Amerikaanse staten willen onafhankelijk toezicht op negen AI-ontwikkelaars",
+    "en": "Four US states seek independent oversight of nine AI developers"
+   },
+   "text": {
+    "nl": "De procureurs-generaal van Rhode Island, Kentucky, New Mexico en New Hampshire hebben een rechtszaak aangespannen tegen onder meer Anthropic, Google, OpenAI, Meta en SpaceX en de Chinese bedrijven Alibaba, DeepSeek, Moonshot AI en Z.ai. Ze vragen de rechter het trainen en uitbrengen van nieuwe hoog-risico-AI stil te leggen tot onafhankelijk is vastgesteld dat die redelijk veilig is, met door de bedrijven betaalde toezichthouders. Ook eisen ze openbaarmaking van veiligheidsincidenten, minstens 10 procent rekenkracht voor veiligheidsonderzoek en bescherming van klokkenluiders. De staten vragen geen geldboetes en richten zich niet op gewone zakelijke AI-toepassingen.",
+    "en": "The attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire have sued companies including Anthropic, Google, OpenAI, Meta and SpaceX, and Chinese firms Alibaba, DeepSeek, Moonshot AI and Z.ai. They ask the court to halt training and release of new high-risk AI until it is independently shown to be reasonably safe, with company-funded monitors. They also demand disclosure of safety incidents, at least 10 percent of computing power for safety research and protection for whistleblowers. The states seek no financial penalties and do not target ordinary commercial AI use."
+   },
+   "status": {
+    "nl": "Zaak ingediend op 16 december bij de federale rechter in Rhode Island; de beschuldigingen zijn nog niet door een rechter getoetst",
+    "en": "Suit filed on 16 December in federal court in Rhode Island; the allegations have not yet been tested by a court"
+   },
+   "sources": [
+    {
+     "name": "Rhode Island Attorney General",
+     "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+    }
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Privacy · Kinderen",
+    "en": "Privacy · Children"
+   },
+   "title": {
+    "nl": "Google schikt voor recordbedrag van $1 miljard: Gemini stond zonder toestemming aan bij kinderen",
+    "en": "Google settles for a record $1 billion: Gemini was on for children without consent"
+   },
+   "text": {
+    "nl": "Volgens de Amerikaanse toezichthouder FTC zette Google Gemini en een Gemini-functie in Zoeken standaard aan voor kinderen onder de 13, zonder ouders en scholen goed te informeren of toestemming te vragen. Google moet een versie van Zoeken zonder AI-chat aanbieden, ouders Gemini laten aan- en uitzetten en zonder toestemming verzamelde kindergegevens verwijderen. Gisteren meldden we al dat scholen en ouders AI in Zoeken kunnen uitzetten; nu is ook het bedrag van de schikking bekend.",
+    "en": "According to the US regulator FTC, Google switched on Gemini and a Gemini feature in Search by default for children under 13, without properly informing parents and schools or asking for consent. Google must offer a version of Search without AI chat, let parents switch Gemini on and off, and delete children's data collected without consent. Yesterday we reported that schools and parents can switch off AI in Search; now the size of the settlement is known as well."
+   },
+   "status": {
+    "nl": "Schikking aangekondigd door de FTC op 16 december; de rechter moet die nog goedkeuren",
+    "en": "Settlement announced by the FTC on 16 December; it still needs court approval"
+   },
+   "sources": [
+    {
+     "name": "FTC",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+    }
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "section": "models",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Modellen · Spraak",
+    "en": "Models · Voice"
+   },
+   "title": {
+    "nl": "Google brengt spraakmodellen uit voor telefoon- en voice-agents",
+    "en": "Google releases speech models for phone and voice agents"
+   },
+   "text": {
+    "nl": "Google introduceerde Gemini Live 1, een spraakmodel voor voice-agents dat volgens Google ruim 70 talen ondersteunt en tijdens een gesprek taken kan uitvoeren, zoals iets opzoeken. Het model draait ook de vernieuwde Gemini Live in de mobiele app. Daarnaast is er Gemini Live Duplex 1, dat tegelijk kan luisteren, kijken en praten, zodat je het kunt onderbreken. Dat model is vooral voor Engels gemaakt. Ontwikkelaars kunnen beide gebruiken via Google AI Studio en de Gemini API. Welke talen precies goed werken, noemt Google niet.",
+    "en": "Google introduced Gemini Live 1, a speech model for voice agents that according to Google supports over 70 languages and can carry out tasks during a conversation, such as looking something up. It also powers the updated Gemini Live in the mobile app. There is also Gemini Live Duplex 1, which can listen, see and talk at the same time, so you can interrupt it. That model is mainly built for English. Developers can use both via Google AI Studio and the Gemini API. Google does not say exactly which languages work well."
+   },
+   "status": {
+    "nl": "Beschikbaar voor ontwikkelaars sinds 16 december; prestaties zijn claims van Google",
+    "en": "Available to developers since 16 December; performance figures are Google's claims"
+   },
+   "sources": [
+    {
+     "name": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    }
+   ],
+   "date": "2026-12-16"
+  },
+  {
+   "section": "research",
+   "impact": "low",
+   "kicker": {
+    "nl": "Onderzoek · Biologie",
+    "en": "Research · Biology"
+   },
+   "title": {
+    "nl": "Anthropic deelt honderden door AI gevonden biologische ideeën, met tot $100 miljoen aan beurzen",
+    "en": "Anthropic shares hundreds of AI-found biology ideas, with up to $100 million in grants"
+   },
+   "text": {
+    "nl": "Anthropic publiceerde Claude Conjectures, een open catalogus van enkele honderden veelbelovende biologische vermoedens die AI-agents met Claude vonden. Het zijn onderbouwde ideeën, nog niet met experimenten getest. Onderzoeksgroepen van universiteiten en non-profits kunnen per vermoeden een beurs aanvragen: 120.000 dollar plus 100.000 dollar aan Claude-tegoed, in totaal tot 100 miljoen dollar. Resultaten, ook negatieve, moeten binnen zes maanden openbaar worden.",
+    "en": "Anthropic published Claude Conjectures, an open catalogue of several hundred promising biology conjectures found by AI agents using Claude. They are well-supported ideas not yet tested by experiment. University and non-profit research groups can apply for a grant per conjecture: 120,000 dollars plus 100,000 dollars in Claude credits, up to 100 million dollars in total. Results, including negative ones, must be made public within six months."
+   },
+   "status": {
+    "nl": "Aangekondigd door Anthropic op 17 december; aanvragen open, beoordeling vanaf januari",
+    "en": "Announced by Anthropic on 17 December; applications open, review from January"
+   },
+   "sources": [
+    {
+     "name": "Anthropic",
+     "url": "https://www.anthropic.com/conjectures"
+    }
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "section": "business",
+   "impact": "low",
+   "kicker": {
+    "nl": "Agents · Websites",
+    "en": "Agents · Websites"
+   },
+   "title": {
+    "nl": "Websites blokkeren ChatGPT-agents minder vaak, Amazon en eBay houden de deur dicht",
+    "en": "Websites block ChatGPT agents less often, Amazon and eBay keep the door shut"
+   },
+   "text": {
+    "nl": "Volgens OpenAI is het aantal blokkades van zijn ChatGPT-agents op de 1.000 grootste websites in november binnen een paar weken meer dan gehalveerd. OpenAI gaf geen cijfers. Amazon, eBay en United Airlines weren externe AI-agents nog steeds, onder meer tegen scraping en ter bescherming van klantgegevens. OpenAI ondertekent het verkeer van zijn agents, zodat sites via diensten als Cloudflare en Vercel kunnen nagaan dat het echt om een ChatGPT-agent gaat.",
+    "en": "According to OpenAI, blocking of its ChatGPT agents across the 1,000 largest websites more than halved within a few weeks in November. OpenAI gave no figures. Amazon, eBay and United Airlines still bar third-party AI agents, citing scraping and the protection of customer data. OpenAI signs its agents' traffic so that sites can verify through services such as Cloudflare and Vercel that it really is a ChatGPT agent."
+   },
+   "status": {
+    "nl": "Claim van OpenAI zonder cijfers, gemeld door Bloomberg en The Next Web",
+    "en": "OpenAI's claim without figures, reported by Bloomberg and The Next Web"
+   },
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-chatgpt-agents-website-bot-blocking-halved",
+     "official": false
+    },
+    {
+     "name": "OpenAI",
+     "url": "https://developers.openai.com/commerce/agent-access"
+    }
+   ],
+   "date": "2026-12-16"
+  }
+ ],
+ "releases": {
+  "weekStart": "2026-12-11",
+  "list": [
+   {
+    "date": "2026-12-16",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini Live 1 en Gemini Live Duplex 1",
+     "en": "Gemini Live 1 and Gemini Live Duplex 1"
+    },
+    "text": {
+     "nl": "Twee spraakmodellen voor ontwikkelaars die voice-agents bouwen, via Google AI Studio en de Gemini API. Live 1 ondersteunt volgens Google ruim 70 talen; Duplex 1 kan tegelijk luisteren, kijken en praten, maar is vooral voor Engels gemaakt.",
+     "en": "Two speech models for developers building voice agents, via Google AI Studio and the Gemini API. According to Google, Live 1 supports over 70 languages; Duplex 1 can listen, see and talk at the same time, but is mainly built for English."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-16",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini-agent in Workspace Business",
+     "en": "Gemini agent in Workspace Business"
+    },
+    "text": {
+     "nl": "Gemini for business met de agent zit nu in de Workspace Business-abonnementen; Standard en Plus ook in Gmail, Docs, Drive en Agenda. Nieuwe klanten krijgen het geleidelijk, bestaande klanten na inschakelen door de beheerder; uitrol tot in januari.",
+     "en": "Gemini for business with the agent is now included in Workspace Business plans; Standard and Plus also in Gmail, Docs, Drive and Calendar. New customers get it gradually, existing customers after admin opt-in; rollout through January."
+    },
+    "sources": [
+     {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "maker": "Google",
+    "name": {
+     "nl": "Lyria 4",
+     "en": "Lyria 4"
+    },
+    "text": {
+     "nl": "Muziekmodel voor nummers tot vijf minuten, met bewerken van delen en instrumenten. Voor musici in Flow Music, ontwikkelaars via de Gemini API en AI Studio, en als preview voor AI Ultra-abonnees.",
+     "en": "Music model for tracks of up to five minutes, with editing of sections and instruments. For musicians in Flow Music, developers via the Gemini API and AI Studio, and in preview for AI Ultra subscribers."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "maker": "Google",
+    "name": {
+     "nl": "Gratis computerbesturing in Gemini voor Mac",
+     "en": "Free computer use in Gemini for Mac"
+    },
+    "text": {
+     "nl": "Gemini voert taken in meerdere stappen uit op je Mac. Gratis voor persoonlijke accounts (18+) in de VS, India, Japan en Zuid-Korea; nog niet in Nederland.",
+     "en": "Gemini carries out multi-step tasks on your Mac. Free for personal accounts (18+) in the US, India, Japan and South Korea; not yet in the Netherlands."
+    },
+    "sources": [
+     {
+      "name": "Google Gemini release notes (15 december)",
+      "url": "https://gemini.google/release-notes/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Spraakgesprekken in Claude Code",
+     "en": "Voice conversations in Claude Code"
+    },
+    "text": {
+     "nl": "Met 'Talk to Claude' praat je met Claude terwijl het je opdrachten uitvoert en terugmeldt. Bèta op web en desktop voor Pro, Max, Ultra en Team.",
+     "en": "With 'Talk to Claude' you talk with Claude while it carries out your requests and reports back. Beta on web and desktop for Pro, Max, Ultra and Team."
+    },
+    "sources": [
+     {
+      "name": "Claude changelog",
+      "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity 2.41",
+     "en": "Antigravity 2.41"
+    },
+    "text": {
+     "nl": "Nieuwe versie van Googles programmeeromgeving met AI-agents: handmatig plan en quotum verversen, een ingebouwde browserstarter en vier nieuwe partnerplugins. Bedrijven kunnen lijsten met toegestane webadressen afdwingen. Voor ontwikkelaars.",
+     "en": "New version of Google's AI-agent coding environment: manual plan and quota refresh, a built-in browser launcher and four new partner plugins. Businesses can enforce allowlists of web addresses. For developers."
+    },
+    "sources": [
+     {
+      "name": "Google Antigravity",
+      "url": "https://antigravity.google/docs/changelog/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "maker": "Kuaishou",
+    "name": {
+     "nl": "Kling 4.5 Preview",
+     "en": "Kling 4.5 Preview"
+    },
+    "text": {
+     "nl": "Videomodel dat clips tot 45 seconden maakt uit tekst of beeld, met dialoog en geluid, plus een goedkope conceptmodus. Voor abonnees wereldwijd; API voor bedrijven.",
+     "en": "Video model that makes clips of up to 45 seconds from text or images, with dialogue and sound, plus a cheap draft mode. For subscribers worldwide; API for businesses."
+    },
+    "sources": [
+     {
+      "name": "TechNode",
+      "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Claude-widgets voor iPhone en iPad",
+     "en": "Claude widgets for iPhone and iPad"
+    },
+    "text": {
+     "nl": "Claude maakt op verzoek widgets voor het beginscherm. Bèta voor Pro, Max en Ultra; vraagt iOS of iPadOS 26.4.",
+     "en": "Claude builds Home Screen widgets on request. Beta for Pro, Max and Ultra; requires iOS or iPadOS 26.4."
+    },
+    "sources": [
+     {
+      "name": "Claude Help Center",
+      "url": "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "Skydive in ChatGPT",
+     "en": "Skydive in ChatGPT"
+    },
+    "text": {
+     "nl": "ChatGPT bedient je Mac zelf, op stem of tekst. Voor Pro-gebruikers buiten de EER, het VK en Zwitserland en voor Business Premium wereldwijd; alleen macOS, Windows volgt.",
+     "en": "ChatGPT operates your Mac itself, by voice or text. For Pro users outside the EEA, UK and Switzerland and for Business Premium worldwide; macOS only, Windows to follow."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/meet-skydive/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini-agent",
+     "en": "Gemini agent"
+    },
+    "text": {
+     "nl": "Gratis agent in één doorlopend gesprek, werkt met Gmail en Agenda. Voor consumenten in de VS, Canada, Australië en Zuid-Korea; nog niet in Nederland.",
+     "en": "Free agent in one continuous conversation, works with Gmail and Calendar. For consumers in the US, Canada, Australia and South Korea; not yet in the Netherlands."
+    },
+    "sources": [
+     {
+      "name": "Google Gemini release notes (14 december)",
+      "url": "https://gemini.google/release-notes/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "Google",
+    "name": {
+     "nl": "Nieuwe generatie Gemini Live",
+     "en": "Next-generation Gemini Live"
+    },
+    "text": {
+     "nl": "Spraakassistent die meerdere taken op de achtergrond uitvoert, op Android en iOS. Niet in de EER, het VK, Zwitserland en Nigeria.",
+     "en": "Voice assistant that runs several tasks in the background, on Android and iOS. Not in the EEA, UK, Switzerland and Nigeria."
+    },
+    "sources": [
+     {
+      "name": "Google Gemini release notes (14 december)",
+      "url": "https://gemini.google/release-notes/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-11",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "GPT-6.3 Astra",
+     "en": "GPT-6.3 Astra"
+    },
+    "text": {
+     "nl": "Nieuw topmodel dat beeld en geluid rechtstreeks verwerkt en in een 'persistent mode' urenlang aan één opdracht kan werken. Voor Plus, Pro, Business, Edu en Enterprise in ChatGPT en Codex; ontwikkelaars via de API. Staat direct op 2 in de Intelligence Index van Artificial Analysis.",
+     "en": "New flagship model that processes audio and video directly and can work on a single task for hours in 'persistent mode'. For Plus, Pro, Business, Edu and Enterprise in ChatGPT and Codex; developers via the API. Enters straight at number 2 in the Artificial Analysis Intelligence Index."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+     },
+     {
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "official": false
+     }
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "nl": "Ruim 500 datalekken door cyberaanvallen in één week, tegen zo'n 2.500 in heel 2025. De Autoriteit Persoonsgegevens ziet aanwijzingen dat aanvallers AI-agents inzetten.\n\nOok in De AI Courant van vandaag:\n• NCSC: ook lek in Windows HTTP.sys nu actief misbruikt\n• Vier Amerikaanse staten willen onafhankelijk toezicht op negen AI-ontwikkelaars\n• Google schikt voor $1 miljard: Gemini stond zonder toestemming aan bij kinderen\n\nHet laatste AI-nieuws lees je dagelijks op De AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-18&utm_source=linkedin\n\n#AI #Cybersecurity #Privacy",
+  "en": "Over 500 data breaches from cyberattacks in one week, against about 2,500 in all of 2025. The Dutch Data Protection Authority sees signs that attackers use AI agents.\n\nAlso in today's AI Courant:\n• Dutch NCSC: Windows HTTP.sys flaw now actively exploited too\n• Four US states seek independent oversight of nine AI developers\n• Google settles for $1 billion: Gemini was on for children without consent\n\nRead the latest AI news every day in The AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-18&lang=en&utm_source=linkedin\n\n#AI #Cybersecurity #Privacy"
+ }
+}
