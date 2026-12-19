@@ -1,0 +1,442 @@
+{
+ "format": 1,
+ "date": "2026-12-19",
+ "number": 10,
+ "covers": [
+  "2026-12-19"
+ ],
+ "sourceDoc": "AI-briefing 2026-12-19 + vaste bronnen (Mistral, Anthropic, Google Antigravity, DNB, Europese Commissie, The Hacker News)",
+ "lead": {
+  "section": "rules",
+  "impact": "high",
+  "breaking": false,
+  "kicker": {
+   "nl": "Hoofdartikel · AI Act",
+   "en": "Lead story · AI Act"
+  },
+  "title": {
+   "nl": "Verboden AI-uitkleedapps nog volop online: AP wil Europese aanpak",
+   "en": "Banned AI 'undressing' apps still widely online: Dutch watchdog wants European approach"
+  },
+  "dek": {
+   "nl": "Sinds 2 december verbiedt de AI Act AI die zonder toestemming naaktbeelden maakt. Toch gaat de eerste melding bij de Autoriteit Persoonsgegevens al over 19 websites en 8 AI-modellen.",
+   "en": "Since 2 December the AI Act bans AI that creates nude images without consent. Yet the first report to the Dutch Data Protection Authority already concerns 19 websites and 8 AI models."
+  },
+  "status": {
+   "nl": "Bevestigd door de Autoriteit Persoonsgegevens (18 december), gemeld door Telecompaper en Hart van Nederland; Nederland kan het verbod zelf nog niet handhaven",
+   "en": "Confirmed by the Dutch Data Protection Authority (18 December), reported by Telecompaper and Hart van Nederland; the Netherlands cannot yet enforce the ban itself"
+  },
+  "illustration": {
+   "icon": "shield",
+   "big": {
+    "nl": "19 + 8",
+    "en": "19 + 8"
+   },
+   "small": {
+    "nl": "websites en AI-modellen in de eerste melding sinds het verbod",
+    "en": "websites and AI models in the first report since the ban"
+   }
+  },
+  "body": {
+   "nl": [
+    "Sinds 2 december 2026 verbiedt de Europese AI-verordening AI-systemen die worden aangeboden om zonder toestemming naaktbeelden van iemand te maken, zogeheten uitkleedapps. Toch zijn zulke apps volgens de Autoriteit Persoonsgegevens (AP) nog op grote schaal beschikbaar.",
+    "De AP kreeg de eerste melding sinds het verbod. Die gaat over 19 websites en 8 AI-modellen waarmee zulk beeldmateriaal te maken is. De AP wil samen met andere Europese toezichthouders en het Europese AI-bureau (AI Office) een gezamenlijke aanpak, en kijkt naar de hele keten: van de makers van de onderliggende modellen tot de aanbieders van de apps.",
+    "Een knelpunt: Nederland kan het verbod zelf nog niet handhaven. Het wetsvoorstel dat de AP daarvoor bevoegd maakt, moet nog door de Tweede en Eerste Kamer."
+   ],
+   "en": [
+    "Since 2 December 2026 the European AI Act bans AI systems offered to create nude images of someone without consent, so-called undressing apps. Yet according to the Dutch Data Protection Authority (AP), such apps are still widely available.",
+    "The AP received the first report since the ban. It concerns 19 websites and 8 AI models that can produce such images. The AP wants a joint approach with other European regulators and the European AI Office, looking at the whole chain: from the makers of the underlying models to the providers of the apps.",
+    "One bottleneck: the Netherlands cannot yet enforce the ban itself. The bill that gives the AP that power still has to pass both houses of the Dutch parliament."
+   ]
+  },
+  "why": {
+   "nl": "Het is de eerste concrete handhavingszaak rond de nieuwe AI Act-verboden. De nepbeelden treffen echte mensen, vaak vrouwen en minderjarigen. Tegelijk laat de zaak zien dat de regels al gelden, maar het nationale toezicht nog niet geregeld is.",
+   "en": "It is the first concrete enforcement case under the new AI Act bans. The fake images hit real people, often women and minors. At the same time it shows that the rules already apply while national supervision is not yet in place."
+  },
+  "sources": [
+   {
+    "name": "Hart van Nederland",
+    "url": "https://hartvannederland.nl/112/crime/artikelen/verboden-ai-uitkleedapps-internet-wetgeving-europa-waakhond-privacy",
+    "official": false
+   },
+   {
+    "name": "Telecompaper",
+    "url": "https://telecompaper.com/nieuws/ap-wil-europese-aanpak-nu-verboden-ai-uitkleedapps-nog-op-grote-schaal-beschikbaar-zijn--1592399",
+    "official": false
+   }
+  ],
+  "date": "2026-12-18"
+ },
+ "europe": {
+  "kicker": {
+   "nl": "Europa · Online kinderbescherming",
+   "en": "Europe · Child safety online"
+  },
+  "title": {
+   "nl": "Brussel, Australië en het VK stemmen leeftijdscontrole online op elkaar af",
+   "en": "Brussels, Australia and the UK align on online age checks"
+  },
+  "text": {
+   "nl": "De Europese Commissie, de Australische eSafety Commissioner en de Britse toezichthouder Ofcom kwamen op 17 december voor de vierde keer bijeen over kinderveiligheid online. Ze bespraken onder meer Australiës minimumleeftijd voor sociale media, het Europese KIDS Act-voorstel en Britse leeftijdscontroles bij 16 jaar, en hoe hun systemen voor privacyvriendelijke leeftijdsverificatie op elkaar kunnen aansluiten. Over de AI Act zelf kwam de afgelopen 48 uur geen nieuw besluit van de Commissie; wel meldde de Nederlandse AP de eerste zaak onder de nieuwe AI Act-verboden (zie hoofdartikel).",
+   "en": "The European Commission, Australia's eSafety Commissioner and the UK regulator Ofcom met for the fourth time on 17 December on child safety online. They discussed Australia's social media minimum age, the EU KIDS Act proposal and UK age checks at 16, and how their privacy-preserving age verification systems can work together. There was no new Commission decision on the AI Act itself in the past 48 hours; the Dutch AP did report the first case under the new AI Act bans (see lead story)."
+  },
+  "sources": [
+   {
+    "name": "Europese Commissie",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-australias-esafety-commissioner-and-uks-ofcom-take-stock-cooperation-child-safety-online"
+   }
+  ]
+ },
+ "figure": {
+  "value": {
+   "nl": "1,8%",
+   "en": "1.8%"
+  },
+  "text": {
+   "nl": "economische groei verwacht De Nederlandsche Bank voor 2026, een vol procentpunt meer dan in juni. Volgens DNB profiteren Nederlandse bedrijven, vooral in de chipindustrie, als toeleverancier van de wereldwijde AI-investeringen.",
+   "en": "economic growth is what the Dutch central bank DNB expects for 2026, a full percentage point more than in June. According to DNB, Dutch firms, especially in the chip industry, benefit as suppliers to global AI investment."
+  },
+  "sources": [
+   {
+    "name": "DNB",
+    "url": "https://www.dnb.nl/algemeen-nieuws/persbericht-2026/economie-groeit-harder-dan-verwacht-inflatie-hardnekkig"
+   }
+  ]
+ },
+ "items": [
+  {
+   "section": "security",
+   "impact": "high",
+   "kicker": {
+    "nl": "Beveiliging · AI-agents",
+    "en": "Security · AI agents"
+   },
+   "title": {
+    "nl": "AI-agents haalden 200.000 keer software binnen via verlopen namen in 'skills'",
+    "en": "AI agents downloaded software 200,000 times via expired names in 'skills'"
+   },
+   "text": {
+    "nl": "AI-agents werken steeds vaker met 'skills': instructiebestanden die onder meer zeggen welke software een agent moet installeren. Beveiligingsbedrijf Bloom Security vond in vijf openbare skill-marktplaatsen 3.749 verwijzingen in 3.526 skills naar pakketten of GitHub-accounts die niet meer bestaan. Zo'n naam kan iedereen claimen. De onderzoekers registreerden zulke namen met onschuldige testsoftware; agents bij meerdere bedrijven, waaronder Fortune 500-bedrijven, downloadden die in de eerste 48 uur meer dan 200.000 keer. Een aanvaller had op dezelfde plek malware kunnen zetten. Bloom noemt de aanval 'skill rotsquatting'.",
+    "en": "AI agents increasingly use 'skills': instruction files that, among other things, tell an agent which software to install. Security firm Bloom Security found 3,749 references in 3,526 skills across five public skill marketplaces to packages or GitHub accounts that no longer exist. Anyone can claim such a name. The researchers registered such names with harmless test software; agents at several companies, including Fortune 500 firms, downloaded it more than 200,000 times in the first 48 hours. An attacker could have put malware in the same place. Bloom calls the attack 'skill rotsquatting'."
+   },
+   "status": {
+    "nl": "Onderzoek van Bloom Security (17 december), gemeld door The Hacker News; er werd geen echte malware verspreid",
+    "en": "Research by Bloom Security (17 December), reported by The Hacker News; no real malware was spread"
+   },
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+     "official": false
+    }
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "section": "business",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Nederland · Economie",
+    "en": "Netherlands · Economy"
+   },
+   "title": {
+    "nl": "DNB: AI-investeringen in de wereld stuwen Nederlandse groei naar 1,8 procent",
+    "en": "DNB: global AI investment lifts Dutch growth to 1.8 percent"
+   },
+   "text": {
+    "nl": "De Nederlandsche Bank verwacht dit jaar 1,8 procent economische groei, een vol procentpunt hoger dan in juni. Ook voor 2027 raamt DNB ongeveer 1,8 procent. De export profiteert van sterke wereldhandel, aangejaagd door wereldwijde investeringen in AI; vooral de Nederlandse chipindustrie levert daaraan. De inflatie blijft hoog: 2,8 procent dit jaar en 2,9 procent in 2027. DNB waarschuwt dat de AI-impuls ook kan omslaan en dat de economie kwetsbaar is voor energieschokken.",
+    "en": "The Dutch central bank expects 1.8 percent economic growth this year, a full percentage point higher than in June, and about 1.8 percent again in 2027. Exports benefit from strong world trade, driven by global AI investment; the Dutch chip industry in particular supplies it. Inflation stays high: 2.8 percent this year and 2.9 percent in 2027. DNB warns that the AI boost could reverse and that the economy is vulnerable to energy shocks."
+   },
+   "status": {
+    "nl": "Najaarsraming van DNB, gepubliceerd op 18 december",
+    "en": "DNB autumn forecast, published on 18 December"
+   },
+   "sources": [
+    {
+     "name": "DNB",
+     "url": "https://www.dnb.nl/algemeen-nieuws/persbericht-2026/economie-groeit-harder-dan-verwacht-inflatie-hardnekkig"
+    }
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "section": "models",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Modellen · Europa",
+    "en": "Models · Europe"
+   },
+   "title": {
+    "nl": "Mistral brengt goedkope Europese open modellen uit: Mistral 5 Nano en Flash",
+    "en": "Mistral releases cheap European open models: Mistral 5 Nano and Flash"
+   },
+   "text": {
+    "nl": "Het Franse Mistral AI bracht samen met Nvidia twee modellen uit waarvan de gewichten te downloaden zijn. Mistral 5 Nano (95 miljard parameters, 7 miljard actief) draait volgens Mistral op één Nvidia-serverkaart; Mistral 5 Flash (422 miljard, 24 miljard actief) heeft meer nodig. Via de Mistral-API kosten ze 0,105 dollar (Nano) en 0,21 dollar (Flash) per miljoen invoertokens. De licentie is een aangepaste MIT-licentie: vrij gebruik, behalve voor partijen die er veel geld mee verdienen, zoals grote hosters. Volgens Mistral doet Flash niet onder voor recente Chinese open modellen en verslaat het alle Amerikaanse open modellen.",
+    "en": "France's Mistral AI, together with Nvidia, released two models whose weights can be downloaded. According to Mistral, Mistral 5 Nano (95 billion parameters, 7 billion active) runs on a single Nvidia server GPU; Mistral 5 Flash (422 billion, 24 billion active) needs more. Through the Mistral API they cost 0.105 dollars (Nano) and 0.21 dollars (Flash) per million input tokens. The licence is a modified MIT licence: free use, except for parties that make a lot of money from them, such as large hosting firms. According to Mistral, Flash matches recent Chinese open models and beats every US open model."
+   },
+   "status": {
+    "nl": "Beschikbaar als preview sinds 17 december; vergelijkingen zijn claims van Mistral",
+    "en": "Available as a preview since 17 December; comparisons are Mistral's claims"
+   },
+   "sources": [
+    {
+     "name": "Mistral AI",
+     "url": "https://mistral.ai/news/mistral-5/"
+    }
+   ],
+   "date": "2026-12-17"
+  },
+  {
+   "section": "business",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Privacy · Data",
+    "en": "Privacy · Data"
+   },
+   "title": {
+    "nl": "Anthropic laat software op Claude klanten 'zero data retention' bieden",
+    "en": "Anthropic lets software built on Claude offer customers 'zero data retention'"
+   },
+   "text": {
+    "nl": "Met Enterprise Frontier Safeguards kunnen bedrijven die Claude in hun software inbouwen, geschikte klanten aanbieden dat invoer en uitvoer niet worden bewaard. Het automatische toezicht op misbruik draait dan in opslag die de klant of het softwarebedrijf zelf beheert, niet bij Anthropic. Het werkt via Anthropics eigen platform, AWS (ook Amazon Bedrock) en Google Cloud; Microsoft Foundry volgt. Zowel het bedrijf als de klant moet in aanmerking komen.",
+    "en": "With Enterprise Frontier Safeguards, companies that build Claude into their software can offer eligible customers that inputs and outputs are not retained. Automated misuse monitoring then runs in storage controlled by the customer or the software company, not by Anthropic. It works via Anthropic's own platform, AWS (including Amazon Bedrock) and Google Cloud; Microsoft Foundry is coming. Both the company and the customer must be eligible."
+   },
+   "status": {
+    "nl": "Publieke bèta sinds 17 december; beschrijving van Anthropic",
+    "en": "Public beta since 17 December; description by Anthropic"
+   },
+   "sources": [
+    {
+     "name": "Anthropic (Claude)",
+     "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
+    }
+   ],
+   "date": "2026-12-17"
+  }
+ ],
+ "releases": {
+  "weekStart": "2026-12-12",
+  "list": [
+   {
+    "date": "2026-12-17",
+    "maker": "Mistral AI",
+    "name": {
+     "nl": "Mistral 5 Nano en Flash",
+     "en": "Mistral 5 Nano and Flash"
+    },
+    "text": {
+     "nl": "Europese open-weight-modellen als preview, te downloaden via Hugging Face en te gebruiken via de Mistral-API en OpenRouter. Voor ontwikkelaars en bedrijven; vrij gebruik behalve voor partijen die er veel aan verdienen.",
+     "en": "European open-weight models in preview, downloadable via Hugging Face and usable via the Mistral API and OpenRouter. For developers and businesses; free use except for parties that earn a lot from them."
+    },
+    "sources": [
+     {
+      "name": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-5/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Enterprise Frontier Safeguards",
+     "en": "Enterprise Frontier Safeguards"
+    },
+    "text": {
+     "nl": "Softwarebedrijven die op Claude bouwen, kunnen geschikte klanten 'zero data retention' bieden. Publieke bèta via Claude Platform, AWS en Google Cloud.",
+     "en": "Software companies building on Claude can offer eligible customers zero data retention. Public beta via Claude Platform, AWS and Google Cloud."
+    },
+    "sources": [
+     {
+      "name": "Anthropic (Claude)",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity 2.42",
+     "en": "Antigravity 2.42"
+    },
+    "text": {
+     "nl": "Nieuwe versie van Googles programmeeromgeving met AI-agents: ingedeelde instellingen, 'Add to Chat' vanuit de browserkiezer, inzoomen op afbeeldingen en zestien nieuwe partnerplugins. Voor ontwikkelaars.",
+     "en": "New version of Google's AI-agent coding environment: sectioned settings, 'Add to Chat' from the browser picker, image zoom and sixteen new partner plugins. For developers."
+    },
+    "sources": [
+     {
+      "name": "Google Antigravity",
+      "url": "https://antigravity.google/docs/changelog/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-16",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini Live 1 en Gemini Live Duplex 1",
+     "en": "Gemini Live 1 and Gemini Live Duplex 1"
+    },
+    "text": {
+     "nl": "Twee spraakmodellen voor ontwikkelaars die voice-agents bouwen, via Google AI Studio en de Gemini API. Live 1 ondersteunt volgens Google ruim 70 talen; Duplex 1 kan tegelijk luisteren, kijken en praten, maar is vooral voor Engels gemaakt.",
+     "en": "Two speech models for developers building voice agents, via Google AI Studio and the Gemini API. According to Google, Live 1 supports over 70 languages; Duplex 1 can listen, see and talk at the same time, but is mainly built for English."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-16",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini-agent in Workspace Business",
+     "en": "Gemini agent in Workspace Business"
+    },
+    "text": {
+     "nl": "Gemini for business met de agent zit nu in de Workspace Business-abonnementen; Standard en Plus ook in Gmail, Docs, Drive en Agenda. Nieuwe klanten krijgen het geleidelijk, bestaande klanten na inschakelen door de beheerder; uitrol tot in januari.",
+     "en": "Gemini for business with the agent is now included in Workspace Business plans; Standard and Plus also in Gmail, Docs, Drive and Calendar. New customers get it gradually, existing customers after admin opt-in; rollout through January."
+    },
+    "sources": [
+     {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "maker": "Google",
+    "name": {
+     "nl": "Lyria 4",
+     "en": "Lyria 4"
+    },
+    "text": {
+     "nl": "Muziekmodel voor nummers tot vijf minuten, met bewerken van delen en instrumenten. Voor musici in Flow Music, ontwikkelaars via de Gemini API en AI Studio, en als preview voor AI Ultra-abonnees.",
+     "en": "Music model for tracks of up to five minutes, with editing of sections and instruments. For musicians in Flow Music, developers via the Gemini API and AI Studio, and in preview for AI Ultra subscribers."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "maker": "Google",
+    "name": {
+     "nl": "Gratis computerbesturing in Gemini voor Mac",
+     "en": "Free computer use in Gemini for Mac"
+    },
+    "text": {
+     "nl": "Gemini voert taken in meerdere stappen uit op je Mac. Gratis voor persoonlijke accounts (18+) in de VS, India, Japan en Zuid-Korea; nog niet in Nederland.",
+     "en": "Gemini carries out multi-step tasks on your Mac. Free for personal accounts (18+) in the US, India, Japan and South Korea; not yet in the Netherlands."
+    },
+    "sources": [
+     {
+      "name": "Google Gemini release notes (15 december)",
+      "url": "https://gemini.google/release-notes/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Spraakgesprekken in Claude Code",
+     "en": "Voice conversations in Claude Code"
+    },
+    "text": {
+     "nl": "Met 'Talk to Claude' praat je met Claude terwijl het je opdrachten uitvoert en terugmeldt. Bèta op web en desktop voor Pro, Max, Ultra en Team.",
+     "en": "With 'Talk to Claude' you talk with Claude while it carries out your requests and reports back. Beta on web and desktop for Pro, Max, Ultra and Team."
+    },
+    "sources": [
+     {
+      "name": "Claude changelog",
+      "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Claude-widgets voor iPhone en iPad",
+     "en": "Claude widgets for iPhone and iPad"
+    },
+    "text": {
+     "nl": "Claude maakt op verzoek widgets voor het beginscherm. Bèta voor Pro, Max en Ultra; vraagt iOS of iPadOS 26.4.",
+     "en": "Claude builds Home Screen widgets on request. Beta for Pro, Max and Ultra; requires iOS or iPadOS 26.4."
+    },
+    "sources": [
+     {
+      "name": "Claude Help Center",
+      "url": "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "Skydive in ChatGPT",
+     "en": "Skydive in ChatGPT"
+    },
+    "text": {
+     "nl": "ChatGPT bedient je Mac zelf, op stem of tekst. Voor Pro-gebruikers buiten de EER, het VK en Zwitserland en voor Business Premium wereldwijd; alleen macOS, Windows volgt.",
+     "en": "ChatGPT operates your Mac itself, by voice or text. For Pro users outside the EEA, UK and Switzerland and for Business Premium worldwide; macOS only, Windows to follow."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/meet-skydive/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini-agent",
+     "en": "Gemini agent"
+    },
+    "text": {
+     "nl": "Gratis agent in één doorlopend gesprek, werkt met Gmail en Agenda. Voor consumenten in de VS, Canada, Australië en Zuid-Korea; nog niet in Nederland.",
+     "en": "Free agent in one continuous conversation, works with Gmail and Calendar. For consumers in the US, Canada, Australia and South Korea; not yet in the Netherlands."
+    },
+    "sources": [
+     {
+      "name": "Google Gemini release notes (14 december)",
+      "url": "https://gemini.google/release-notes/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "Google",
+    "name": {
+     "nl": "Nieuwe generatie Gemini Live",
+     "en": "Next-generation Gemini Live"
+    },
+    "text": {
+     "nl": "Spraakassistent die meerdere taken op de achtergrond uitvoert, op Android en iOS. Niet in de EER, het VK, Zwitserland en Nigeria.",
+     "en": "Voice assistant that runs several tasks in the background, on Android and iOS. Not in the EEA, UK, Switzerland and Nigeria."
+    },
+    "sources": [
+     {
+      "name": "Google Gemini release notes (14 december)",
+      "url": "https://gemini.google/release-notes/"
+     }
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "nl": "Verboden AI-uitkleedapps staan nog volop online: de Autoriteit Persoonsgegevens kreeg de eerste melding sinds het AI Act-verbod, over 19 websites en 8 AI-modellen.\n\nOok in De AI Courant van vandaag:\n• AI-agents haalden 200.000 keer software binnen via verlopen namen in 'skills'\n• DNB: AI-investeringen stuwen Nederlandse groei naar 1,8 procent\n• Mistral brengt goedkope Europese open modellen uit\n\nHet laatste AI-nieuws lees je dagelijks op De AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-19&utm_source=linkedin\n\n#AI #AIAct #Privacy #Cybersecurity",
+  "en": "Banned AI 'undressing' apps are still widely online: the Dutch Data Protection Authority received the first report since the AI Act ban, covering 19 websites and 8 AI models.\n\nAlso in today's AI Courant:\n• AI agents downloaded software 200,000 times via expired names in 'skills'\n• Dutch central bank: AI investment lifts growth to 1.8 percent\n• Mistral releases cheap European open models\n\nRead the latest AI news every day in The AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-19&lang=en&utm_source=linkedin\n\n#AI #AIAct #Privacy #Cybersecurity"
+ }
+}
