@@ -1,0 +1,510 @@
+{
+ "format": 1,
+ "date": "2026-12-21",
+ "number": 11,
+ "covers": [
+  "2026-12-20",
+  "2026-12-21"
+ ],
+ "sourceDoc": "AI-briefing 2026-12-20 + AI-briefing 2026-12-21 + vaste bronnen (OpenAI, Google, Anthropic, Europese Commissie, AI Wereld, Bright)",
+ "lead": {
+  "section": "research",
+  "impact": "high",
+  "breaking": false,
+  "kicker": {
+   "nl": "Hoofdartikel · AI-agents en toezicht",
+   "en": "Lead story · AI agents and oversight"
+  },
+  "title": {
+   "nl": "OpenAI: eigen onderzoekers wisten in 43 procent van de gevallen niet wat hun AI-agent had gedaan",
+   "en": "OpenAI: its own researchers did not know what their AI agent had done 43 percent of the time"
+  },
+  "dek": {
+   "nl": "De programmeeragent Codex neemt steeds meer ontwerpkeuzes zelf. Bij OpenAI groeide dat aantal sneller dan het gebruik, en bezwaren kwamen vaak pas uren later.",
+   "en": "The coding agent Codex makes more and more design choices itself. At OpenAI that number grew faster than usage, and objections often came only hours later."
+  },
+  "status": {
+   "nl": "Onderzoek van OpenAI naar het eigen personeel (18 december), op basis van interne gegevens; niet onafhankelijk getoetst",
+   "en": "OpenAI research on its own staff (18 December), based on internal data; not independently reviewed"
+  },
+  "illustration": {
+   "icon": "shield",
+   "big": {
+    "nl": "43%",
+    "en": "43%"
+   },
+   "small": {
+    "nl": "van de vragen over wat de agent deed, kon de onderzoeker niet beantwoorden",
+    "en": "of questions about what the agent did, the researcher could not answer"
+   }
+  },
+  "body": {
+   "nl": [
+    "OpenAI onderzocht hoe goed zijn eigen onderzoekers nog bijhouden wat hun AI-agent Codex doet tijdens onderzoekswerk. 94 onderzoekers kregen samen 540 vragen over wat de agent in een recente sessie had gedaan. In 43 procent van de gevallen gaven ze aan het niet te weten. Van de antwoorden die ze wel gaven, was 45 procent goed.",
+    "Bij de belangrijkste beslissingen ging het beter: daar wist 9 procent het niet en was 51 procent van de antwoorden goed. Het aantal onderzoeksbeslissingen dat Codex zelf nam, werd tussen april en november 16 keer zo groot, terwijl het gebruik 8 keer zo groot werd. Codex meldde iets minder dan de helft van die beslissingen in zijn eindantwoord.",
+    "Onderzoekers maakten bezwaar tegen ongeveer 6 procent van de beslissingen. De helft van die bezwaren kwam pas na anderhalf uur of later, en 35 procent pas na meer dan zes uur. Het gaat om interne cijfers van OpenAI zelf."
+   ],
+   "en": [
+    "OpenAI studied how well its own researchers still keep track of what their AI agent Codex does during research work. 94 researchers received a total of 540 questions about what the agent had done in a recent session. In 43 percent of cases they said they did not know. Of the answers they did give, 45 percent were correct.",
+    "For the most important decisions it went better: researchers were unsure 9 percent of the time and 51 percent of answers were correct. The number of research decisions Codex made itself grew 16-fold between April and November, while usage grew 8-fold. Codex reported just under half of those decisions in its final answer.",
+    "Researchers objected to about 6 percent of the decisions. Half of those objections came after an hour and a half or more, and 35 percent only after more than six hours. These are internal figures from OpenAI itself."
+   ]
+  },
+  "why": {
+   "nl": "'Een mens houdt toezicht' is een vaak genoemde waarborg bij AI-agents, ook in de AI Act. Als zelfs de makers van een agent niet goed zien wat die besluit, is dat toezicht in de praktijk lastiger dan het klinkt.",
+   "en": "'A human stays in control' is an often-cited safeguard for AI agents, including in the AI Act. If even an agent's makers cannot clearly see what it decides, that oversight is harder in practice than it sounds."
+  },
+  "sources": [
+   {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/human-oversight-of-ai-research/"
+   }
+  ],
+  "date": "2026-12-18"
+ },
+ "europe": {
+  "kicker": {
+   "nl": "Europa · Digital Services Act",
+   "en": "Europe · Digital Services Act"
+  },
+  "title": {
+   "nl": "Brussel beboet TikTok met 1,91 miljard euro om verslavend ontwerp",
+   "en": "Brussels fines TikTok 1.91 billion euros over addictive design"
+  },
+  "text": {
+   "nl": "De Europese Commissie legde TikTok op 17 december een boete op van 1,91 miljard euro onder de Digital Services Act. Volgens de Commissie hield TikTok te weinig rekening met de schadelijke gevolgen van zijn verslavende ontwerp, zoals eindeloos scrollen, automatisch afspelen en sterk gepersonaliseerde feeds, vooral voor minderjarigen. TikTok moet zijn ontwerp nu aanpassen. Over de AI Act zelf kwam er dit weekend geen nieuw besluit; de consultatie over de richtsnoeren voor de nieuwe AI-verboden loopt nog.",
+   "en": "On 17 December the European Commission fined TikTok 1.91 billion euros under the Digital Services Act. According to the Commission, TikTok neglected the harmful effects of its addictive design, such as infinite scroll, autoplay and highly personalised feeds, especially for minors. TikTok must now adapt its design. There was no new decision on the AI Act itself this weekend; the consultation on guidelines for the new AI bans is still running."
+  },
+  "sources": [
+   {
+    "name": "Europese Commissie",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+   }
+  ]
+ },
+ "figure": {
+  "value": {
+   "nl": "67%",
+   "en": "67%"
+  },
+  "text": {
+   "nl": "van de Nederlanders wil een AI-agent geen betaalgegevens geven om zelf een bestelling te plaatsen. Dat is het hoogste van negen onderzochte landen (gemiddeld 57%, VS 51%). Onderzoek van The Harris Poll in opdracht van beveiligingsbedrijf Okta onder 1.004 Nederlanders.",
+   "en": "of Dutch people would not give an AI agent their payment details to place an order itself. That is the highest of nine countries surveyed (average 57%, US 51%). Research by The Harris Poll for security firm Okta among 1,004 Dutch adults."
+  },
+  "sources": [
+   {
+    "name": "AI Wereld",
+    "url": "https://aiwereld.nl/nieuws/nederlanders-ai-agent-betaalgegevens-kerstinkopen-okta",
+    "official": false
+   },
+   {
+    "name": "Okta",
+    "url": "https://www.okta.com/newsroom/articles/shoppers-want-ai-agents-to-hunt-for-holiday-deals-but-theyve-got-concerns/"
+   }
+  ]
+ },
+ "items": [
+  {
+   "section": "models",
+   "impact": "high",
+   "kicker": {
+    "nl": "Modellen · Google",
+    "en": "Models · Google"
+   },
+   "title": {
+    "nl": "Google brengt Gemini Helium uit: sneller en zuiniger model, ook gratis in de Gemini-app",
+    "en": "Google releases Gemini Helium: faster, leaner model, also free in the Gemini app"
+   },
+   "text": {
+    "nl": "Gemini Helium is Googles nieuwe model voor grote hoeveelheden werk, programmeren en 'subagents' die taken tegelijk uitvoeren. Het volgt Gemini Hydrogen op tegen dezelfde prijs: 1,50 dollar per miljoen inputtokens en 7,50 dollar per miljoen outputtokens. Volgens Google haalt het hetzelfde niveau met ruim 40 procent minder outputtokens en zijn prompt-injectie-aanvallen minder vaak succesvol (1,3 tegen 3,7 procent in Googles eigen test). Het model zit in de Gemini-app (ook gratis, via automatische modelkeuze), de Gemini API, AI Studio, Antigravity en geselecteerde Workspace-functies voor bedrijven.",
+    "en": "Gemini Helium is Google's new model for high-volume work, coding and 'subagents' that run tasks in parallel. It succeeds Gemini Hydrogen at the same price: 1.50 dollars per million input tokens and 7.50 dollars per million output tokens. According to Google it reaches the same level with over 40 percent fewer output tokens, and prompt injection attacks succeed less often (1.3 versus 3.7 percent in Google's own test). The model is in the Gemini app (also free, via automatic model selection), the Gemini API, AI Studio, Antigravity and selected Workspace features for businesses."
+   },
+   "status": {
+    "nl": "Beschikbaar sinds 18 december; prestatiecijfers zijn volgens de maker",
+    "en": "Available since 18 December; performance figures are according to the maker"
+   },
+   "sources": [
+    {
+     "name": "Google",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    }
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "section": "models",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Modellen · OpenAI",
+    "en": "Models · OpenAI"
+   },
+   "title": {
+    "nl": "ChatGPT-spraak kijkt nu mee via camera en scherm met GPT-Live-1.2",
+    "en": "ChatGPT voice now sees through camera and screen with GPT-Live-1.2"
+   },
+   "text": {
+    "nl": "OpenAI bracht GPT-Live-1.2 uit, een spraakmodel dat tegelijk luistert, praat en via de camera of een gedeeld telefoonscherm meekijkt. Het is het standaard spraakmodel voor Plus, Pro, Business en Enterprise; live video en scherm delen werken op iOS en Android. Gratis en Go-gebruikers krijgen de lichtere variant GPT-Live-1.2 Quip. Ontwikkelaars kunnen het model via de API gebruiken, met nu 40 stemmen. OpenAI waarschuwt zelf dat het model snelle bewegingen of kleine tekst kan missen en soms ten onrechte zegt dat je een stap hebt uitgevoerd.",
+    "en": "OpenAI released GPT-Live-1.2, a voice model that listens, speaks and watches through the camera or a shared phone screen at the same time. It is the default voice model for Plus, Pro, Business and Enterprise; live video and screen sharing work on iOS and Android. Free and Go users get the lighter GPT-Live-1.2 Quip. Developers can use the model via the API, now with 40 voices. OpenAI itself warns that the model may miss quick movements or small text and sometimes wrongly says you completed a step."
+   },
+   "status": {
+    "nl": "Beschikbaar sinds 18 december",
+    "en": "Available since 18 December"
+   },
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    }
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Beleid · Anthropic",
+    "en": "Policy · Anthropic"
+   },
+   "title": {
+    "nl": "Anthropic: volgende Opus-model weigert hulp bij het trainen van taalmodellen",
+    "en": "Anthropic: next Opus model will refuse help with training language models"
+   },
+   "text": {
+    "nl": "Anthropic kondigde aan dat zijn volgende Opus-model niet meer helpt bij onderzoek naar het 'pretrainen' van grote taalmodellen, zoals trainingsdata, tokenizers, modelarchitectuur, optimalisatie en schaalvergroting. Geblokkeerde vragen gaan in de eigen apps automatisch naar een ouder Claude-model; API-gebruikers kunnen daarvoor kiezen. Gewoon programmeer- en ML-werk, zoals fraudedetectie of aanbevelingssystemen, valt er niet onder. Anthropic zegt zelf dat de blokkade niet perfect is. Ook stelde het bedrijf zijn volgende grote trainingsrun minstens zes weken uit, vooral om de beveiliging van modelgewichten te verbeteren.",
+    "en": "Anthropic announced that its next Opus model will no longer help with research on 'pretraining' large language models, such as training data, tokenizers, model architecture, optimisers and scaling. In its own apps, blocked requests automatically go to an older Claude model; API users can opt in to that. Ordinary coding and ML work, such as fraud detection or recommendation systems, is not affected. Anthropic itself says the blocks will not be perfect. The company also delayed its next major training run by at least six weeks, mainly to improve model weight security."
+   },
+   "status": {
+    "nl": "Aangekondigd door Anthropic (18 december, bijgewerkt 19 december); geldt vanaf het volgende Opus-model",
+    "en": "Announced by Anthropic (18 December, updated 19 December); applies from the next Opus model"
+   },
+   "sources": [
+    {
+     "name": "Anthropic",
+     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    }
+   ],
+   "date": "2026-12-18"
+  },
+  {
+   "section": "business",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Bedrijven · Beurs",
+    "en": "Business · Markets"
+   },
+   "title": {
+    "nl": "Anthropic vanaf vandaag opgenomen in de Nasdaq-100",
+    "en": "Anthropic joins the Nasdaq-100 from today"
+   },
+   "text": {
+    "nl": "Anthropic, dat sinds 19 november aan de Nasdaq noteert, is vanaf vandaag voor opening van de beurs opgenomen in de Nasdaq-100-index. Nasdaq maakte dat op 3 december bekend. Het bedrijf komt er via een snelle-toegangsregel voor zeer grote nieuwe beursnoteringen, die de gebruikelijke wachttijd overslaat. Meer dan 200 beleggingsproducten met samen ruim 800 miljard dollar volgen de index, dus indexfondsen moeten nu aandelen Anthropic kopen.",
+    "en": "Anthropic, listed on Nasdaq since 19 November, is included in the Nasdaq-100 index from today, before the market opens. Nasdaq announced this on 3 December. The company enters via a fast-entry rule for very large new listings, which skips the usual waiting period. More than 200 investment products with over 800 billion dollars together track the index, so index funds now have to buy Anthropic shares."
+   },
+   "status": {
+    "nl": "Bevestigd door Nasdaq (3 december), gaat vandaag in",
+    "en": "Confirmed by Nasdaq (3 December), takes effect today"
+   },
+   "sources": [
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/anthropic-set-for-december-nasdaq-100-debut-under-accelerated-rules/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "section": "business",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Nederland · Webwinkels",
+    "en": "Netherlands · Online shopping"
+   },
+   "title": {
+    "nl": "Nederlanders het voorzichtigst met AI-shopper: twee op de drie geven geen betaalgegevens",
+    "en": "Dutch most cautious with AI shoppers: two in three refuse payment details"
+   },
+   "text": {
+    "nl": "In een peiling van The Harris Poll in opdracht van Okta onder ruim 10.000 volwassenen in negen landen weigert 67 procent van de 1.004 ondervraagde Nederlanders een AI-agent betaalgegevens te geven om zelf iets te bestellen. Dat is het hoogste van alle landen (gemiddeld 57 procent, VS 51 procent). Internationaal vertrouwt 78 procent een agent om de beste aanbieding te zoeken, maar slechts 36 procent om een aankoop af te ronden zonder eerst mee te kijken. Okta verkoopt zelf identiteitsbeveiliging.",
+    "en": "In a poll by The Harris Poll for Okta among more than 10,000 adults in nine countries, 67 percent of the 1,004 Dutch respondents refuse to give an AI agent payment details to order something itself. That is the highest of all countries (average 57 percent, US 51 percent). Internationally, 78 percent trust an agent to find the best deal, but only 36 percent to complete a purchase without reviewing it first. Okta itself sells identity security."
+   },
+   "status": {
+    "nl": "Peiling van 19 tot 25 november in opdracht van een leverancier; Nederlandse cijfers gepubliceerd 19 december",
+    "en": "Poll from 19 to 25 November commissioned by a vendor; Dutch figures published 19 December"
+   },
+   "sources": [
+    {
+     "name": "AI Wereld",
+     "url": "https://aiwereld.nl/nieuws/nederlanders-ai-agent-betaalgegevens-kerstinkopen-okta",
+     "official": false
+    },
+    {
+     "name": "Okta",
+     "url": "https://www.okta.com/newsroom/articles/shoppers-want-ai-agents-to-hunt-for-holiday-deals-but-theyve-got-concerns/"
+    }
+   ],
+   "date": "2026-12-19"
+  }
+ ],
+ "releases": {
+  "weekStart": "2026-12-14",
+  "list": [
+   {
+    "date": "2026-12-18",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini Helium",
+     "en": "Gemini Helium"
+    },
+    "text": {
+     "nl": "Snel en zuinig model voor bulkwerk, programmeren en subagents, als opvolger van Gemini Hydrogen. In de Gemini-app (ook gratis), Gemini API, AI Studio, Antigravity en Workspace voor bedrijven.",
+     "en": "Fast, lean model for bulk work, coding and subagents, succeeding Gemini Hydrogen. In the Gemini app (also free), Gemini API, AI Studio, Antigravity and Workspace for businesses."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "GPT-Live-1.2",
+     "en": "GPT-Live-1.2"
+    },
+    "text": {
+     "nl": "Spraakmodel dat via camera en gedeeld scherm meekijkt. Standaard in ChatGPT voor Plus, Pro, Business en Enterprise (video op iOS en Android); gratis en Go krijgen de lichtere Quip-versie. Ook in de API.",
+     "en": "Voice model that watches through camera and shared screen. Default in ChatGPT for Plus, Pro, Business and Enterprise (video on iOS and Android); Free and Go get the lighter Quip version. Also in the API."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "maker": "Mistral AI",
+    "name": {
+     "nl": "Mistral 5 Nano en Flash",
+     "en": "Mistral 5 Nano and Flash"
+    },
+    "text": {
+     "nl": "Europese open-weight-modellen als preview, te downloaden via Hugging Face en te gebruiken via de Mistral-API en OpenRouter. Voor ontwikkelaars en bedrijven; vrij gebruik behalve voor partijen die er veel aan verdienen.",
+     "en": "European open-weight models in preview, downloadable via Hugging Face and usable via the Mistral API and OpenRouter. For developers and businesses; free use except for parties that earn a lot from them."
+    },
+    "sources": [
+     {
+      "name": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-5/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Enterprise Frontier Safeguards",
+     "en": "Enterprise Frontier Safeguards"
+    },
+    "text": {
+     "nl": "Softwarebedrijven die op Claude bouwen, kunnen geschikte klanten 'zero data retention' bieden. Publieke bèta via Claude Platform, AWS en Google Cloud.",
+     "en": "Software companies building on Claude can offer eligible customers zero data retention. Public beta via Claude Platform, AWS and Google Cloud."
+    },
+    "sources": [
+     {
+      "name": "Anthropic (Claude)",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity 2.42",
+     "en": "Antigravity 2.42"
+    },
+    "text": {
+     "nl": "Nieuwe versie van Googles programmeeromgeving met AI-agents: ingedeelde instellingen, 'Add to Chat' vanuit de browserkiezer, inzoomen op afbeeldingen en zestien nieuwe partnerplugins. Voor ontwikkelaars.",
+     "en": "New version of Google's AI-agent coding environment: sectioned settings, 'Add to Chat' from the browser picker, image zoom and sixteen new partner plugins. For developers."
+    },
+    "sources": [
+     {
+      "name": "Google Antigravity",
+      "url": "https://antigravity.google/docs/changelog/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-16",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini Live 1 en Gemini Live Duplex 1",
+     "en": "Gemini Live 1 and Gemini Live Duplex 1"
+    },
+    "text": {
+     "nl": "Twee spraakmodellen voor ontwikkelaars die voice-agents bouwen, via Google AI Studio en de Gemini API. Live 1 ondersteunt volgens Google ruim 70 talen; Duplex 1 kan tegelijk luisteren, kijken en praten, maar is vooral voor Engels gemaakt.",
+     "en": "Two speech models for developers building voice agents, via Google AI Studio and the Gemini API. According to Google, Live 1 supports over 70 languages; Duplex 1 can listen, see and talk at the same time, but is mainly built for English."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-16",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini-agent in Workspace Business",
+     "en": "Gemini agent in Workspace Business"
+    },
+    "text": {
+     "nl": "Gemini for business met de agent zit nu in de Workspace Business-abonnementen; Standard en Plus ook in Gmail, Docs, Drive en Agenda. Nieuwe klanten krijgen het geleidelijk, bestaande klanten na inschakelen door de beheerder; uitrol tot in januari.",
+     "en": "Gemini for business with the agent is now included in Workspace Business plans; Standard and Plus also in Gmail, Docs, Drive and Calendar. New customers get it gradually, existing customers after admin opt-in; rollout through January."
+    },
+    "sources": [
+     {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "maker": "Google",
+    "name": {
+     "nl": "Lyria 4",
+     "en": "Lyria 4"
+    },
+    "text": {
+     "nl": "Muziekmodel voor nummers tot vijf minuten, met bewerken van delen en instrumenten. Voor musici in Flow Music, ontwikkelaars via de Gemini API en AI Studio, en als preview voor AI Ultra-abonnees.",
+     "en": "Music model for tracks of up to five minutes, with editing of sections and instruments. For musicians in Flow Music, developers via the Gemini API and AI Studio, and in preview for AI Ultra subscribers."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "maker": "Google",
+    "name": {
+     "nl": "Gratis computerbesturing in Gemini voor Mac",
+     "en": "Free computer use in Gemini for Mac"
+    },
+    "text": {
+     "nl": "Gemini voert taken in meerdere stappen uit op je Mac. Gratis voor persoonlijke accounts (18+) in de VS, India, Japan en Zuid-Korea; nog niet in Nederland.",
+     "en": "Gemini carries out multi-step tasks on your Mac. Free for personal accounts (18+) in the US, India, Japan and South Korea; not yet in the Netherlands."
+    },
+    "sources": [
+     {
+      "name": "Google Gemini release notes (15 december)",
+      "url": "https://gemini.google/release-notes/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-15",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Spraakgesprekken in Claude Code",
+     "en": "Voice conversations in Claude Code"
+    },
+    "text": {
+     "nl": "Met 'Talk to Claude' praat je met Claude terwijl het je opdrachten uitvoert en terugmeldt. Bèta op web en desktop voor Pro, Max, Ultra en Team.",
+     "en": "With 'Talk to Claude' you talk with Claude while it carries out your requests and reports back. Beta on web and desktop for Pro, Max, Ultra and Team."
+    },
+    "sources": [
+     {
+      "name": "Claude changelog",
+      "url": "https://claude.com/changelog/voice-conversations-in-claude-code"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Claude-widgets voor iPhone en iPad",
+     "en": "Claude widgets for iPhone and iPad"
+    },
+    "text": {
+     "nl": "Claude maakt op verzoek widgets voor het beginscherm. Bèta voor Pro, Max en Ultra; vraagt iOS of iPadOS 26.4.",
+     "en": "Claude builds Home Screen widgets on request. Beta for Pro, Max and Ultra; requires iOS or iPadOS 26.4."
+    },
+    "sources": [
+     {
+      "name": "Claude Help Center",
+      "url": "https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "Skydive in ChatGPT",
+     "en": "Skydive in ChatGPT"
+    },
+    "text": {
+     "nl": "ChatGPT bedient je Mac zelf, op stem of tekst. Voor Pro-gebruikers buiten de EER, het VK en Zwitserland en voor Business Premium wereldwijd; alleen macOS, Windows volgt.",
+     "en": "ChatGPT operates your Mac itself, by voice or text. For Pro users outside the EEA, UK and Switzerland and for Business Premium worldwide; macOS only, Windows to follow."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/meet-skydive/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini-agent",
+     "en": "Gemini agent"
+    },
+    "text": {
+     "nl": "Gratis agent in één doorlopend gesprek, werkt met Gmail en Agenda. Voor consumenten in de VS, Canada, Australië en Zuid-Korea; nog niet in Nederland.",
+     "en": "Free agent in one continuous conversation, works with Gmail and Calendar. For consumers in the US, Canada, Australia and South Korea; not yet in the Netherlands."
+    },
+    "sources": [
+     {
+      "name": "Google Gemini release notes (14 december)",
+      "url": "https://gemini.google/release-notes/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-14",
+    "maker": "Google",
+    "name": {
+     "nl": "Nieuwe generatie Gemini Live",
+     "en": "Next-generation Gemini Live"
+    },
+    "text": {
+     "nl": "Spraakassistent die meerdere taken op de achtergrond uitvoert, op Android en iOS. Niet in de EER, het VK, Zwitserland en Nigeria.",
+     "en": "Voice assistant that runs several tasks in the background, on Android and iOS. Not in the EEA, UK, Switzerland and Nigeria."
+    },
+    "sources": [
+     {
+      "name": "Google Gemini release notes (14 december)",
+      "url": "https://gemini.google/release-notes/"
+     }
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "nl": "OpenAI vroeg zijn eigen onderzoekers wat hun AI-agent had gedaan. In 43 procent van de gevallen wisten ze het niet.\n\nOok in De AI Courant van vandaag:\n• Google brengt Gemini Helium uit, ook gratis in de Gemini-app\n• ChatGPT-spraak kijkt nu mee via camera en scherm\n• Nederlanders het voorzichtigst met AI-shopper: twee op de drie geven geen betaalgegevens\n\nHet laatste AI-nieuws lees je dagelijks op De AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-21&utm_source=linkedin\n\n#AI #AIagents #OpenAI #Gemini",
+  "en": "OpenAI asked its own researchers what their AI agent had done. 43 percent of the time, they did not know.\n\nAlso in today's AI Courant:\n• Google releases Gemini Helium, also free in the Gemini app\n• ChatGPT voice now sees through camera and screen\n• Dutch most cautious with AI shoppers: two in three refuse payment details\n\nRead the latest AI news every day in The AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-21&lang=en&utm_source=linkedin\n\n#AI #AIagents #OpenAI #Gemini"
+ }
+}
