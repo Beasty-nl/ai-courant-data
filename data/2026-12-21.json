@@ -6,7 +6,7 @@
   "2026-12-20",
   "2026-12-21"
  ],
- "sourceDoc": "AI-briefing 2026-12-20 + AI-briefing 2026-12-21 + vaste bronnen (OpenAI, Google, Anthropic, Europese Commissie, AI Wereld, Bright)",
+ "sourceDoc": "AI-briefing 2026-12-20 + AI-briefing 2026-12-21 + vaste bronnen (OpenAI, Google, Anthropic, beck-aktuell, AI Wereld, Bright)",
  "lead": {
   "section": "research",
   "impact": "high",
@@ -64,21 +64,22 @@
  },
  "europe": {
   "kicker": {
-   "nl": "Europa · Digital Services Act",
-   "en": "Europe · Digital Services Act"
+   "nl": "Europa · Auteursrecht en AI-training",
+   "en": "Europe · Copyright and AI training"
   },
   "title": {
-   "nl": "Brussel beboet TikTok met 1,91 miljard euro om verslavend ontwerp",
-   "en": "Brussels fines TikTok 1.91 billion euros over addictive design"
+   "nl": "Duits hooggerechtshof vraagt Europees Hof: mogen foto's in AI-trainingsdata?",
+   "en": "German top court asks EU Court of Justice: may photos be used in AI training data?"
   },
   "text": {
-   "nl": "De Europese Commissie legde TikTok op 17 december een boete op van 1,91 miljard euro onder de Digital Services Act. Volgens de Commissie hield TikTok te weinig rekening met de schadelijke gevolgen van zijn verslavende ontwerp, zoals eindeloos scrollen, automatisch afspelen en sterk gepersonaliseerde feeds, vooral voor minderjarigen. TikTok moet zijn ontwerp nu aanpassen. Over de AI Act zelf kwam er dit weekend geen nieuw besluit; de consultatie over de richtsnoeren voor de nieuwe AI-verboden loopt nog.",
-   "en": "On 17 December the European Commission fined TikTok 1.91 billion euros under the Digital Services Act. According to the Commission, TikTok neglected the harmful effects of its addictive design, such as infinite scroll, autoplay and highly personalised feeds, especially for minors. TikTok must now adapt its design. There was no new decision on the AI Act itself this weekend; the consultation on guidelines for the new AI bans is still running."
+   "nl": "Het Duitse Bundesgerichtshof heeft op 17 december in de zaak van fotograaf Robert Kneschke tegen de Hamburgse vereniging LAION vragen voorgelegd aan het Hof van Justitie van de EU. LAION maakte een gratis dataset van 5,85 miljard combinaties van beeldlinks en tekst om generatieve AI te trainen. Lagere rechters vonden het downloaden van Kneschkes foto toegestaan onder de uitzonderingen voor tekst- en datamining. Het Europese Hof moet nu onder meer uitleggen wanneer een opt-out tegen datamining geldig is en wat 'machineleesbaar' betekent. Het antwoord geldt straks in de hele EU, ook in Nederland. Over de AI Act zelf kwam er dit weekend geen nieuw besluit.",
+   "en": "On 17 December the German Federal Court of Justice referred questions to the EU Court of Justice in the case of photographer Robert Kneschke against the Hamburg association LAION. LAION built a free dataset of 5.85 billion pairs of image links and text to train generative AI. Lower courts found the download of Kneschke's photo allowed under the text and data mining exceptions. The EU Court must now explain, among other things, when an opt-out from data mining is valid and what 'machine-readable' means. The answer will apply across the EU, including the Netherlands. There was no new decision on the AI Act itself this weekend."
   },
   "sources": [
    {
-    "name": "Europese Commissie",
-    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-fines-tiktok-eur191-billion-breaching-digital-services-act"
+    "name": "beck-aktuell",
+    "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17",
+    "official": false
    }
   ]
  },
