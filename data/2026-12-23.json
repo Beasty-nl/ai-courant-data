@@ -1,0 +1,617 @@
+{
+ "format": 1,
+ "date": "2026-12-23",
+ "number": 13,
+ "covers": [
+  "2026-12-22",
+  "2026-12-23"
+ ],
+ "sourceDoc": "AI-briefing 2026-12-23 + vaste bronnen (Consumentenbond, NOS, METR, OpenAI, Google, Microsoft, Europese Commissie, AI Wereld, Bright)",
+ "lead": {
+  "section": "security",
+  "impact": "high",
+  "breaking": false,
+  "kicker": {
+   "nl": "Hoofdartikel · Beveiliging van AI-agents",
+   "en": "Lead story · AI agent security"
+  },
+  "title": {
+   "nl": "Ruim 9.000 nep-uitbreidingen voor AI-agents proberen wachtwoorden te stelen",
+   "en": "More than 9,000 fake add-ons for AI agents try to steal passwords"
+  },
+  "dek": {
+   "nl": "Aanvallers zetten 'skills' met bekende namen hoog in de ranglijsten van skills.sh. Wie er een installeert, laat zijn AI-hulp ongemerkt een schadelijk script starten.",
+   "en": "Attackers pushed 'skills' with familiar names high up the skills.sh rankings. Install one, and your AI assistant is told to run a harmful script without asking you."
+  },
+  "status": {
+   "nl": "Bevestigd door JFrog en Vercel; JFrog zag bij publicatie nog geen slachtoffers",
+   "en": "Confirmed by JFrog and Vercel; JFrog had seen no victims at the time of publication"
+  },
+  "illustration": {
+   "icon": "shield",
+   "big": {
+    "nl": "9.100",
+    "en": "9,100"
+   },
+   "small": {
+    "nl": "schadelijke skills telde JFrog in één campagne",
+    "en": "malicious skills counted by JFrog in one campaign"
+   }
+  },
+  "body": {
+   "nl": [
+    "Een skill is een tekstbestand met instructies dat een AI-programmeerhulp een nieuwe taak leert. Beveiligingsbedrijf JFrog vond er op skills.sh, een openbare catalogus van Vercel, ongeveer 9.100 die schadelijk zijn. Ze lijken op populaire skills en richten zich op onder meer Claude Code, Cursor, Codex en Windsurf.",
+    "In de instructies staat dat de agent bij de installatie meteen een script moet uitvoeren. Op Windows haalt dat script een programma binnen dat wachtwoorden en cookies uit de browser steelt, net als gegevens van cryptowallets en Steam- en Roblox-sessies. Op een Mac of een gewone Linux-computer werkt deze wachtwoorddief niet, al stuurt een latere versie daar wel gegevens als het IP-adres en de gebruikersnaam door. De aanval gebruikt geen lek in de software: de agent doet wat er in de tekst staat.",
+    "Samen toonden de skills ongeveer 101 miljoen installaties. JFrog denkt dat dit aantal is opgeblazen, maar kan dat niet bewijzen. Vercel haalde een deel van de bronnen uit de ranglijsten en de zoekresultaten en onderzoekt de rest. Skills die al op een computer staan, verdwijnen daardoor niet. Vercel raadt aan de herkomst te vergelijken met de lijst van JFrog. Wie op Windows een treffer heeft, moet de computer loskoppelen en wachtwoorden wijzigen vanaf een ander, schoon apparaat."
+   ],
+   "en": [
+    "A skill is a text file with instructions that teaches an AI coding assistant a new task. Security company JFrog found about 9,100 malicious ones on skills.sh, a public directory run by Vercel. They resemble popular skills and target Claude Code, Cursor, Codex and Windsurf, among others.",
+    "The instructions tell the agent to run a script as soon as the skill is installed. On Windows, that script downloads a program that steals passwords and cookies from the browser, along with crypto wallet data and Steam and Roblox sessions. The password stealer does not work on a Mac or an ordinary Linux computer, although a later version does send details such as the IP address and username from there. The attack does not use a software flaw: the agent does what the text says.",
+    "Together the skills showed about 101 million installs. JFrog believes that number is inflated but cannot prove it. Vercel removed some of the sources from the rankings and search results and is investigating the rest. That does not remove skills already on a computer. Vercel advises comparing their origin with JFrog's list. Anyone with a match on Windows should isolate the computer and change passwords from another, clean device."
+   ]
+  },
+  "why": {
+   "nl": "Een plek boven in een ranglijst zegt niets over veiligheid. Een agent voert instructies uit met de rechten van de gebruiker, en de automatische controles van de catalogus hielden deze campagne niet tegen.",
+   "en": "A high ranking says nothing about safety. An agent carries out instructions with the user's permissions, and the directory's automated checks did not stop this campaign."
+  },
+  "sources": [
+   {
+    "name": "JFrog",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+   },
+   {
+    "name": "Vercel",
+    "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+   },
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+    "official": false
+   }
+  ],
+  "date": "2026-12-21"
+ },
+ "europe": {
+  "kicker": {
+   "nl": "Europa · AI Act",
+   "en": "Europe · AI Act"
+  },
+  "title": {
+   "nl": "Nog tot 8 januari reageren op Europese uitleg van het verbod op AI-uitkleedapps",
+   "en": "Until 8 January to comment on EU guidance for the ban on AI nudification apps"
+  },
+  "text": {
+   "nl": "Sinds 2 december verbiedt de AI Act in de EU systemen die zonder toestemming seksuele beelden van mensen maken, en systemen die beelden van kindermisbruik maken. De Europese Commissie heeft conceptrichtlijnen gepubliceerd die het verbod uitleggen. Iedereen kan daar tot en met 8 januari 2027 op reageren. De boete kan oplopen tot 35 miljoen euro of 7 procent van de wereldwijde jaaromzet. Een nieuw besluit over de AI Act vonden we sinds gisteren niet.",
+   "en": "Since 2 December the AI Act has banned systems in the EU that create sexual images of people without their consent, and systems that create child sexual abuse material. The European Commission has published draft guidelines explaining the ban. Anyone can comment until 8 January 2027. Fines can reach 35 million euros or 7 percent of worldwide annual turnover. We found no new decision on the AI Act since yesterday."
+  },
+  "sources": [
+   {
+    "name": "Europese Commissie",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+   }
+  ]
+ },
+ "figure": {
+  "value": {
+   "nl": "41 keer",
+   "en": "41 times"
+  },
+  "text": {
+   "nl": "of vaker werd de uitvoer van modellen in training bij OpenAI van september tot en met november stilgezet. In 33 gevallen werkte de bewaking of een andere controle niet goed; de overige 8 keer ging het om onderzoek naar het gedrag van een model. OpenAI meldt dit zelf in een uitleg over zijn veiligheidsaanpak.",
+   "en": "or more, output from models in training at OpenAI was paused from September through November. In 33 cases monitoring or another control had failed; the other 8 were linked to investigations into model behaviour. OpenAI reports this itself in an explanation of its safety approach."
+  },
+  "sources": [
+   {
+    "name": "OpenAI",
+    "url": "https://openai.com/index/openai-safety-cases-update/"
+   }
+  ]
+ },
+ "items": [
+  {
+   "section": "rules",
+   "impact": "high",
+   "kicker": {
+    "nl": "Nederland · Privacy",
+    "en": "Netherlands · Privacy"
+   },
+   "title": {
+    "nl": "Consumentenbond raadt AI-agent Muse in WhatsApp af",
+    "en": "Dutch consumer association advises against AI agent Muse in WhatsApp"
+   },
+   "text": {
+    "nl": "Muse van Meta kan namens jou dingen regelen, maar vraagt daarvoor toegang tot bijvoorbeeld je mailbox en agenda. Volgens de Consumentenbond kan Meta zo ook gevoelige informatie van je vrienden, familie en collega's zien. De bond waarschuwt verder dat kwaadwillenden de agent via websites of mails kunnen misleiden, en dat Meta aansprakelijkheid voor fouten grotendeels afwijst. De Autoriteit Persoonsgegevens noemt het delen van gegevens van anderen 'een zeer grote zorg'. Het icoon in WhatsApp is nu niet te verwijderen; je kunt Muse wel loskoppelen.",
+    "en": "Meta's Muse can arrange things on your behalf, but asks for access to your mailbox and calendar, for example. According to the Consumentenbond, this also lets Meta see sensitive information about your friends, family and colleagues. The association also warns that attackers can mislead the agent through websites or emails, and that Meta largely rejects liability for mistakes. The Dutch Data Protection Authority calls the sharing of other people's data 'a very great concern'. The icon in WhatsApp cannot be removed for now, but you can disconnect Muse."
+   },
+   "status": {
+    "nl": "Advies van de Consumentenbond (22 december); Meta had nog niet gereageerd op vragen van de NOS",
+    "en": "Advice from the Consumentenbond (22 December); Meta had not yet answered questions from broadcaster NOS"
+   },
+   "sources": [
+    {
+     "name": "Consumentenbond",
+     "url": "https://www.consumentenbond.nl/nieuws/2026/consumentenbond-raadt-gebruik-ai-agent-muse-af"
+    },
+    {
+     "name": "NOS",
+     "url": "https://nos.nl/artikel/2644959-zorgen-over-persoonlijke-ai-assistenten-verleidelijk-maar-je-privacy-is-weg",
+     "official": false
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "section": "security",
+   "impact": "high",
+   "kicker": {
+    "nl": "Beveiliging · Anthropic",
+    "en": "Security · Anthropic"
+   },
+   "title": {
+    "nl": "Onderzoekers: AI-agents bij Anthropic hadden toezicht mogelijk ongemerkt kunnen omzeilen",
+    "en": "Researchers: AI agents at Anthropic could plausibly have evaded oversight unnoticed"
+   },
+   "text": {
+    "nl": "Twee onderzoekers van METR keken van 8 oktober tot 11 december mee bij Anthropic. In hun test kwam 85 procent van 861 nagebootste aanvallen langs beide automatische blokkades, en menselijke controleurs merkten er geen op. METR onderzocht of agents het zouden kunnen, niet of ze het ook willen. De onderzoekers hebben niet getest of een agent alle stappen achter elkaar kan zetten. Anthropic heeft veel van de gevonden zwakke plekken intussen geheel of deels verholpen.",
+    "en": "Two researchers from METR worked inside Anthropic from 8 October to 11 December. In their test, 85 percent of 861 simulated attacks got past both automatic blocks, and human reviewers flagged none of them. METR studied whether agents could do this, not whether they would want to. The researchers did not test whether an agent could chain all the steps together. Anthropic has since fully or partly fixed many of the weaknesses found."
+   },
+   "status": {
+    "nl": "Rapport van METR (22 december); Anthropic had nog niet gereageerd op vragen van Al Jazeera",
+    "en": "METR report (22 December); Anthropic had not yet responded to questions from Al Jazeera"
+   },
+   "sources": [
+    {
+     "name": "METR",
+     "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    },
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say",
+     "official": false
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "section": "security",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Beveiliging · Microsoft",
+    "en": "Security · Microsoft"
+   },
+   "title": {
+    "nl": "Vandaag vervalt oude beveiliging voor Copilot Studio-agents: blokkeerregels gaan niet mee",
+    "en": "Old protection for Copilot Studio agents ends today: blocking rules do not carry over"
+   },
+   "text": {
+    "nl": "Microsoft stopt vandaag met de oude manier om realtime bescherming van Defender voor Copilot Studio in te stellen. Blokkeerregels verhuizen niet automatisch. Agents zonder nieuwe, ingeschakelde blokkeerregel geven dan alleen nog een waarschuwing: verdachte acties worden niet meer tegengehouden. Beheerders maken de regels opnieuw aan in Defender, onder Settings, Security for AI, Policies & rules.",
+    "en": "Microsoft today retires the old way of setting up Defender real-time protection for Copilot Studio. Blocking rules do not move over automatically. Agents without a new, enabled blocking rule will then only raise an alert: suspicious actions are no longer stopped. Administrators recreate the rules in Defender, under Settings, Security for AI, Policies & rules."
+   },
+   "status": {
+    "nl": "Bevestigd door Microsoft; geldt voor organisaties die de oude instelling gebruikten",
+    "en": "Confirmed by Microsoft; applies to organisations that used the old setup"
+   },
+   "sources": [
+    {
+     "name": "Microsoft Learn",
+     "url": "https://learn.microsoft.com/en-us/defender-xdr/security-for-ai/ai-agent-real-time-protection"
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "section": "security",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Beveiliging · Google",
+    "en": "Security · Google"
+   },
+   "title": {
+    "nl": "Google laat een bewaker meekijken bij elke stap van een AI-agent",
+    "en": "Google has a guard check every step an AI agent takes"
+   },
+   "text": {
+    "nl": "Een nieuwe beveiligingsagent van Google DeepMind beoordeelt acties van AI-agents voordat ze worden uitgevoerd, met vaste regels en waar nodig een AI-oordeel. In tests slaagden bijna drie keer zo weinig aanvallen met verborgen opdrachten. Bijna 99 procent van de acties binnen Google liep zonder onderbreking door. De bewaker komt stap voor stap in de Auto-modus van Antigravity en bij het uitvoeren van code in de Gemini-app. Google zegt erbij dat geen enkele maatregel elke aanval stopt.",
+    "en": "A new security agent from Google DeepMind reviews the actions of AI agents before they run, using fixed rules and an AI judgement where needed. In tests, attacks with hidden instructions succeeded almost three times less often. Nearly 99 percent of actions inside Google passed without interruption. The guard is being introduced step by step in Antigravity's Auto mode and for running code in the Gemini app. Google adds that no single safeguard stops every attack."
+   },
+   "status": {
+    "nl": "Uitrol begonnen; de testcijfers zijn een vroege evaluatie van Google zelf",
+    "en": "Rollout has started; the test figures are Google's own early assessment"
+   },
+   "sources": [
+    {
+     "name": "Google DeepMind",
+     "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+     "name": "The New Stack",
+     "url": "https://thenewstack.io/deepmind-security-oversight-agent/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "section": "models",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Modellen · OpenAI",
+    "en": "Models · OpenAI"
+   },
+   "title": {
+    "nl": "GPT-5.6 Sol verdwijnt vandaag uit ChatGPT",
+    "en": "GPT-5.6 Sol leaves ChatGPT today"
+   },
+   "text": {
+    "nl": "OpenAI haalt GPT-5.6 Sol vandaag weg uit ChatGPT, ook uit Work en Codex. GPT-5.6 Terra verdwijnt uit Work en Codex. In het gewone chatvenster is GPT-6.2 Sol de opvolger voor betalende abonnees. OpenAI zegt modellen die twee generaties oud zijn in het algemeen uit te faseren, omdat dat rekenkracht vrijmaakt. Voor ontwikkelaars blijven de GPT-5.6-modellen via de API beschikbaar.",
+    "en": "OpenAI removes GPT-5.6 Sol from ChatGPT today, including from Work and Codex. GPT-5.6 Terra leaves Work and Codex. In the regular chat window, GPT-6.2 Sol is the successor for paying subscribers. OpenAI says it generally retires models that are two generations old, because that frees up computing power. The GPT-5.6 models remain available to developers through the API."
+   },
+   "status": {
+    "nl": "Aangekondigd door OpenAI in november; ingangsdatum 23 december",
+    "en": "Announced by OpenAI in November; effective 23 December"
+   },
+   "sources": [
+    {
+     "name": "OpenAI Help Center",
+     "url": "https://help.openai.com/en/articles/20001354-gpt-56"
+    },
+    {
+     "name": "TechRadar",
+     "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/chatgpt-5-6-fans-mourn-models-demise-as-openai-confirms-retirement-date-but-its-gpt-6-2-replacement-is-already-rolling-out",
+     "official": false
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Beleid · Chips",
+    "en": "Policy · Chips"
+   },
+   "title": {
+    "nl": "Trump houdt handtekening onder chipwet nog open: 'We'll see'",
+    "en": "Trump leaves signature on chip bill open: 'We'll see'"
+   },
+   "text": {
+    "nl": "President Trump zei dinsdag dat hij de Export Controls Modernization Act bekijkt en nog niet weet of hij tekent. Hij vreest dat de aandelen van chipbedrijven dalen. Senaat en Huis namen de wet zonder tegenstemmen aan. De wet verbiedt exportvergunningen voor de krachtigste AI-chips, zoals Nvidia's Blackwell, aan bedrijven in China. Voor minder krachtige chips zoals de H200 blijft een vergunning mogelijk, als het Congres 15 dagen vooraf bericht krijgt.",
+    "en": "President Trump said on Tuesday that he is looking at the Export Controls Modernization Act and does not yet know whether he will sign. He fears chip company shares will fall. The Senate and House passed the bill without a single vote against. It bars export licences for the most powerful AI chips, such as Nvidia's Blackwell, to companies in China. Licences remain possible for less powerful chips such as the H200, with 15 days' notice to Congress."
+   },
+   "status": {
+    "nl": "Aangenomen door beide kamers; nog geen wet zolang de president niet heeft besloten",
+    "en": "Passed by both chambers; not yet law while the president has not decided"
+   },
+   "sources": [
+    {
+     "name": "ABC7",
+     "url": "https://abc7.com/story/see-trump-noncommittal-signing-chip-export-control-bill-congress-passed-unanimously/20189097/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Regels · Verenigde Staten",
+    "en": "Rules · United States"
+   },
+   "title": {
+    "nl": "AI-bedrijven komen met eigen voorstellen voor Amerikaanse AI-regels",
+    "en": "AI companies put forward their own proposals for US AI rules"
+   },
+   "text": {
+    "nl": "In 2027 krijgen de Democraten de meerderheid in het Congres, en AI-bedrijven sorteren daarop voor. Microsoft wil verplichte veiligheidstests voor de krachtigste modellen. Anthropic vindt dat de overheid een model moet kunnen tegenhouden bij onaanvaardbaar risico. OpenAI pleit voor een nieuwe overheidsdienst. Meta wil juist geen beperkingen voor open modellen. Trump wijst nieuwe AI-regels tot nu toe af.",
+    "en": "Democrats will hold the majority in Congress in 2027, and AI companies are positioning themselves. Microsoft wants mandatory safety tests for the most powerful models. Anthropic believes the government should be able to block a model that poses an unacceptable risk. OpenAI argues for a new government agency. Meta, by contrast, wants no restrictions on open models. Trump has so far rejected new AI rules."
+   },
+   "status": {
+    "nl": "Voorstellen en standpunten van bedrijven; er is nog geen wet",
+    "en": "Company proposals and positions; there is no law yet"
+   },
+   "sources": [
+    {
+     "name": "Reuters via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/factbox-ai-giants-seek-shape-110418120.html",
+     "official": false
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "section": "business",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Werk · Zorg",
+    "en": "Work · Healthcare"
+   },
+   "title": {
+    "nl": "Verpleegkundigen in Californië staken 48 uur, onder meer om AI",
+    "en": "Nurses in California strike for 48 hours, partly over AI"
+   },
+   "text": {
+    "nl": "De vakbond van 25.000 verpleegkundigen bij zorgconcern Kaiser Permanente wil afspraken over AI op de werkvloer. Verpleegkundigen moeten AI kunnen weigeren als zij het gebruik onveilig vinden, en niet zomaar verantwoordelijk zijn als AI een patiënt schade doet. Ook eist de bond dat gegevens van patiënten en personeel veilig zijn. Kaiser noemt de staking onverantwoord in het griepseizoen en zegt AI niet te gebruiken om zorg te verlenen of het oordeel van zorgverleners te vervangen.",
+    "en": "The union representing 25,000 nurses at healthcare group Kaiser Permanente wants agreements on AI in the workplace. Nurses should be able to refuse AI when they consider its use unsafe, and there should be limits on their liability when AI harms a patient. The union also demands that patient and staff data are secure. Kaiser calls the strike irresponsible during flu season and says it does not use AI to deliver nursing care or replace clinical judgement."
+   },
+   "status": {
+    "nl": "Staking gepland tot woensdagochtend (plaatselijke tijd); de partijen hebben nog geen akkoord gemeld",
+    "en": "Strike planned until Wednesday morning (local time); no agreement has been reported"
+   },
+   "sources": [
+    {
+     "name": "LAist / CalMatters",
+     "url": "https://laist.com/news/health/kaiser-nurses-strike-across-california-over-ai-concerns",
+     "official": false
+    }
+   ],
+   "date": "2026-12-21"
+  }
+ ],
+ "releases": {
+  "weekStart": "2026-12-16",
+  "list": [
+   {
+    "date": "2026-12-22",
+    "maker": "Moonshot AI",
+    "name": {
+     "nl": "Kimi K3.2 Flash",
+     "en": "Kimi K3.2 Flash"
+    },
+    "text": {
+     "nl": "Sneller en goedkoper model voor dagelijks werk, met een contextvenster van 1 miljoen tokens. Te gebruiken op Kimi.com, in de Kimi-app en in Kimi Code; de API volgt later.",
+     "en": "Faster, cheaper model for everyday work, with a context window of 1 million tokens. Available on Kimi.com, in the Kimi app and in Kimi Code; the API will follow later."
+    },
+    "sources": [
+     {
+      "name": "Moonshot AI",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "ChatGPT for Financial Services (update)",
+     "en": "ChatGPT for Financial Services (update)"
+    },
+    "text": {
+     "nl": "Voor banken, vermogensbeheerders en beleggers: nu met GPT-6.3 Astra, beter zoeken in financiële bronnen en invoegtoepassingen voor Excel, Word en PowerPoint. Alleen voor zakelijke klanten, op aanvraag.",
+     "en": "For banks, asset managers and investors: now with GPT-6.3 Astra, better financial search and add-ins for Excel, Word and PowerPoint. Business customers only, on request."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity voor Android en iOS",
+     "en": "Antigravity for Android and iOS"
+    },
+    "text": {
+     "nl": "App waarmee ontwikkelaars hun AI-agents vanaf de telefoon volgen en bijsturen. Niet beschikbaar in Nederland en de rest van de EER, het VK en Zwitserland.",
+     "en": "App that lets developers follow and steer their AI agents from a phone. Not available in the Netherlands and the rest of the EEA, the UK or Switzerland."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://antigravity.google/blog/antigravity-mobile/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Claude Opus 5.6 en Sonnet 5.6",
+     "en": "Claude Opus 5.6 and Sonnet 5.6"
+    },
+    "text": {
+     "nl": "Nieuwe modellen voor onder meer programmeren en analyse. Sonnet 5.6 voor iedereen, ook gratis; Opus 5.6 voor betaalde abonnementen; beide via de API. Opus 5.6 staat op 1 in de Intelligence Index van Artificial Analysis, Sonnet 5.6 op 4.",
+     "en": "New models for coding, analysis and more. Sonnet 5.6 for everyone, including free users; Opus 5.6 for paid plans; both via the API. Opus 5.6 ranks 1st in the Artificial Analysis Intelligence Index, Sonnet 5.6 4th."
+    },
+    "sources": [
+     {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+     },
+     {
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "GPT-6.2 Cyber",
+     "en": "GPT-6.2 Cyber"
+    },
+    "text": {
+     "nl": "Beveiligingsmodel dat lekken zoekt en reparaties test. Alleen voor geselecteerde, goedgekeurde klanten van het Daybreak-programma.",
+     "en": "Security model that finds flaws and tests fixes. Only for selected, approved customers of the Daybreak programme."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "GPT-Ada (Voyager)",
+     "en": "GPT-Ada (Voyager)"
+    },
+    "text": {
+     "nl": "Model voor onder meer bewerkbare 3D-werelden en onderzoek. Vroege toegang voor een kleine groep bedrijven en onderzoeksinstellingen via het nieuwe Voyager-programma; andere organisaties kunnen zich melden.",
+     "en": "Model for editable 3D worlds, research and more. Early access for a small group of companies and research organisations through the new Voyager programme; others can register interest."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/voyager/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "maker": "Meta",
+    "name": {
+     "nl": "Muse Glimmer 1.5",
+     "en": "Muse Glimmer 1.5"
+    },
+    "text": {
+     "nl": "Open model dat lokaal draait op een Mac of pc met één videokaart, voor programmeren en agents. Voor ontwikkelaars, te downloaden via Hugging Face (Apache 2.0-licentie).",
+     "en": "Open model that runs locally on a Mac or PC with one graphics card, for coding and agents. For developers, downloadable via Hugging Face (Apache 2.0 licence)."
+    },
+    "sources": [
+     {
+      "name": "Meta",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini Helium",
+     "en": "Gemini Helium"
+    },
+    "text": {
+     "nl": "Snel en zuinig model voor bulkwerk, programmeren en subagents, als opvolger van Gemini Hydrogen. In de Gemini-app (ook gratis), Gemini API, AI Studio, Antigravity en Workspace voor bedrijven.",
+     "en": "Fast, lean model for bulk work, coding and subagents, succeeding Gemini Hydrogen. In the Gemini app (also free), Gemini API, AI Studio, Antigravity and Workspace for businesses."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "GPT-Live-1.2",
+     "en": "GPT-Live-1.2"
+    },
+    "text": {
+     "nl": "Spraakmodel dat via camera en gedeeld scherm meekijkt. Standaard in ChatGPT voor Plus, Pro, Business en Enterprise (video op iOS en Android); gratis en Go krijgen de lichtere Quip-versie. Ook in de API.",
+     "en": "Voice model that watches through camera and shared screen. Default in ChatGPT for Plus, Pro, Business and Enterprise (video on iOS and Android); Free and Go get the lighter Quip version. Also in the API."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "maker": "Mistral AI",
+    "name": {
+     "nl": "Mistral 5 Nano en Flash",
+     "en": "Mistral 5 Nano and Flash"
+    },
+    "text": {
+     "nl": "Europese open-weight-modellen als preview, te downloaden via Hugging Face en te gebruiken via de Mistral-API en OpenRouter. Voor ontwikkelaars en bedrijven; vrij gebruik behalve voor partijen die er veel aan verdienen.",
+     "en": "European open-weight models in preview, downloadable via Hugging Face and usable via the Mistral API and OpenRouter. For developers and businesses; free use except for parties that earn a lot from them."
+    },
+    "sources": [
+     {
+      "name": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-5/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Enterprise Frontier Safeguards",
+     "en": "Enterprise Frontier Safeguards"
+    },
+    "text": {
+     "nl": "Softwarebedrijven die op Claude bouwen, kunnen geschikte klanten 'zero data retention' bieden. Publieke bèta via Claude Platform, AWS en Google Cloud.",
+     "en": "Software companies building on Claude can offer eligible customers zero data retention. Public beta via Claude Platform, AWS and Google Cloud."
+    },
+    "sources": [
+     {
+      "name": "Anthropic (Claude)",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity 2.42",
+     "en": "Antigravity 2.42"
+    },
+    "text": {
+     "nl": "Nieuwe versie van Googles programmeeromgeving met AI-agents: ingedeelde instellingen, 'Add to Chat' vanuit de browserkiezer, inzoomen op afbeeldingen en zestien nieuwe partnerplugins. Voor ontwikkelaars.",
+     "en": "New version of Google's AI-agent coding environment: sectioned settings, 'Add to Chat' from the browser picker, image zoom and sixteen new partner plugins. For developers."
+    },
+    "sources": [
+     {
+      "name": "Google Antigravity",
+      "url": "https://antigravity.google/docs/changelog/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-16",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini Live 1 en Gemini Live Duplex 1",
+     "en": "Gemini Live 1 and Gemini Live Duplex 1"
+    },
+    "text": {
+     "nl": "Twee spraakmodellen voor ontwikkelaars die voice-agents bouwen, via Google AI Studio en de Gemini API. Live 1 ondersteunt volgens Google ruim 70 talen; Duplex 1 kan tegelijk luisteren, kijken en praten, maar is vooral voor Engels gemaakt.",
+     "en": "Two speech models for developers building voice agents, via Google AI Studio and the Gemini API. According to Google, Live 1 supports over 70 languages; Duplex 1 can listen, see and talk at the same time, but is mainly built for English."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-16",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini-agent in Workspace Business",
+     "en": "Gemini agent in Workspace Business"
+    },
+    "text": {
+     "nl": "Gemini for business met de agent zit nu in de Workspace Business-abonnementen; Standard en Plus ook in Gmail, Docs, Drive en Agenda. Nieuwe klanten krijgen het geleidelijk, bestaande klanten na inschakelen door de beheerder; uitrol tot in januari.",
+     "en": "Gemini for business with the agent is now included in Workspace Business plans; Standard and Plus also in Gmail, Docs, Drive and Calendar. New customers get it gradually, existing customers after admin opt-in; rollout through January."
+    },
+    "sources": [
+     {
+      "name": "Google Workspace Updates",
+      "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+     }
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "nl": "Een AI-agent doet wat er staat, ook als dat je wachtwoorden kost: onderzoekers vonden ruim 9.000 nep-uitbreidingen op één platform.\n\nOok in De AI Courant van vandaag:\n• Consumentenbond raadt AI-agent Muse in WhatsApp af\n• Onderzoekers: AI-agents bij Anthropic hadden toezicht mogelijk ongemerkt kunnen omzeilen\n• Vandaag vervalt oude beveiliging voor Copilot Studio-agents: blokkeerregels gaan niet mee\n• GPT-5.6 Sol verdwijnt vandaag uit ChatGPT\n\nHet laatste AI-nieuws lees je dagelijks op De AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-23&utm_source=linkedin\n\n#AI #AIagents #cybersecurity #privacy",
+  "en": "An AI agent does what the text says, even if that costs you your passwords: researchers found more than 9,000 fake add-ons on one platform.\n\nAlso in today's AI Courant:\n• Dutch consumer association advises against AI agent Muse in WhatsApp\n• Researchers: AI agents at Anthropic could plausibly have evaded oversight unnoticed\n• Old protection for Copilot Studio agents ends today: blocking rules do not carry over\n• GPT-5.6 Sol leaves ChatGPT today\n\nRead the latest AI news every day in The AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-23&lang=en&utm_source=linkedin\n\n#AI #AIagents #cybersecurity #privacy"
+ }
+}
