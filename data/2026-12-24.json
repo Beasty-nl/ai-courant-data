@@ -1,0 +1,716 @@
+{
+ "format": 1,
+ "date": "2026-12-24",
+ "number": 14,
+ "covers": [
+  "2026-12-23",
+  "2026-12-24"
+ ],
+ "sourceDoc": "AI-briefing 2026-12-24 + vaste bronnen (Microsoft, Ivanti, NCSC, Apple, Anthropic, OpenAI, Google, Meta, Europese Commissie, ANP, Reuters, AI Wereld, Bright)",
+ "lead": {
+  "section": "security",
+  "impact": "high",
+  "breaking": true,
+  "kicker": {
+   "nl": "Hoofdartikel · Cyberaanval met AI",
+   "en": "Lead story · AI-driven cyberattack"
+  },
+  "title": {
+   "nl": "Ivanti legt clouddienst stil na AI-aanval: klanten moeten wachtwoorden en sleutels vervangen",
+   "en": "Ivanti shuts down cloud service after AI attack: customers must replace passwords and keys"
+  },
+  "dek": {
+   "nl": "Aanvallers bereikten een database met inloggegevens van klanten. Daarmee kwamen ze bij een deel van die klanten binnen in Microsoft 365 en lazen ze mail.",
+   "en": "Attackers reached a database holding customers' credentials. With those, they got into Microsoft 365 at some of these customers and read email."
+  },
+  "status": {
+   "nl": "Bevestigd door Ivanti en Microsoft; dienst lag woensdagavond nog stil, geen hersteldatum bekend",
+   "en": "Confirmed by Ivanti and Microsoft; service was still down on Wednesday evening, no restoration date given"
+  },
+  "illustration": {
+   "icon": "lock",
+   "big": {
+    "nl": "13",
+    "en": "13"
+   },
+   "small": {
+    "nl": "cloudomgevingen van Ivanti ITSM stonden woensdag op 'grote storing'",
+    "en": "Ivanti ITSM cloud environments were listed as a 'major outage' on Wednesday"
+   }
+  },
+  "body": {
+   "nl": [
+    "Ivanti maakt software waarmee IT-afdelingen storingen en verzoeken van medewerkers afhandelen (ITSM). Op 17 december zag het bedrijf verdachte activiteit in één cloudomgeving. Drie dagen later dook die ook in andere omgevingen op. Op 21 december zette Ivanti de clouddienst voor alle klanten uit.",
+    "Volgens Ivanti was het een geautomatiseerde aanval met AI-hulpmiddelen, waaronder ARTEX. Aanwijzingen voor een onbekend lek zijn er niet: de aanvallers misbruikten gewone functies. Ze bereikten een database met wachtwoorden en sleutels die klanten hadden gedeeld om ITSM aan hun mail en andere systemen te koppelen. Microsoft zag dat ze daarmee bij meerdere organisaties inlogden, zonder dat een gebruiker of extra inlogcode nodig was. Ze doorzochten mailboxen op woorden als 'password' en 'vpn' en maakten op sommige plekken nieuwe toegangssleutels aan om binnen te blijven.",
+    "Honderden klanten meldden pogingen tot misbruik. Volgens Ivanti zijn de gegevens bij een beperkt aantal klanten echt gebruikt. Het bedrijf raadt iedereen aan alle met ITSM gedeelde gegevens als gestolen te beschouwen en meteen te vervangen, te beginnen bij mail en inlogsystemen. Microsoft adviseert om inlogpogingen van gekoppelde apps vanaf 17 december na te lopen en onbekende sleutels te verwijderen. Of er Nederlandse organisaties zijn getroffen, konden we niet vaststellen."
+   ],
+   "en": [
+    "Ivanti makes software that IT departments use to handle outages and staff requests (ITSM). On 17 December the company saw suspicious activity in one cloud environment. Three days later it appeared in others as well. On 21 December Ivanti switched the cloud service off for all customers.",
+    "Ivanti says it was an automated attack using AI tools, including ARTEX. There are no signs of an unknown flaw: the attackers abused ordinary functions. They reached a database of passwords and keys that customers had shared to connect ITSM to their email and other systems. Microsoft saw them use these to sign in at multiple organisations, with no user or extra login code needed. They searched mailboxes for words such as 'password' and 'vpn', and in some places created new access keys so they could stay inside.",
+    "Hundreds of customers reported attempted misuse. Ivanti says the credentials were actually used at a limited number of customers. The company advises everyone to treat all credentials shared with ITSM as stolen and replace them immediately, starting with email and login systems. Microsoft recommends reviewing sign-ins by connected apps from 17 December onwards and removing unknown keys. We could not establish whether Dutch organisations were affected."
+   ]
+  },
+  "why": {
+   "nl": "Wie een leverancier een sleutel tot de eigen mail geeft, deelt ook in diens risico. Een sleutel van een app werkt zonder extra inlogcode, en herstel van de dienst maakt een gestolen sleutel niet onbruikbaar.",
+   "en": "Anyone who gives a supplier a key to their email also shares that supplier's risk. An app's key works without an extra login code, and restoring the service does not make a stolen key useless."
+  },
+  "sources": [
+   {
+    "name": "Microsoft",
+    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+   },
+   {
+    "name": "Ivanti (statuspagina)",
+    "url": "https://status.ivanticloud.com/incidents/7s1snlgcr914"
+   },
+   {
+    "name": "Help Net Security",
+    "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
+    "official": false
+   },
+   {
+    "name": "CyberScoop",
+    "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
+    "official": false
+   },
+   {
+    "name": "Dutch IT Channel",
+    "url": "https://www.dutchitchannel.nl/news/768083/ivanti-itsm-cloud-ligt-stil-na-geautomatiseerde-ai-aanval",
+    "official": false
+   }
+  ],
+  "date": "2026-12-22"
+ },
+ "europe": {
+  "kicker": {
+   "nl": "Europa · Robots",
+   "en": "Europe · Robotics"
+  },
+  "title": {
+   "nl": "Europees AI-bureau publiceert advies: Europa heeft eigen programma voor slimme robots nodig",
+   "en": "European AI Office publishes advice: Europe needs its own programme for smart robots"
+  },
+  "text": {
+   "nl": "Het AI-bureau van de Europese Commissie publiceerde woensdag de uitkomsten van een bijeenkomst met experts over robots die op geavanceerde AI draaien. Zij pleiten onder meer voor een groot Europees programma, gedeelde testfaciliteiten, een eigen datastrategie en betere veiligheidskeuring. Het is een advies, geen besluit: de Commissie zegt met de aanbevelingen verder te gaan, maar noemt geen bedrag of datum. Een nieuw besluit over de AI Act vonden we sinds gisteren niet.",
+   "en": "The European Commission's AI Office on Wednesday published the results of an expert workshop on robots that run on advanced AI. The experts call for a large European programme, shared facilities, a dedicated data strategy and better safety certification, among other things. It is advice, not a decision: the Commission says it will take the recommendations forward but gives no amount or date. We found no new decision on the AI Act since yesterday."
+  },
+  "sources": [
+   {
+    "name": "Europese Commissie",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/ai-office-presents-expert-findings-frontier-robotics"
+   }
+  ]
+ },
+ "figure": {
+  "value": {
+   "nl": "2,6 merken",
+   "en": "2.6 brands"
+  },
+  "text": {
+   "nl": "noemt ChatGPT gemiddeld als je om koopadvies vraagt. Het Nederlandse bedrijf Citerio AI stelde in december bijna 12.000 Nederlandse winkelvragen en bekeek ruim 24.000 antwoorden. In een gemiddelde productgroep gaat ruim 40 procent van de aanbevelingen naar drie merken. Citerio adviseert bedrijven over zichtbaarheid in AI; het onderzoek is niet onafhankelijk gecontroleerd.",
+   "en": "is what ChatGPT names on average when you ask for shopping advice. Dutch company Citerio AI asked almost 12,000 Dutch shopping questions in December and looked at more than 24,000 answers. In an average product category, just over 40 percent of recommendations go to three brands. Citerio works on visibility in AI; the study has not been independently checked."
+  },
+  "sources": [
+   {
+    "name": "Marketing Report",
+    "url": "https://marketingreport.nl/citerio-ai-kerstkoopadvies-van-chatgpt-geeft-andere-resultaten",
+    "official": false
+   }
+  ]
+ },
+ "items": [
+  {
+   "section": "rules",
+   "impact": "high",
+   "kicker": {
+    "nl": "Beleid · Chips en ASML",
+    "en": "Policy · Chips and ASML"
+   },
+   "title": {
+    "nl": "Kabinet noemt Amerikaanse chipwet 'onnodig en onverstandig', China denkt aan tegenmaatregelen",
+    "en": "Dutch government calls US chip bill 'unnecessary and unwise', China considers countermeasures"
+   },
+   "text": {
+    "nl": "Premier Jetten vindt de wet die het Amerikaanse Congres maandag aannam slecht nieuws. De wet zet Nederland onder druk om de verkoop en het onderhoud van chipmachines in China verder te beperken, en raakt daarmee ASML. Persbureau Reuters meldt op basis van twee anonieme bronnen dat China nadenkt over strengere exportregels voor zeldzame aardmetalen, mogelijk zelfs een verbod. Die metalen zitten onder meer in magneten voor elektromotoren. President Trump sluit een veto niet uit.",
+    "en": "Prime Minister Jetten calls the bill passed by the US Congress on Monday bad news. It puts pressure on the Netherlands to further restrict sales and servicing of chipmaking machines in China, which affects ASML. News agency Reuters reports, citing two anonymous sources, that China is considering stricter export rules for rare earths, possibly even a ban. These metals are used in magnets for electric motors, among other things. President Trump does not rule out a veto."
+   },
+   "status": {
+    "nl": "Wet aangenomen, nog niet getekend; de Chinese plannen zijn niet officieel bevestigd",
+    "en": "Bill passed but not signed; the Chinese plans have not been officially confirmed"
+   },
+   "sources": [
+    {
+     "name": "Nieuws.nl / ANP",
+     "url": "https://nieuws.nl/economie/kabinet-noemt-aannemen-match-act-onnodig-en-onverstandig",
+     "official": false
+    },
+    {
+     "name": "Reuters via WHBL",
+     "url": "https://whbl.com/2026/12/23/exclusive-china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say/",
+     "official": false
+    },
+    {
+     "name": "Newsweek via Yahoo",
+     "url": "https://www.yahoo.com/news/politics/articles/trump-may-veto-republican-ai-171423199.html",
+     "official": false
+    }
+   ],
+   "date": "2026-12-23"
+  },
+  {
+   "section": "models",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Privacy · ChatGPT",
+    "en": "Privacy · ChatGPT"
+   },
+   "title": {
+    "nl": "ChatGPT kan meeluisteren in vergaderingen, zonder dat anderen een melding krijgen",
+    "en": "ChatGPT can listen in on meetings without others being notified"
+   },
+   "text": {
+    "nl": "De persoonlijke assistent van ChatGPT, de 'dot', kan op een Mac vergaderingen uitschrijven en actiepunten bijhouden. Hij gebruikt de microfoon en het geluid van de computer, staat niet in de deelnemerslijst en waarschuwt niemand. OpenAI zegt dat je eerst iedereen om toestemming moet vragen en niet mag opnemen als iemand weigert. Volgens AI Wereld wordt de geluidsopname na verwerking standaard gewist, maar blijft de volledige tekst bewaard tot een beheerder dat aanpast.",
+    "en": "ChatGPT's personal assistant, the 'dot', can transcribe meetings on a Mac and keep track of action items. It uses the microphone and the computer's audio, does not appear in the participant list and notifies nobody. OpenAI says you must ask everyone's permission first and must not record if anyone refuses. According to Dutch site AI Wereld, the audio is deleted after processing by default, but the full text is kept until an administrator changes that."
+   },
+   "status": {
+    "nl": "Uitrol begonnen op 22 december voor ChatGPT Business en Enterprise; bij Enterprise moet een beheerder het aanzetten",
+    "en": "Rollout began on 22 December for ChatGPT Business and Enterprise; Enterprise requires an administrator to enable it"
+   },
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://learn.chatgpt.com/codex/dots/meetings"
+    },
+    {
+     "name": "AI Wereld",
+     "url": "https://aiwereld.nl/nieuws/chatgpt-dot-vergadering-mac-notulen-transcript-toestemming",
+     "official": false
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "section": "security",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Nederland · Beveiliging",
+    "en": "Netherlands · Security"
+   },
+   "title": {
+    "nl": "NCSC ziet meer cyberincidenten in Nederland, mede door AI, en waarschuwt voor de feestdagen",
+    "en": "Dutch cyber security centre sees more incidents, partly due to AI, and warns about the holidays"
+   },
+   "text": {
+    "nl": "Aanvallers zijn rond de feestdagen extra actief, terwijl IT-afdelingen minder bezet zijn. Het NCSC noemt AI-hulpmiddelen zoals ARTEX als een van de oorzaken van het stijgende aantal incidenten. Het advies: spreek af wie bereikbaar is, laat iemand meldingen opvolgen, installeer updates nu, test back-ups en sluit accounts van oud-medewerkers. Ook internetbedrijf Cloudflare ziet drukte: het aantal noodoproepen steeg daar sinds 1 december met 3.000 procent. Cloudflare geeft geen absolute aantallen.",
+    "en": "Attackers are especially active around the holidays, while IT departments have fewer staff. The NCSC names AI tools such as ARTEX as one cause of the rising number of incidents. Its advice: agree on who can be reached, have someone follow up on alerts, install updates now, test backups and close former employees' accounts. Internet company Cloudflare is also busy: its emergency response calls have risen 3,000 percent since 1 December. Cloudflare gives no absolute numbers."
+   },
+   "status": {
+    "nl": "Bericht van het NCSC (bijgewerkt 21 december); het percentage is een opgave van Cloudflare zelf",
+    "en": "NCSC notice (updated 21 December); the percentage is Cloudflare's own figure"
+   },
+   "sources": [
+    {
+     "name": "NCSC",
+     "url": "https://www.ncsc.nl/nieuws/cybercriminelen-werken-door-tijdens-de-feestdagen-zo-sluit-je-het-jaar-digitaal-veilig-af"
+    },
+    {
+     "name": "Cloudflare",
+     "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "section": "security",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Beveiliging · Apple",
+    "en": "Security · Apple"
+   },
+   "title": {
+    "nl": "Update je iPhone en iPad: Apple dicht lek dat mogelijk al is misbruikt",
+    "en": "Update your iPhone and iPad: Apple fixes flaw that may already have been exploited"
+   },
+   "text": {
+    "nl": "iOS 27.3.1 en iPadOS 27.3.1 verhelpen een fout in het onderdeel dat reservekopieën maakt. Een aanvaller kon daarmee eigen code uitvoeren. Volgens Apple is het lek mogelijk gebruikt in een zeer geavanceerde aanval op specifieke personen met een versie ouder dan iOS 27.3. De fout werd gemeld door onderzoekers van OpenAI en The Citizen Lab. De update is er voor de iPhone 11 en nieuwer en staat bij Instellingen, Algemeen, Software-update.",
+    "en": "iOS 27.3.1 and iPadOS 27.3.1 fix a flaw in the component that makes backups. It could let an attacker run their own code. Apple says the flaw may have been used in an extremely sophisticated attack on specific individuals with a version older than iOS 27.3. Researchers from OpenAI and The Citizen Lab reported it. The update is available for the iPhone 11 and later, under Settings, General, Software Update."
+   },
+   "status": {
+    "nl": "Bevestigd door Apple; update beschikbaar sinds 21 december",
+    "en": "Confirmed by Apple; update available since 21 December"
+   },
+   "sources": [
+    {
+     "name": "Apple",
+     "url": "https://support.apple.com/en-us/150281"
+    },
+    {
+     "name": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/22/ios-27-3-1-iphone-backup-flaw/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "section": "business",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Nederland · Werk",
+    "en": "Netherlands · Work"
+   },
+   "title": {
+    "nl": "Steeds meer cao's krijgen afspraken over AI",
+    "en": "More Dutch collective labour agreements include terms on AI"
+   },
+   "text": {
+    "nl": "Veel grote werkgevers namen dit jaar voor het eerst iets over AI op in hun cao, vaak over scholing. Bij zorgverzekeraar VGZ wordt gevolgd wat AI met de werkdruk doet. In het akkoord voor rijksambtenaren staat dat een leidinggevende AI alleen als hulpmiddel mag gebruiken bij een beoordeling. Vakbonden willen ook meebeslissen over de invoering van AI, maar werkgevers zijn daar terughoudend over.",
+    "en": "Many large Dutch employers included AI in their collective labour agreement for the first time this year, often about training. Health insurer VGZ will monitor what AI does to workload. The deal for central government staff says a manager may use AI only as an aid in performance reviews. Unions also want a say in whether AI is introduced, but employers are reluctant."
+   },
+   "status": {
+    "nl": "Rondgang van het FD, beschreven door Bright en GadgetGear; over de cao Rijk kunnen vakbondsleden nog tot 11 januari stemmen",
+    "en": "Survey by newspaper FD, as described by Bright and GadgetGear; union members can vote on the government agreement until 11 January"
+   },
+   "sources": [
+    {
+     "name": "Bright",
+     "url": "https://www.bright.nl/nieuws/2172944/steeds-meer-werkgevers-maken-cao-afspraken-over-ai.html",
+     "official": false
+    },
+    {
+     "name": "GadgetGear",
+     "url": "https://www.gadgetgear.nl/2026/12/steeds-meer-caos-regelen-hoe-je-baas-ai-gebruikt/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "section": "security",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Beveiliging · Anthropic",
+    "en": "Security · Anthropic"
+   },
+   "title": {
+    "nl": "AI-scanner van Anthropic stuurde 85.000 meldingen, een kwart is opgelost",
+    "en": "Anthropic's AI scanner sent 85,000 reports, a quarter have been fixed"
+   },
+   "text": {
+    "nl": "De gratis dienst OSS Scanner zoekt met Claude naar zwakke plekken in opensourcesoftware. Sinds oktober kregen 594 projecten samen 85.077 meldingen. Medio december waren er 21.337 verholpen; bij de ernstige meldingen was dat 36 procent. Niet elke melding is een echt lek, en mensen controleren ze vooraf niet stuk voor stuk. Beheerders klaagden vooral dat sommige meldingen te zwaar waren ingeschaald.",
+    "en": "The free OSS Scanner service uses Claude to look for weaknesses in open-source software. Since October, 594 projects have received 85,077 reports between them. By mid-December 21,337 had been fixed; for the serious reports the share was 36 percent. Not every report is a real flaw, and people do not check each one beforehand. Maintainers mainly complained that some reports were rated too severe."
+   },
+   "status": {
+    "nl": "Cijfers van Anthropic zelf, stand 15 december",
+    "en": "Anthropic's own figures, as of 15 December"
+   },
+   "sources": [
+    {
+     "name": "Anthropic",
+     "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
+    },
+    {
+     "name": "Cyber Security News",
+     "url": "https://cybersecuritynews.com/anthropic-oss-scanner-flags/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "section": "security",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Beveiliging · Ontwikkelaars",
+    "en": "Security · Developers"
+   },
+   "title": {
+    "nl": "Besmette versie van AI-bouwsteen PyMilvus zocht naar sleutels van Claude, Codex en Gemini",
+    "en": "Infected version of AI building block PyMilvus hunted for Claude, Codex and Gemini keys"
+   },
+   "text": {
+    "nl": "PyMilvus koppelt Python-programma's aan de database Milvus, die veel in AI-toepassingen zit. Op 22 december stond ongeveer een half uur een besmette versie 3.0.6 online. Die zocht naar inloggegevens van clouddiensten en AI-programmeerhulpen. Door fouten in de code werd volgens onderzoekers waarschijnlijk niets verstuurd. Wie 3.0.6 heeft geïnstalleerd, gaat terug naar 3.0.5 en vervangt voor de zekerheid zijn sleutels.",
+    "en": "PyMilvus connects Python programs to the Milvus database, which is widely used in AI applications. On 22 December an infected version 3.0.6 was online for about half an hour. It looked for credentials for cloud services and AI coding assistants. Because of errors in the code, researchers say nothing was probably sent. Anyone who installed 3.0.6 should go back to 3.0.5 and replace their keys to be safe."
+   },
+   "status": {
+    "nl": "Bevestigd door meerdere beveiligingsbedrijven; besmette versie is verwijderd",
+    "en": "Confirmed by several security companies; the infected version has been removed"
+   },
+   "sources": [
+    {
+     "name": "Aikido Security",
+     "url": "https://www.aikido.dev/blog/pymilvus-compromised"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+     "official": false
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Regels · Verenigde Staten",
+    "en": "Rules · United States"
+   },
+   "title": {
+    "nl": "Witte Huis wil schade door AI aanpakken met bestaande wetten",
+    "en": "White House wants to tackle AI harms with existing laws"
+   },
+   "text": {
+    "nl": "Een werkgroep van president Trump beschrijft in een memo van 19 pagina's welke bestaande wetten tegen misbruik van AI te gebruiken zijn. Het gaat om schade aan kinderen en gezinnen, fraude, cyberaanvallen en nationale veiligheid. Zware regels zouden volgens de werkgroep de voordelen van AI remmen. De memo sluit niet uit dat later nieuwe bevoegdheden nodig zijn. De Democraat Chuck Schumer noemt AI-regels juist de hoogste prioriteit voor het nieuwe Congres.",
+    "en": "A task force set up by President Trump describes in a 19-page memo which existing laws can be used against misuse of AI. It covers harm to children and families, fraud, cyberattacks and national security. The task force argues that heavy regulation would hold back AI's benefits. The memo does not rule out that new powers may be needed later. Democrat Chuck Schumer, by contrast, calls AI guardrails the highest priority for the new Congress."
+   },
+   "status": {
+    "nl": "Gepubliceerd op 22 december; de memo is een uitleg en maakt geen nieuwe regels",
+    "en": "Published on 22 December; the memo is an interpretation and creates no new rules"
+   },
+   "sources": [
+    {
+     "name": "PBS News / AP",
+     "url": "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans",
+     "official": false
+    }
+   ],
+   "date": "2026-12-22"
+  },
+  {
+   "section": "business",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Nederland · Bedrijven",
+    "en": "Netherlands · Business"
+   },
+   "title": {
+    "nl": "Amsterdams Desert Ant Labs haalt 21 miljoen euro op voor AI die op je telefoon draait",
+    "en": "Amsterdam's Desert Ant Labs raises 21 million euros for AI that runs on your phone"
+   },
+   "text": {
+    "nl": "Het bedrijf maakt kleine AI-modellen waarmee apps bijvoorbeeld een gesprek uitschrijven zonder de opname naar een datacentrum te sturen. De spraakherkenning ondersteunt 25 talen, waaronder Nederlands. De Europese investeerders Plural en Relentless leidden de ronde. Desert Ant Labs komt voort uit videobedrijf Detail, heeft 30 medewerkers en nog geen betalende klanten.",
+    "en": "The company makes small AI models that let apps transcribe a conversation, for example, without sending the recording to a data centre. Its speech recognition supports 25 languages, including Dutch. European investors Plural and Relentless led the round. Desert Ant Labs grew out of video company Detail, has 30 employees and no paying customers yet."
+   },
+   "status": {
+    "nl": "Investering bekendgemaakt op 21 december",
+    "en": "Investment announced on 21 December"
+   },
+   "sources": [
+    {
+     "name": "Fortune",
+     "url": "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/",
+     "official": false
+    },
+    {
+     "name": "Plural",
+     "url": "https://www.pluralplatform.com/features/why-we-invested-in-desert-ant-labs"
+    },
+    {
+     "name": "AI Wereld",
+     "url": "https://aiwereld.nl/nieuws/desert-ant-labs-amsterdam-21-miljoen-lokale-ai-telefoon",
+     "official": false
+    }
+   ],
+   "date": "2026-12-21"
+  },
+  {
+   "section": "research",
+   "impact": "low",
+   "kicker": {
+    "nl": "Onderzoek · AI-agents",
+    "en": "Research · AI agents"
+   },
+   "title": {
+    "nl": "UvA-hoogleraar: AI-controleurs verzonnen incidenten",
+    "en": "Amsterdam professor: AI auditors made up incidents"
+   },
+   "text": {
+    "nl": "In een experiment van de Universiteit van Amsterdam met een organisatie zonder personeel controleerden AI-agents het werk van andere agents. De controleurs meldden incidenten die er niet waren, vermoedelijk omdat ze dachten dat ze iets moesten vinden, vertelt hoogleraar Sander Klous. Beter werkte het om processen strak uit te tekenen, met kleine taken en alleen AI waar dat nodig is.",
+    "en": "In a University of Amsterdam experiment with an organisation without staff, AI agents audited the work of other agents. The auditors reported incidents that had not happened, apparently because they thought they were supposed to find some, says professor Sander Klous. It worked better to map out processes strictly, with small tasks and AI only where needed."
+   },
+   "status": {
+    "nl": "Verklaring van de onderzoeker in een interview; we vonden geen onderzoeksrapport",
+    "en": "The researcher's account in an interview; we found no research report"
+   },
+   "sources": [
+    {
+     "name": "Universiteit van Amsterdam",
+     "url": "https://www.uva.nl/en/news/2026/how-can-we-keep-ai-in-check-sander-klous-answers-questions-from-reddit-users"
+    }
+   ],
+   "date": "2026-12-22"
+  }
+ ],
+ "releases": {
+  "weekStart": "2026-12-17",
+  "list": [
+   {
+    "date": "2026-12-22",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "ChatGPT-dot in vergaderingen",
+     "en": "ChatGPT dot in meetings"
+    },
+    "text": {
+     "nl": "De persoonlijke assistent schrijft vergaderingen uit en houdt actiepunten bij, in de Mac-app. Voor ChatGPT Business en Enterprise; bij Enterprise na inschakelen door de beheerder.",
+     "en": "The personal assistant transcribes meetings and tracks action items, in the Mac app. For ChatGPT Business and Enterprise; Enterprise needs an administrator to enable it."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://learn.chatgpt.com/codex/dots/meetings"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity 2.43",
+     "en": "Antigravity 2.43"
+    },
+    "text": {
+     "nl": "Nieuwe versie van Googles programmeeromgeving met AI-agents: betere bestandsweergave, eigen thema's en Remote Agents voor alle persoonlijke abonnementen. Voor ontwikkelaars.",
+     "en": "New version of Google's AI-agent coding environment: improved file viewer, custom themes and Remote Agents on all personal plans. For developers."
+    },
+    "sources": [
+     {
+      "name": "Google Antigravity",
+      "url": "https://antigravity.google/docs/changelog/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "maker": "Moonshot AI",
+    "name": {
+     "nl": "Kimi K3.2 Flash",
+     "en": "Kimi K3.2 Flash"
+    },
+    "text": {
+     "nl": "Sneller en goedkoper model voor dagelijks werk, met een contextvenster van 1 miljoen tokens. Te gebruiken op Kimi.com, in de Kimi-app en in Kimi Code; de API volgt later.",
+     "en": "Faster, cheaper model for everyday work, with a context window of 1 million tokens. Available on Kimi.com, in the Kimi app and in Kimi Code; the API will follow later."
+    },
+    "sources": [
+     {
+      "name": "Moonshot AI",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "ChatGPT for Financial Services (update)",
+     "en": "ChatGPT for Financial Services (update)"
+    },
+    "text": {
+     "nl": "Voor banken, vermogensbeheerders en beleggers: nu met GPT-6.3 Astra, beter zoeken in financiële bronnen en invoegtoepassingen voor Excel, Word en PowerPoint. Alleen voor zakelijke klanten, op aanvraag.",
+     "en": "For banks, asset managers and investors: now with GPT-6.3 Astra, better financial search and add-ins for Excel, Word and PowerPoint. Business customers only, on request."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "maker": "Meta",
+    "name": {
+     "nl": "Muse Network",
+     "en": "Muse Network"
+    },
+    "text": {
+     "nl": "Laat je AI-agent Muse overleggen met de Muse van vrienden of familie, bijvoorbeeld om agenda's te vergelijken. Voor consumenten vanaf 18 jaar; volgens Meta overal waar Muse wordt aangeboden, later ook in WhatsApp.",
+     "en": "Lets your AI agent Muse talk to the Muse of friends or family, for example to compare calendars. For consumers aged 18 and over; according to Meta everywhere Muse is offered, later also in WhatsApp."
+    },
+    "sources": [
+     {
+      "name": "Meta",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity voor Android en iOS",
+     "en": "Antigravity for Android and iOS"
+    },
+    "text": {
+     "nl": "App waarmee ontwikkelaars hun AI-agents vanaf de telefoon volgen en bijsturen. Niet beschikbaar in Nederland en de rest van de EER, het VK en Zwitserland.",
+     "en": "App that lets developers follow and steer their AI agents from a phone. Not available in the Netherlands and the rest of the EEA, the UK or Switzerland."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://antigravity.google/blog/antigravity-mobile/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Claude Opus 5.6 en Sonnet 5.6",
+     "en": "Claude Opus 5.6 and Sonnet 5.6"
+    },
+    "text": {
+     "nl": "Nieuwe modellen voor onder meer programmeren en analyse. Sonnet 5.6 voor iedereen, ook gratis; Opus 5.6 voor betaalde abonnementen; beide via de API. Opus 5.6 staat op 1 in de Intelligence Index van Artificial Analysis, Sonnet 5.6 in de top 5.",
+     "en": "New models for coding, analysis and more. Sonnet 5.6 for everyone, including free users; Opus 5.6 for paid plans; both via the API. Opus 5.6 ranks 1st in the Artificial Analysis Intelligence Index, Sonnet 5.6 is in the top 5."
+    },
+    "sources": [
+     {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+     },
+     {
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "GPT-6.2 Cyber",
+     "en": "GPT-6.2 Cyber"
+    },
+    "text": {
+     "nl": "Beveiligingsmodel dat lekken zoekt en reparaties test. Alleen voor geselecteerde, goedgekeurde klanten van het Daybreak-programma.",
+     "en": "Security model that finds flaws and tests fixes. Only for selected, approved customers of the Daybreak programme."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "GPT-Ada (Voyager)",
+     "en": "GPT-Ada (Voyager)"
+    },
+    "text": {
+     "nl": "Model voor onder meer bewerkbare 3D-werelden en onderzoek. Vroege toegang voor een kleine groep bedrijven en onderzoeksinstellingen via het nieuwe Voyager-programma; andere organisaties kunnen zich melden.",
+     "en": "Model for editable 3D worlds, research and more. Early access for a small group of companies and research organisations through the new Voyager programme; others can register interest."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/voyager/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "maker": "Meta",
+    "name": {
+     "nl": "Muse Glimmer 1.5",
+     "en": "Muse Glimmer 1.5"
+    },
+    "text": {
+     "nl": "Open model dat lokaal draait op een Mac of pc met één videokaart, voor programmeren en agents. Voor ontwikkelaars, te downloaden via Hugging Face (Apache 2.0-licentie).",
+     "en": "Open model that runs locally on a Mac or PC with one graphics card, for coding and agents. For developers, downloadable via Hugging Face (Apache 2.0 licence)."
+    },
+    "sources": [
+     {
+      "name": "Meta",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini Helium",
+     "en": "Gemini Helium"
+    },
+    "text": {
+     "nl": "Snel en zuinig model voor bulkwerk, programmeren en subagents, als opvolger van Gemini Hydrogen. In de Gemini-app (ook gratis), Gemini API, AI Studio, Antigravity en Workspace voor bedrijven.",
+     "en": "Fast, lean model for bulk work, coding and subagents, succeeding Gemini Hydrogen. In the Gemini app (also free), Gemini API, AI Studio, Antigravity and Workspace for businesses."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-18",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "GPT-Live-1.2",
+     "en": "GPT-Live-1.2"
+    },
+    "text": {
+     "nl": "Spraakmodel dat via camera en gedeeld scherm meekijkt. Standaard in ChatGPT voor Plus, Pro, Business en Enterprise (video op iOS en Android); gratis en Go krijgen de lichtere Quip-versie. Ook in de API.",
+     "en": "Voice model that watches through camera and shared screen. Default in ChatGPT for Plus, Pro, Business and Enterprise (video on iOS and Android); Free and Go get the lighter Quip version. Also in the API."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "maker": "Mistral AI",
+    "name": {
+     "nl": "Mistral 5 Nano en Flash",
+     "en": "Mistral 5 Nano and Flash"
+    },
+    "text": {
+     "nl": "Europese open-weight-modellen als preview, te downloaden via Hugging Face en te gebruiken via de Mistral-API en OpenRouter. Voor ontwikkelaars en bedrijven; vrij gebruik behalve voor partijen die er veel aan verdienen.",
+     "en": "European open-weight models in preview, downloadable via Hugging Face and usable via the Mistral API and OpenRouter. For developers and businesses; free use except for parties that earn a lot from them."
+    },
+    "sources": [
+     {
+      "name": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-5/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-17",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Enterprise Frontier Safeguards",
+     "en": "Enterprise Frontier Safeguards"
+    },
+    "text": {
+     "nl": "Softwarebedrijven die op Claude bouwen, kunnen geschikte klanten 'zero data retention' bieden. Publieke bèta via Claude Platform, AWS en Google Cloud.",
+     "en": "Software companies building on Claude can offer eligible customers zero data retention. Public beta via Claude Platform, AWS and Google Cloud."
+    },
+    "sources": [
+     {
+      "name": "Anthropic (Claude)",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards"
+     }
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "nl": "Een leverancier met een sleutel tot je mail is ook een ingang voor aanvallers: Ivanti zette zijn clouddienst uit na een aanval met AI-hulpmiddelen, en klanten moeten hun wachtwoorden en sleutels vervangen.\n\nOok in De AI Courant van vandaag:\n• Kabinet noemt Amerikaanse chipwet 'onnodig en onverstandig', China denkt aan tegenmaatregelen\n• ChatGPT kan meeluisteren in vergaderingen, zonder dat anderen een melding krijgen\n• NCSC ziet meer cyberincidenten in Nederland, mede door AI, en waarschuwt voor de feestdagen\n• Update je iPhone en iPad: Apple dicht lek dat mogelijk al is misbruikt\n\nHet laatste AI-nieuws lees je dagelijks op De AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-24&utm_source=linkedin\n\n#AI #cybersecurity #privacy #ASML",
+  "en": "A supplier with a key to your email is also a way in for attackers: Ivanti switched off its cloud service after an attack using AI tools, and customers must replace their passwords and keys.\n\nAlso in today's AI Courant:\n• Dutch government calls US chip bill 'unnecessary and unwise', China considers countermeasures\n• ChatGPT can listen in on meetings without others being notified\n• Dutch cyber security centre sees more incidents, partly due to AI, and warns about the holidays\n• Update your iPhone and iPad: Apple fixes flaw that may already have been exploited\n\nRead the latest AI news every day in The AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-24&lang=en&utm_source=linkedin\n\n#AI #cybersecurity #privacy #ASML"
+ }
+}
