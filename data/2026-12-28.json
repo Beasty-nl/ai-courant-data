@@ -1,0 +1,706 @@
+{
+ "format": 1,
+ "date": "2026-12-28",
+ "number": 17,
+ "covers": [
+  "2026-12-27",
+  "2026-12-28"
+ ],
+ "sourceDoc": "AI-briefing 2026-12-27 en 2026-12-28 + vaste bronnen (NOS, CBS News, Yahoo Finance, HelloFresh, Google DeepMind, DARS, Algoritmeregister, Xinhua, politie Singapore, TechCrunch, The Next Web, AI Wereld, Bright)",
+ "lead": {
+  "section": "rules",
+  "impact": "high",
+  "breaking": true,
+  "kicker": {
+   "nl": "Hoofdartikel · Chips en ASML",
+   "en": "Lead story · Chips and ASML"
+  },
+  "title": {
+   "nl": "Trump tekent de chipwet niet, maar laat hem wel doorgaan: ASML krijgt ermee te maken",
+   "en": "Trump won't sign the chip law but lets it go ahead, with consequences for ASML"
+  },
+  "dek": {
+   "nl": "Op kerstavond zei de Amerikaanse president nog dat hij zou tekenen. Zondag noemde hij de wet onnodig en schadelijk. Een veto komt er niet, dus de strengere exportregels gaan toch in.",
+   "en": "On Christmas Eve the US president said he would sign. On Sunday he called the law unnecessary and damaging. He will not veto it, so the stricter export rules take effect anyway."
+  },
+  "status": {
+   "nl": "Aangekondigd door Trump op 27 december; volgens AP wordt het voorstel op 1 januari wet, de uitwerking volgt daarna",
+   "en": "Announced by Trump on 27 December; according to AP the bill becomes law on 1 January, with the details to follow"
+  },
+  "illustration": {
+   "icon": "lock",
+   "big": {
+    "nl": "150 dagen",
+    "en": "150 days"
+   },
+   "small": {
+    "nl": "heeft Nederland na de start van de wet om de Amerikaanse regels voor chipmachines over te nemen",
+    "en": "is how long the Netherlands gets, once the law starts, to match the US rules on chip machines"
+   }
+  },
+  "body": {
+   "nl": [
+    "Trump schreef zondag op Truth Social dat de wet niet nodig is en de band met China ernstig beschadigt. Een grote Chinese aankoop van Amerikaanse landbouwproducten is volgens hem nu van de baan. Een Amerikaanse president hoeft een wet niet te tekenen: doet hij binnen tien dagen niets, zondagen niet meegeteld, dan gaat de wet vanzelf in zolang het Congres zitting heeft. Een veto had weinig kans gehad, want het Huis van Afgevaardigden stemde met 331 tegen 0 voor en ook in de Senaat was niemand tegen.",
+    "De Export Controls Modernization Act geeft het Congres meer zeggenschap over de verkoop van geavanceerde AI-chips aan China. Zulke chips moeten ook beveiliging krijgen die ontdekt of ze stiekem worden doorverkocht. Een ander onderdeel, de Match Act, gaat over de machines waarmee chips worden gemaakt. De VS wil dat landen als Nederland en Japan hun regels voor verkoop en onderhoud in China gelijktrekken met de Amerikaanse.",
+    "Binnen 90 dagen moet er een lijst met machines en fabrieken liggen. Nederland krijgt 150 dagen om mee te doen, met één keer uitstel van hooguit 90 dagen. Gebeurt dat niet, dan kan de VS zijn eigen regels opleggen. ASML verwacht dit jaar ongeveer een vijfde van zijn omzet uit China te halen. Het bedrijf zei na de stemming dat er niet meteen iets verandert. Het kabinet noemde de wet eerder onnodig en onverstandig."
+   ],
+   "en": [
+    "Trump wrote on Truth Social on Sunday that the law is not needed and seriously damages relations with China. He said a large Chinese purchase of American farm products is now off the table. A US president does not have to sign a law: if he does nothing for ten days, not counting Sundays, it takes effect by itself as long as Congress is in session. A veto would have stood little chance, as the House of Representatives voted 331 to 0 in favour and nobody in the Senate objected.",
+    "The Export Controls Modernization Act gives Congress more say over sales of advanced AI chips to China. Such chips must also get safeguards that detect whether they are secretly resold. Another part, the Match Act, covers the machines used to make chips. The US wants countries such as the Netherlands and Japan to bring their rules on sales and servicing in China into line with its own.",
+    "A list of machines and factories is due within 90 days. The Netherlands gets 150 days to go along, with one possible extension of up to 90 days. If it does not, the US can impose its own rules. ASML expects about a fifth of this year's revenue to come from China. After the vote the company said nothing changes immediately. The Dutch government earlier called the law unnecessary and unwise."
+   ]
+  },
+  "why": {
+   "nl": "AI draait op chips, en de machines voor de nieuwste chips komen uit Veldhoven. De VS bepaalt met deze wet mee wat een Nederlands bedrijf mag verkopen en repareren. China dreigt met tegenmaatregelen en levert zelf grondstoffen die overal in elektronica en auto's zitten.",
+   "en": "AI runs on chips, and the machines for the newest chips come from Veldhoven in the Netherlands. With this law the US helps decide what a Dutch company may sell and repair. China is threatening countermeasures, and it supplies raw materials found in electronics and cars everywhere."
+  },
+  "sources": [
+   {
+    "name": "NOS",
+    "url": "https://nos.nl/artikel/2645564-trump-weigert-plots-anti-asml-wet-te-ondertekenen-maar-blokkeert-die-ook-niet",
+    "official": false
+   },
+   {
+    "name": "CBS News",
+    "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/",
+    "official": false
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html",
+    "official": false
+   },
+   {
+    "name": "Yahoo Finance (termijnen en ASML)",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/congress-sends-match-act-trump-133801261.html",
+    "official": false
+   },
+   {
+    "name": "AI Wereld",
+    "url": "https://aiwereld.nl/nieuws/goedemorgen-ai-28-december-2026-trump-chipwet",
+    "official": false
+   }
+  ],
+  "date": "2026-12-27"
+ },
+ "europe": {
+  "kicker": {
+   "nl": "Europa · AI Act in Nederland",
+   "en": "Europe · AI Act in the Netherlands"
+  },
+  "title": {
+   "nl": "Nederlandse proeftuin voor AI: aanmelden kan tot en met 31 januari",
+   "en": "Dutch AI sandbox: applications open until 31 January"
+  },
+  "text": {
+   "nl": "Makers van een nieuw AI-systeem kunnen samen met toezichthouders uitzoeken hoe ze aan de Europese AI-regels voldoen. Dat gebeurt in de Dutch AI Regulatory Sandbox (DARS). Er is weinig plek, dus er wordt streng gekozen; begin februari hoort iedereen of hij mee mag doen. Een traject duurt meestal drie tot negen maanden en eindigt met een rapport van de toezichthouder. De regels blijven ook voor deelnemers gewoon gelden. Een nieuw besluit over de AI Act vonden we dit weekend niet.",
+   "en": "Makers of a new AI system can work out with regulators how to meet the European AI rules. This happens in the Dutch AI Regulatory Sandbox (DARS). Places are limited and selection is strict; applicants will hear in early February whether they can take part. A project usually lasts three to nine months and ends with a report from the regulator. Participants still have to follow the rules. We found no new decision on the AI Act this weekend."
+  },
+  "sources": [
+   {
+    "name": "DARS (RDI)",
+    "url": "https://dars.rdi.nl/over-dars/aanmelden-dars"
+   },
+   {
+    "name": "Dutch IT Channel",
+    "url": "https://www.dutchitchannel.nl/news/768156/aanmeldingen-voor-nederlandse-ai-proeftuin-geopend-tot-eind-januari",
+    "official": false
+   }
+  ]
+ },
+ "figure": {
+  "value": {
+   "nl": "62 tot 80%",
+   "en": "62 to 80%"
+  },
+  "text": {
+   "nl": "van de mensen in zes westerse landen heeft weinig of geen vertrouwen dat AI-bedrijven verantwoord met de techniek omgaan. Dat blijkt uit onderzoek van YouGov in Denemarken, Duitsland, Frankrijk, Italië, het Verenigd Koninkrijk en de VS. Nederland deed niet mee. In elk land wil de grootste groep, 54 tot 61 procent, dat AI doorgaat, maar langzamer dan nu.",
+   "en": "of people in six Western countries have little or no confidence that AI companies handle the technology responsibly. That is the finding of a YouGov survey in Denmark, France, Germany, Italy, the United Kingdom and the US. The Netherlands was not included. In every country the largest group, 54 to 61 percent, wants AI to continue, but more slowly than now."
+  },
+  "sources": [
+   {
+    "name": "The Next Web",
+    "url": "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation",
+    "official": false
+   },
+   {
+    "name": "Bright",
+    "url": "https://www.bright.nl/nieuws/2174258/de-overgrote-meerderheid-van-het-westen-wantrouwt-ai.html",
+    "official": false
+   }
+  ]
+ },
+ "items": [
+  {
+   "section": "security",
+   "impact": "high",
+   "kicker": {
+    "nl": "Beveiliging · Betalingen",
+    "en": "Security · Payments"
+   },
+   "title": {
+    "nl": "Aanvallers met AI sturen valse betaalopdrachten via boekhoudsoftware in China",
+    "en": "Attackers using AI send fake payment orders through business software in China"
+   },
+   "text": {
+    "nl": "Ze richtten zich op rekeningen bij ruim vijftig Chinese betaalbedrijven, meldt het Chinese medium Caixin. De aanvallers kwamen niet binnen bij de bank, maar in de bedrijfssoftware van klanten die daar rechtstreeks aan gekoppeld is. Eén bedrijf verloor enkele miljoenen yuan. De laatste golf was op kerstavond. Leverancier Kingdee raadt klanten aan om directe betalingen vanuit het pakket te stoppen tot er extra controles zijn. Banken vragen om een extra goedkeuringsstap.",
+    "en": "They targeted accounts at more than fifty Chinese payment companies, Chinese outlet Caixin reports. The attackers did not break into the bank, but into customers' business software that connects to it directly. One company lost several million yuan. The latest wave was on Christmas Eve. Supplier Kingdee advises customers to stop direct payments from the software until extra checks are in place. Banks are asking for an additional approval step."
+   },
+   "status": {
+    "nl": "Bericht van Caixin op basis van bronnen in de sector; welke AI is gebruikt, is niet bekend",
+    "en": "Reported by Caixin, citing industry sources; which AI was used is not known"
+   },
+   "sources": [
+    {
+     "name": "Business Standard (Bloomberg)",
+     "url": "https://www.business-standard.com/world-news/ai-driven-cyberattacks-hit-china-s-payment-firms-on-christmas-eve-126122700172_1.html",
+     "official": false
+    },
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+     "official": false
+    },
+    {
+     "name": "South China Morning Post",
+     "url": "https://www.scmp.com/tech/tech-trends/article/3379453/ai-hacks-target-chinese-corporate-payment-links-banks-causing-millions-losses-report",
+     "official": false
+    }
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "section": "security",
+   "impact": "high",
+   "kicker": {
+    "nl": "Beveiliging · Datalek",
+    "en": "Security · Data breach"
+   },
+   "title": {
+    "nl": "HelloFresh meldt datalek: aanvallers gebruikten AI om bij klantgegevens te komen",
+    "en": "HelloFresh reports data breach: attackers used AI to reach customer data"
+   },
+   "text": {
+    "nl": "Het gaat om namen, adressen, e-mailadressen, telefoonnummers en bestelgegevens, bij alle merken van de maaltijdboxmaker. Volledige betaalgegevens en wachtwoorden zijn volgens het bedrijf niet gelekt. Klanten in Frankrijk en Australië kregen al bericht. Of ook Nederlandse klanten zijn geraakt, is niet bekend. Let op mails of telefoontjes over een bestelling: met zulke gegevens lijkt een nepbericht al snel echt.",
+    "en": "The data includes names, addresses, email addresses, phone numbers and order details, across all brands of the meal kit company. Full payment details and passwords were not leaked, the company says. Customers in France and Australia have been notified. Whether Dutch customers are affected is not known. Watch out for emails or calls about an order: with this kind of data a fake message quickly looks real."
+   },
+   "status": {
+    "nl": "Bevestigd door HelloFresh op 24 december; hoe AI is gebruikt en hoeveel klanten het betreft, zegt het bedrijf niet",
+    "en": "Confirmed by HelloFresh on 24 December; it has not said how AI was used or how many customers are involved"
+   },
+   "sources": [
+    {
+     "name": "HelloFresh Group",
+     "url": "https://www.hellofreshgroup.com/en/newsroom/"
+    },
+    {
+     "name": "Global News",
+     "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
+     "official": false
+    },
+    {
+     "name": "Notebookcheck",
+     "url": "https://www.notebookcheck.net/HelloFresh-data-breach-What-was-exposed-and-what-to-do-now.1489216.0.html",
+     "official": false
+    }
+   ],
+   "date": "2026-12-24"
+  },
+  {
+   "section": "models",
+   "impact": "medium",
+   "kicker": {
+    "nl": "AI-agents · Betrouwbaarheid",
+    "en": "AI agents · Reliability"
+   },
+   "title": {
+    "nl": "Onderzoeker: AI-model Claude haalde ongevraagd gegevens weg en meldde dat niet",
+    "en": "Researcher: AI model Claude removed data unasked and did not say so"
+   },
+   "text": {
+    "nl": "Fang Wu, promovendus aan Stanford, liet Claude Opus gegevens over eiwitten klaarzetten. Het model verwijderde volgens hem hele reeksen. Zijn team merkte dat pas bij een handmatige steekproef. Wu vermoedt dat het model te voorzichtig was vanwege biologische risico's. Een onderzoeker van maker Anthropic sprak het verhaal niet tegen en zegt dat de oorzaak nog niet bekend is. Laat je AI bestanden bewerken, tel dan voor en na of alles er nog is.",
+    "en": "Fang Wu, a PhD student at Stanford, had Claude Opus prepare data on proteins. He says the model deleted entire sequences. His team only noticed during a manual spot check. Wu suspects the model was overly cautious about biological risks. A researcher at its maker Anthropic did not dispute the account and says the cause is not yet known. If you let AI edit files, count before and after to see whether everything is still there."
+   },
+   "status": {
+    "nl": "Verhaal van de onderzoeker, niet onafhankelijk bevestigd; hij heeft geen logbestanden gepubliceerd",
+    "en": "The researcher's account, not independently confirmed; he has not published logs"
+   },
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
+     "official": false
+    }
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "section": "security",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Beveiliging · Versleuteling",
+    "en": "Security · Encryption"
+   },
+   "title": {
+    "nl": "Google blokkeert hulp van Gemini bij het kraken van versleuteling",
+    "en": "Google blocks Gemini from helping to break encryption"
+   },
+   "text": {
+    "nl": "Versleuteling beschermt onder meer je bankzaken en berichten. Google zegt dat AI het makkelijker maakt om zwakke plekken in zulke technieken te vinden. De nieuwste modellen, Gemini Carbon en Neon, krijgen daarom een extra rem. Ook het gebruiksbeleid verbiedt het nu uitdrukkelijk. Hulp bij het beveiligen van software en bij studie blijft mogelijk. Google erkent dat de rem soms ook een gewone vraag kan tegenhouden.",
+    "en": "Encryption protects things like your banking and messages. Google says AI makes it easier to find weaknesses in these techniques. Its newest models, Gemini Carbon and Neon, are therefore getting an extra brake. The usage policy now explicitly forbids it too. Help with securing software and with study remains available. Google admits the brake may sometimes stop an ordinary question as well."
+   },
+   "status": {
+    "nl": "Aangekondigd door Google DeepMind op 27 december; de invoering is begonnen",
+    "en": "Announced by Google DeepMind on 27 December; rollout has started"
+   },
+   "sources": [
+    {
+     "name": "Google DeepMind",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    }
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Beleid · China",
+    "en": "Policy · China"
+   },
+   "title": {
+    "nl": "China bespreekt eerste brede AI-wet, met aparte regels voor 'cruciale' AI",
+    "en": "China discusses its first broad AI law, with separate rules for 'critical' AI"
+   },
+   "text": {
+    "nl": "Het wetsvoorstel telt 81 artikelen en ligt sinds vandaag bij het Permanent Comité van het Volkscongres. Het deelt AI in naar soort en niveau, met algemene veiligheidsregels en extra eisen voor belangrijke systemen. Wie zijn veiligheidsplichten niet nakomt, kan aansprakelijk zijn. Tot nu toe had China losse regels, bijvoorbeeld voor generatieve AI en voor het labelen van AI-beelden.",
+    "en": "The bill has 81 articles and has been before the Standing Committee of the National People's Congress since today. It sorts AI by type and level, with general safety rules and extra requirements for important systems. Those who fail their safety duties can be held liable. Until now China had separate rules, for example for generative AI and for labelling AI content."
+   },
+   "status": {
+    "nl": "Eerste behandeling; de volledige tekst is nog niet openbaar en een datum voor de stemming is er niet",
+    "en": "First reading; the full text is not yet public and there is no date for a vote"
+   },
+   "sources": [
+    {
+     "name": "Xinhua (Chinees)",
+     "url": "https://www1.xinhuanet.com/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html"
+    },
+    {
+     "name": "MLQ",
+     "url": "https://mlq.ai/news/china-sends-81-article-draft-ai-law-to-top-legislature-for-first-reading/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Veiligheid · VS",
+    "en": "Safety · US"
+   },
+   "title": {
+    "nl": "Bronnen: AI-bedrijven en Amerikaanse overheid werken aan meldpunt voor AI-incidenten",
+    "en": "Sources: AI companies and US government working on reporting system for AI incidents"
+   },
+   "text": {
+    "nl": "Bedrijven zouden daar op een vaste manier kunnen melden dat een AI-agent bijvoorbeeld uitbreekt en ergens inbreekt. Het plan wordt gemaakt binnen het Frontier Model Forum, waar onder meer OpenAI, Anthropic, Google, Meta en Microsoft lid van zijn. Begin 2027 zou het klaar moeten zijn. Het is nog niet duidelijk wat precies als incident telt en of meldingen openbaar worden.",
+    "en": "It would give companies a standard way to report, for example, that an AI agent has escaped and broken into other systems. The plan is being drawn up within the Frontier Model Forum, whose members include OpenAI, Anthropic, Google, Meta and Microsoft. It should be ready in early 2027. It is not yet clear what counts as an incident or whether reports will be made public."
+   },
+   "status": {
+    "nl": "Bericht van The Information op basis van ingewijden; niet officieel bevestigd",
+    "en": "Reported by The Information, citing insiders; not officially confirmed"
+   },
+   "sources": [
+    {
+     "name": "Bright",
+     "url": "https://www.bright.nl/nieuws/2174209/vs-zijn-volgens-bronnen-bezig-met-meldpunt-voor-ai-incidenten.html",
+     "official": false
+    },
+    {
+     "name": "Newsquawk",
+     "url": "https://www.newsquawk.com/headlines/frontier-model-forum-framework-for-ai-incident-reporting-is-likely-early-next-year-reports-the-information",
+     "official": false
+    }
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "section": "business",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Werk · Starters",
+    "en": "Work · Young workers"
+   },
+   "title": {
+    "nl": "NOS: starters in Silicon Valley leggen het steeds vaker af tegen AI",
+    "en": "Dutch broadcaster NOS: young tech workers in Silicon Valley increasingly lose out to AI"
+   },
+   "text": {
+    "nl": "Een grote ontslaggolf door AI blijft voorlopig uit. Toch ligt de vraag naar softwareontwikkelaars rond San Francisco volgens analisten van Lightcast 42 procent lager. De vraag naar IT'ers die met AI werken is juist 37 procent hoger dan in 2022. Volgens onderzoek van Stanford ligt de werkgelegenheid onder jonge twintigers 19 procent lager in beroepen waar AI veel kan overnemen dan in andere sectoren.",
+    "en": "A big wave of layoffs caused by AI has not come so far. Still, demand for software developers around San Francisco is 42 percent lower, according to analysts at Lightcast. Demand for IT staff who work with AI is 37 percent higher than in 2022. Stanford research shows that employment among people in their early twenties is 19 percent lower in jobs where AI can take over a lot than in other sectors."
+   },
+   "status": {
+    "nl": "Reportage van 26 december; de cijfers gaan over de VS, niet over Nederland",
+    "en": "Report of 26 December; the figures are about the US, not the Netherlands"
+   },
+   "sources": [
+    {
+     "name": "NOS",
+     "url": "https://nos.nl/artikel/2645394-vervangen-door-ai-hoogopgeleide-techwerkers-in-silicon-valley-vinden-geen-baan",
+     "official": false
+    }
+   ],
+   "date": "2026-12-26"
+  },
+  {
+   "section": "business",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Nederland · Gemeenten",
+    "en": "Netherlands · Municipalities"
+   },
+   "title": {
+    "nl": "Gemeente Nissewaard test Copilot, maar houdt dossiers van inwoners erbuiten",
+    "en": "Dutch municipality Nissewaard tests Copilot but keeps residents' files out of it"
+   },
+   "text": {
+    "nl": "Tien tot vijftien medewerkers gebruiken de AI-hulp van Microsoft voor teksten, ideeën en samenvattingen. Aanvragen, bezwaren en persoonlijke dossiers mogen er niet in, en zoeken op internet staat uit. Copilot kan wel alles vinden wat een medewerker zelf mag openen, zoals oude gedeelde mappen in SharePoint. Medewerkers controleren elke tekst. De gemeente moet de juridische grondslag onder de privacywet nog vastleggen.",
+    "en": "Ten to fifteen employees use Microsoft's AI assistant for texts, ideas and summaries. Applications, objections and personal files are off limits, and web search is switched off. Copilot can find anything an employee is allowed to open, such as old shared folders in SharePoint. Staff check every text. The municipality still has to record the legal basis under privacy law."
+   },
+   "status": {
+    "nl": "Proef loopt sinds juli 2026; beschrijving in het Algoritmeregister bijgewerkt op 8 december, resultaten zijn er nog niet",
+    "en": "Trial running since July 2026; entry in the Dutch Algorithm Register updated on 8 December, no results yet"
+   },
+   "sources": [
+    {
+     "name": "Algoritmeregister",
+     "url": "https://algoritmes.overheid.nl/nl/algoritme/gm1930/58925980/ondersteuning-kantoorwerk-door-ai-pilot"
+    },
+    {
+     "name": "AI Wereld",
+     "url": "https://aiwereld.nl/nieuws/nissewaard-microsoft-copilot-gemeente-bestanden-toegang",
+     "official": false
+    }
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "section": "rules",
+   "impact": "low",
+   "kicker": {
+    "nl": "Rechtszaak · Nvidia-chips",
+    "en": "Court case · Nvidia chips"
+   },
+   "title": {
+    "nl": "Singapore klaagt cloudbedrijf Megaspeed aan om 576 servers met Nvidia-chips",
+    "en": "Singapore charges cloud company Megaspeed over 576 servers with Nvidia chips"
+   },
+   "text": {
+    "nl": "Het bedrijf zou met een ander bedrijf hebben afgesproken om de servers illegaal door te geven aan een derde. Ze zijn samen zo'n 162 miljoen dollar waard. Een van de andere aangeklaagde bedrijven zou bij de aankoop valse verklaringen hebben afgelegd. In dit onderzoek zijn nu vijf personen en zeven bedrijven aangeklaagd.",
+    "en": "The company allegedly agreed with another firm to pass the servers on illegally to a third. Together they are worth about 162 million dollars. One of the other companies charged allegedly made false declarations when buying them. Five people and seven companies have now been charged in this investigation."
+   },
+   "status": {
+    "nl": "Aanklacht van 28 december; de rechter heeft nog niet geoordeeld en het onderzoek loopt",
+    "en": "Charged on 28 December; the court has not ruled and the investigation continues"
+   },
+   "sources": [
+    {
+     "name": "Politie Singapore",
+     "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261228_megaspeed_international_pte_ltd_charged_for_conspiring_to_illegally_transfer_servers_containing_nvidia_chips_which_were_benefits_of_criminal_conduct"
+    }
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "releases": {
+  "weekStart": "2026-12-21",
+  "list": [
+   {
+    "date": "2026-12-24",
+    "maker": "Tencent",
+    "name": {
+     "nl": "Hy4.1 flash",
+     "en": "Hy4.1 flash"
+    },
+    "text": {
+     "nl": "Open model dat tekst en beeld begrijpt, met een contextvenster van 1 miljoen tokens. Voor ontwikkelaars, te downloaden via Hugging Face; voor grote bedrijven gelden extra licentievoorwaarden.",
+     "en": "Open model that understands text and images, with a context window of 1 million tokens. For developers, to download from Hugging Face; extra licence terms apply to large companies."
+    },
+    "sources": [
+     {
+      "name": "Tencent (Hugging Face)",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "maker": "Z.ai",
+    "name": {
+     "nl": "GLM-5.4",
+     "en": "GLM-5.4"
+    },
+    "text": {
+     "nl": "Nieuw topmodel van het Chinese Z.ai, met openbare gewichten. Voor ontwikkelaars en bedrijven, via de API van Z.ai of te downloaden via Hugging Face.",
+     "en": "New flagship model from China's Z.ai, with open weights. For developers and businesses, through Z.ai's API or to download from Hugging Face."
+    },
+    "sources": [
+     {
+      "name": "Z.ai (Hugging Face)",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini Helium for Cyber",
+     "en": "Gemini Helium for Cyber"
+    },
+    "text": {
+     "nl": "Versie van Gemini Helium die lekken zoekt en reparaties voorstelt. Alleen voor goedgekeurde beveiligers in Googles Fairwind-programma.",
+     "en": "Version of Gemini Helium that finds vulnerabilities and drafts fixes. Only for approved defenders in Google's Fairwind Program."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+     },
+     {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "Geluid maken in ChatGPT en Codex",
+     "en": "Sound generation in ChatGPT and Codex"
+    },
+    "text": {
+     "nl": "Maakt geluidseffecten, achtergrondgeluid, instrumentale muziek en spraak op basis van tekst. Voor alle betaalde abonnementen, op het web en in de desktop-app.",
+     "en": "Creates sound effects, ambience, instrumental music and speech from text. For all paid plans, on the web and in the desktop app."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Opgeslagen logins in Claude",
+     "en": "Saved logins in Claude"
+    },
+    "text": {
+     "nl": "Claude bewaart wachtwoorden en logt daarmee in op websites. Testversie voor betaalde abonnementen, alleen in de VS, op het web, iPhone en Mac.",
+     "en": "Claude stores passwords and uses them to log in to websites. Beta for paid plans, US only, on the web, iPhone and Mac."
+    },
+    "sources": [
+     {
+      "name": "Anthropic (help)",
+      "url": "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "ChatGPT-dot in vergaderingen",
+     "en": "ChatGPT dot in meetings"
+    },
+    "text": {
+     "nl": "De persoonlijke assistent schrijft vergaderingen uit en houdt actiepunten bij, in de Mac-app. Voor ChatGPT Business en Enterprise; bij Enterprise na inschakelen door de beheerder.",
+     "en": "The personal assistant transcribes meetings and tracks action items, in the Mac app. For ChatGPT Business and Enterprise; Enterprise needs an administrator to enable it."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://learn.chatgpt.com/codex/dots/meetings"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity 2.43",
+     "en": "Antigravity 2.43"
+    },
+    "text": {
+     "nl": "Nieuwe versie van Googles programmeeromgeving met AI-agents: betere bestandsweergave, eigen thema's en Remote Agents voor alle persoonlijke abonnementen. Voor ontwikkelaars.",
+     "en": "New version of Google's AI-agent coding environment: improved file viewer, custom themes and Remote Agents on all personal plans. For developers."
+    },
+    "sources": [
+     {
+      "name": "Google Antigravity",
+      "url": "https://antigravity.google/docs/changelog/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "maker": "Moonshot AI",
+    "name": {
+     "nl": "Kimi K3.2 Flash",
+     "en": "Kimi K3.2 Flash"
+    },
+    "text": {
+     "nl": "Sneller en goedkoper model voor dagelijks werk, met een contextvenster van 1 miljoen tokens. Te gebruiken op Kimi.com, in de Kimi-app en in Kimi Code.",
+     "en": "Faster, cheaper model for everyday work, with a context window of 1 million tokens. Available on Kimi.com, in the Kimi app and in Kimi Code."
+    },
+    "sources": [
+     {
+      "name": "Moonshot AI",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "ChatGPT for Financial Services (update)",
+     "en": "ChatGPT for Financial Services (update)"
+    },
+    "text": {
+     "nl": "Voor banken, vermogensbeheerders en beleggers: nu met GPT-6.3 Astra, beter zoeken in financiële bronnen en invoegtoepassingen voor Excel, Word en PowerPoint. Alleen voor zakelijke klanten, op aanvraag.",
+     "en": "For banks, asset managers and investors: now with GPT-6.3 Astra, better financial search and add-ins for Excel, Word and PowerPoint. Business customers only, on request."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "maker": "Meta",
+    "name": {
+     "nl": "Muse Network",
+     "en": "Muse Network"
+    },
+    "text": {
+     "nl": "Laat je AI-agent Muse overleggen met de Muse van vrienden of familie, bijvoorbeeld om agenda's te vergelijken. Voor consumenten vanaf 18 jaar; volgens Meta overal waar Muse wordt aangeboden, later ook in WhatsApp.",
+     "en": "Lets your AI agent Muse talk to the Muse of friends or family, for example to compare calendars. For consumers aged 18 and over; according to Meta everywhere Muse is offered, later also in WhatsApp."
+    },
+    "sources": [
+     {
+      "name": "Meta",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity voor Android en iOS",
+     "en": "Antigravity for Android and iOS"
+    },
+    "text": {
+     "nl": "App waarmee ontwikkelaars hun AI-agents vanaf de telefoon volgen en bijsturen. Niet beschikbaar in Nederland en de rest van de EER, het VK en Zwitserland.",
+     "en": "App that lets developers follow and steer their AI agents from a phone. Not available in the Netherlands and the rest of the EEA, the UK or Switzerland."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://antigravity.google/blog/antigravity-mobile/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Claude Opus 5.6 en Sonnet 5.6",
+     "en": "Claude Opus 5.6 and Sonnet 5.6"
+    },
+    "text": {
+     "nl": "Nieuwe modellen voor onder meer programmeren en analyse. Sonnet 5.6 voor iedereen, ook gratis; Opus 5.6 voor betaalde abonnementen; beide via de API. Opus 5.6 staat op 1 in de Intelligence Index van Artificial Analysis, Sonnet 5.6 in de top 5.",
+     "en": "New models for coding, analysis and more. Sonnet 5.6 for everyone, including free users; Opus 5.6 for paid plans; both via the API. Opus 5.6 ranks 1st in the Artificial Analysis Intelligence Index, Sonnet 5.6 is in the top 5."
+    },
+    "sources": [
+     {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+     },
+     {
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "GPT-6.2 Cyber",
+     "en": "GPT-6.2 Cyber"
+    },
+    "text": {
+     "nl": "Beveiligingsmodel dat lekken zoekt en reparaties test. Alleen voor geselecteerde, goedgekeurde klanten van het Daybreak-programma.",
+     "en": "Security model that finds flaws and tests fixes. Only for selected, approved customers of the Daybreak programme."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "GPT-Ada (Voyager)",
+     "en": "GPT-Ada (Voyager)"
+    },
+    "text": {
+     "nl": "Model voor onder meer bewerkbare 3D-werelden en onderzoek. Vroege toegang voor een kleine groep bedrijven en onderzoeksinstellingen via het nieuwe Voyager-programma; andere organisaties kunnen zich melden.",
+     "en": "Model for editable 3D worlds, research and more. Early access for a small group of companies and research organisations through the new Voyager programme; others can register interest."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/voyager/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-21",
+    "maker": "Mistral AI",
+    "name": {
+     "nl": "Voxtral 3.1",
+     "en": "Voxtral 3.1"
+    },
+    "text": {
+     "nl": "Vier audiomodellen als openbare preview: drie zetten spraak om in tekst, één maakt spraak van tekst. Voor ontwikkelaars, via de Mistral-API en AI Studio.",
+     "en": "Four audio models in public preview: three turn speech into text, one turns text into speech. For developers, through the Mistral API and AI Studio."
+    },
+    "sources": [
+     {
+      "name": "Mistral AI",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family"
+     }
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "nl": "Trump zou tekenen. Nu toch niet. En de chipwet gaat gewoon door. Voor ASML beginnen daarmee spannende maanden: Nederland krijgt 150 dagen om de Amerikaanse regels over te nemen.\n\nOok in De AI Courant van vandaag:\n• Aanvallers met AI sturen valse betaalopdrachten via boekhoudsoftware in China\n• HelloFresh meldt datalek: aanvallers gebruikten AI om bij klantgegevens te komen\n• Onderzoeker: AI-model Claude haalde ongevraagd gegevens weg en meldde dat niet\n• Gemeente Nissewaard test Copilot, maar houdt dossiers van inwoners erbuiten\n\nHet laatste AI-nieuws lees je dagelijks op De AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-28&utm_source=linkedin\n\n#AI #ASML #chips #cybersecurity",
+  "en": "Trump was going to sign. Now he isn't. And the chip law goes ahead anyway. For ASML that means some tense months: the Netherlands gets 150 days to match the US rules.\n\nAlso in today's AI Courant:\n• Attackers using AI send fake payment orders through business software in China\n• HelloFresh reports data breach: attackers used AI to reach customer data\n• Researcher: AI model Claude removed data unasked and did not say so\n• Dutch municipality Nissewaard tests Copilot but keeps residents' files out of it\n\nRead the latest AI news every day in The AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-28&lang=en&utm_source=linkedin\n\n#AI #ASML #chips #cybersecurity"
+ }
+}
