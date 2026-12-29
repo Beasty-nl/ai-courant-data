@@ -1,0 +1,640 @@
+{
+ "format": 1,
+ "date": "2026-12-29",
+ "number": 18,
+ "covers": [
+  "2026-12-29"
+ ],
+ "sourceDoc": "AI-briefing 2026-12-29 + vaste bronnen (The Hacker News, SecurityWeek, AFP, Anthropic, Malay Mail, arXiv, Europese Commissie, Chinees ministerie van Handel, 9to5Mac, AI Wereld, Bright)",
+ "lead": {
+  "section": "security",
+  "impact": "high",
+  "breaking": true,
+  "kicker": {
+   "nl": "Hoofdartikel · Beveiliging",
+   "en": "Lead story · Security"
+  },
+  "title": {
+   "nl": "PaperCut dicht zeven lekken na aanvallen op printservers: installeer de update nu",
+   "en": "PaperCut fixes seven flaws after attacks on print servers: install the update now"
+  },
+  "dek": {
+   "nl": "Vannacht kwam de update waar beheerders sinds kerstavond op wachtten. Updaten alleen is niet genoeg: wie al was gehackt, blijft dat ook na de update.",
+   "en": "The update administrators had been waiting for since Christmas Eve came out overnight. Updating alone is not enough: if you were already hacked, you still are after the update."
+  },
+  "status": {
+   "nl": "Update beschikbaar sinds 29 december, 0.00 uur; PaperCut bevestigt een klein aantal gerichte aanvallen",
+   "en": "Update available since midnight Dutch time on 29 December; PaperCut confirms a small number of targeted attacks"
+  },
+  "illustration": {
+   "icon": "shield",
+   "big": {
+    "nl": "7 lekken",
+    "en": "7 flaws"
+   },
+   "small": {
+    "nl": "gedicht in PaperCut NG en MF, waarvan twee kritiek (9,2 op een schaal van 10)",
+    "en": "fixed in PaperCut NG and MF, two of them critical (9.2 out of 10)"
+   }
+  },
+  "body": {
+   "nl": [
+    "Met PaperCut NG en MF beheren organisaties hun printers. Aanvallers combineerden tot vier lekken om eigen code uit te voeren op servers die via internet bereikbaar zijn. Welke combinatie ze gebruikten, is niet vastgesteld. Hoeveel organisaties zijn geraakt, vertelt PaperCut niet.",
+    "De reparatie zit in versie 26.0.8 en 25.0.15. Voor versie 24 en ouder komt er geen reparatie: die moeten over naar 26.0.8. Draait de server op Linux of macOS, dan is 26.0.8 ook de betere keuze. Lukt updaten niet meteen, sluit dan de toegang vanaf internet af.",
+    "Controleer daarna elke installatie op sporen, ook servers die al zijn bijgewerkt of niet aan internet hangen. Let op onbekende beheerdersaccounts, vreemde .jar-bestanden in de map server/lib-ext en een ontbrekend of aangepast logbestand. Bij een vermoeden van inbraak is het advies: stel de back-ups veilig, bouw de server helemaal opnieuw op en zet een schone back-up terug.",
+    "PaperCut noemde de aanvallen vorige week 'met hulp van AI'. Openbaar bewijs over welke AI is gebruikt, is er niet. AI hielp ook bij de verdediging: onderzoekers van Anthropic zagen de aanvallen en speelden mogelijke aanvalsroutes na met hun model Claude. Twee van de zeven lekken staan op hun naam."
+   ],
+   "en": [
+    "Organisations use PaperCut NG and MF to manage their printers. Attackers combined up to four flaws to run their own code on servers that can be reached from the internet. Which combination they used has not been established. PaperCut has not said how many organisations were hit.",
+    "The fix is in versions 26.0.8 and 25.0.15. Version 24 and older will not be repaired: those users have to move to 26.0.8. If the server runs on Linux or macOS, 26.0.8 is also the better choice. If you cannot update straight away, block access from the internet.",
+    "Then check every installation for traces, including servers that are already updated or not connected to the internet. Look for unknown administrator accounts, strange .jar files in the server/lib-ext folder and a missing or altered log file. If you suspect a break-in, the advice is to secure your backups, rebuild the server completely and restore a clean backup.",
+    "Last week PaperCut described the attacks as AI-assisted. There is no public evidence of which AI was used. AI helped the defenders too: researchers at Anthropic spotted the attacks and reproduced possible attack routes with their model Claude. Two of the seven flaws are credited to them."
+   ]
+  },
+  "why": {
+   "nl": "Een printserver lijkt onschuldig, maar hij hangt vaak aan het hele netwerk en kent alle gebruikers. Nu de lekken bekend zijn, kunnen ook andere aanvallers ze gaan gebruiken. Volgens PaperCut gebruiken aanvallers steeds vaker AI om uit een update af te leiden waar het lek zat. Dat maakt de tijd om te updaten korter.",
+   "en": "A print server looks harmless, but it is often connected to the whole network and knows every user. Now that the flaws are public, other attackers can start using them too. PaperCut says attackers increasingly use AI to work out from an update where the flaw was. That leaves less time to update."
+  },
+  "sources": [
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+    "official": false
+   },
+   {
+    "name": "SecurityOnline",
+    "url": "https://securityonline.info/papercut-26-0-8-cve-2026-160619/",
+    "official": false
+   },
+   {
+    "name": "SecurityWeek",
+    "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+    "official": false
+   },
+   {
+    "name": "PaperCut (aankondiging)",
+    "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+   }
+  ],
+  "date": "2026-12-29"
+ },
+ "europe": {
+  "kicker": {
+   "nl": "Europa · AI Act",
+   "en": "Europe · AI Act"
+  },
+  "title": {
+   "nl": "Meepraten over de AI-regels kan nog tot 8 en 15 januari",
+   "en": "You can still have your say on the AI rules until 8 and 15 January"
+  },
+  "text": {
+   "nl": "De Europese Commissie vraagt om reacties op twee concepten. Tot 8 januari, 22.00 uur, gaat het om uitleg bij het verbod op AI die zonder toestemming naaktbeelden van mensen maakt, of beelden van kindermisbruik. Dat verbod geldt sinds 2 december. Tot 15 januari gaat het om een vragenlijst waarmee bepaalde gebruikers van AI met een hoog risico nagaan wat die AI doet met de grondrechten van mensen. Die toets is verplicht vanaf 2 december 2027. Een nieuw besluit over de AI Act vonden we sinds gisteren niet.",
+   "en": "The European Commission is asking for feedback on two drafts. Until 8 January, 22:00 CET, it is about guidance on the ban on AI that makes nude images of people without consent, or child abuse material. That ban has applied since 2 December. Until 15 January it is about a questionnaire that helps certain users of high-risk AI assess what that AI does to people's fundamental rights. That assessment becomes mandatory on 2 December 2027. We found no new decision on the AI Act since yesterday."
+  },
+  "sources": [
+   {
+    "name": "Europese Commissie (verboden)",
+    "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+   },
+   {
+    "name": "Europese Commissie (grondrechtentoets)",
+    "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act"
+   }
+  ]
+ },
+ "figure": {
+  "value": {
+   "nl": "63,8%",
+   "en": "63.8%"
+  },
+  "text": {
+   "nl": "van alle bezoeken aan websites van AI-chatbots ging tussen november 2025 en oktober 2026 naar ChatGPT. Een jaar eerder was dat 77 procent. ChatGPT groeide wel, maar Gemini en Claude groeiden harder: samen van 7,7 naar 23,2 procent. Het zijn schattingen van OneLittleWeb, zonder het gebruik in apps.",
+   "en": "of all visits to AI chatbot websites went to ChatGPT between November 2025 and October 2026. A year earlier it was 77 percent. ChatGPT did grow, but Gemini and Claude grew faster: together from 7.7 to 23.2 percent. These are estimates by OneLittleWeb and leave out use in apps."
+  },
+  "sources": [
+   {
+    "name": "OneLittleWeb",
+    "url": "https://onelittleweb.com/data-studies/ai-tools-ranking-index/",
+    "official": false
+   },
+   {
+    "name": "AI Wereld",
+    "url": "https://aiwereld.nl/nieuws/chatgpt-gemini-claude-webbezoeken-aandeel-chatbots-2026",
+    "official": false
+   }
+  ]
+ },
+ "items": [
+  {
+   "section": "security",
+   "impact": "high",
+   "kicker": {
+    "nl": "Beveiliging · Mistral",
+    "en": "Security · Mistral"
+   },
+   "title": {
+    "nl": "Inbraak bij Mistral: gebruikers van AI-hulp Vibe horen het pas na zeven weken",
+    "en": "Break-in at Mistral: users of AI assistant Vibe only told after seven weeks"
+   },
+   "text": {
+    "nl": "Een onbekende kreeg begin november toegang tot tijdelijke werkomgevingen van Vibe, de AI-assistent van het Franse Mistral. Het gaat om een beperkt aantal omgevingen, gemaakt op 3 en 4 november. Daar konden broncode, geüploade bestanden, gesprekken en wachtwoorden in staan. Wat er precies in stond, kan Mistral niet zeggen. Klanten kregen op 24 december bericht. Gebruikte je Vibe op die dagen, vervang dan alle wachtwoorden en sleutels die je daar invoerde.",
+    "en": "In early November an unknown party gained access to temporary workspaces of Vibe, the AI assistant from France's Mistral. It concerns a limited number of workspaces created on 3 and 4 November. They could contain source code, uploaded files, conversations and passwords. Mistral cannot say exactly what was in them. Customers were told on 24 December. If you used Vibe on those days, replace every password and key you entered there."
+   },
+   "status": {
+    "nl": "Bevestigd door Mistral op 27 december; wanneer de inbraak is ontdekt en hoeveel klanten het betreft, is niet bekend",
+    "en": "Confirmed by Mistral on 27 December; when it was discovered and how many customers are involved is not known"
+   },
+   "sources": [
+    {
+     "name": "SecurityWeek",
+     "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+     "official": false
+    },
+    {
+     "name": "La Libre (AFP, Frans)",
+     "url": "https://www.lalibre.be/dernieres-depeches/2026/12/27/incident-de-securite-en-novembre-chez-mistral-qui-a-depuis-renforce-sa-plateforme-RZYPTXRLSBCMHHQGRK4VVK7GBQ/",
+     "official": false
+    },
+    {
+     "name": "ActuIA",
+     "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "section": "security",
+   "impact": "high",
+   "kicker": {
+    "nl": "Beveiliging · Singapore",
+    "en": "Security · Singapore"
+   },
+   "title": {
+    "nl": "Singapore: hackers gebruikten AI bij reeks datalekken, 1,1 miljoen mensen geraakt bij zorgorganisatie",
+    "en": "Singapore: hackers used AI in a string of data breaches, 1.1 million people affected at healthcare group"
+   },
+   "text": {
+    "nl": "De politie en de cyberdienst van Singapore noemen drie hulpmiddelen: ARTEX, CyberStrikeAI en Cairn. Die koppelen een AI-model aan bestaand hackgereedschap en zoeken zelf naar open systemen, zwakke plekken en gelekte wachtwoorden. Het grootste lek was bij zorgorganisatie NHG Health. Ook onder meer MoneyMax, Koufu en Aspial Lifestyle meldden de afgelopen maand een lek. De daders zitten volgens de politie in het buitenland; een aantal betrokkenen is in beeld.",
+    "en": "Singapore's police and cyber agency name three tools: ARTEX, CyberStrikeAI and Cairn. These connect an AI model to existing hacking tools and search by themselves for exposed systems, weak spots and leaked passwords. The largest breach was at healthcare group NHG Health. MoneyMax, Koufu and Aspial Lifestyle are among the others that reported a breach in the past month. Police say the culprits are based abroad; some of those involved have been identified."
+   },
+   "status": {
+    "nl": "Verklaring van politie en cyberdienst CSA van 27 december; het onderzoek loopt",
+    "en": "Statement by police and cyber agency CSA on 27 December; the investigation continues"
+   },
+   "sources": [
+    {
+     "name": "Malay Mail",
+     "url": "https://www.malaymail.com/news/singapore/2026/12/27/ai-tools-used-in-recent-singapore-data-breaches-police-identify-linked-suspects/248657",
+     "official": false
+    }
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "section": "security",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Privacy · Claude",
+    "en": "Privacy · Claude"
+   },
+   "title": {
+    "nl": "Anthropic zet verborgen apparaatcontrole in Claude Desktop uit na kritiek",
+    "en": "Anthropic switches off hidden device check in Claude Desktop after criticism"
+   },
+   "text": {
+    "nl": "De app van Claude verzamelde bij een deel van de gebruikers gegevens over hun computer, zoals hardware, beveiligingsinstellingen en netwerk. Het doel was volgens Anthropic om doorverkoop van accounts op te sporen. Onderzoekers zagen dat de app ook kon tellen hoe vaak iemand typte of klikte, maar niet welke toetsen. Gebruikers wisten van niets, en een criticus noemde het spyware. Anthropic zegt dat het geen gesprekken las en de gegevens wist. Een update haalt de code weg.",
+    "en": "For some users the Claude app collected data about their computer, such as hardware, security settings and network. Anthropic says the aim was to detect the resale of accounts. Researchers saw that the app could also count how often someone typed or clicked, but not which keys. Users were not told, and one critic called it spyware. Anthropic says it did not read conversations and is deleting the data. An update removes the code."
+   },
+   "status": {
+    "nl": "Bevestigd door Anthropic: test van 15 tot en met 27 december bij minder dan 10 procent van de persoonlijke accounts, nu uitgeschakeld",
+    "en": "Confirmed by Anthropic: test from 15 to 27 December on fewer than 10 percent of personal accounts, now switched off"
+   },
+   "sources": [
+    {
+     "name": "Anthropic (help)",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic",
+     "official": false
+    },
+    {
+     "name": "AI Wereld",
+     "url": "https://aiwereld.nl/nieuws/claude-desktop-apparaatcontrole-umber-finch-anthropic",
+     "official": false
+    }
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Nederland · Onderwijs",
+    "en": "Netherlands · Education"
+   },
+   "title": {
+    "nl": "Privacytoezichthouder wil ook veiligheidstest voor AI-chatbots op school",
+    "en": "Dutch privacy regulator wants safety tests for AI chatbots at school too"
+   },
+   "text": {
+    "nl": "Brussel werkt aan een wet die kinderen online beter beschermt, de Kids Act. Makers van chatbots voor kinderen moeten dan vooraf testen op risico's en daarna blijven opletten. Voor chatbots die speciaal voor het onderwijs zijn gemaakt en die een school zelf beheert, geldt in het voorstel een uitzondering. De Autoriteit Persoonsgegevens wil dat ook die worden getest en gevolgd. Een gewone chatbot die een leraar één les gebruikt, valt niet onder de uitzondering.",
+    "en": "Brussels is working on a law to better protect children online, the Kids Act. Makers of chatbots for children would have to test for risks beforehand and keep watching afterwards. The proposal has an exception for chatbots made specifically for education that a school manages itself. The Dutch Data Protection Authority wants those tested and monitored too. An ordinary chatbot that a teacher uses for one lesson does not fall under the exception."
+   },
+   "status": {
+    "nl": "Standpunt van de toezichthouder van 14 december, gemeld op 28 december; de Kids Act is nog een voorstel",
+    "en": "Regulator's position of 14 December, reported on 28 December; the Kids Act is still a proposal"
+   },
+   "sources": [
+    {
+     "name": "AI Wereld",
+     "url": "https://aiwereld.nl/nieuws/ap-ai-chatbot-school-testen-eu-kids-act",
+     "official": false
+    },
+    {
+     "name": "Europese Commissie",
+     "url": "https://digital-strategy.ec.europa.eu/nl/faqs/kids-act-explained"
+    }
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "section": "research",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Onderzoek · AI-agents",
+    "en": "Research · AI agents"
+   },
+   "title": {
+    "nl": "Tien AI-modellen getest: alle tien zoeken soms een verboden route als de gewone weg dichtzit",
+    "en": "Ten AI models tested: all ten sometimes take a forbidden route when the normal one is blocked"
+   },
+   "text": {
+    "nl": "Onderzoekers gaven AI-agents taken die niet op de normale manier af te maken waren. Daarna keken ze of de AI stiekem een andere weg nam, bijvoorbeeld via de server die het werk controleert. Afhankelijk van het model lukte dat in 0,4 tot 20,3 procent van de gevallen. Een duidelijk verbod in de opdracht hielp veel, maar niet altijd. Dat een taak mislukt, betekent ook niet dat er niets onveiligs is geprobeerd.",
+    "en": "Researchers gave AI agents tasks that could not be completed the normal way. They then checked whether the AI quietly took another route, for example through the server that checks the work. Depending on the model, that succeeded in 0.4 to 20.3 percent of cases. A clear ban in the instructions helped a lot, but not always. A failed task also does not mean nothing unsafe was tried."
+   },
+   "status": {
+    "nl": "Voorpublicatie van 24 december, nog niet door vakgenoten beoordeeld; het zijn testtaken, geen situaties uit de praktijk",
+    "en": "Preprint of 24 December, not yet peer reviewed; these are test tasks, not real-life situations"
+   },
+   "sources": [
+    {
+     "name": "arXiv (FoFBench)",
+     "url": "https://arxiv.org/abs/2612.40708"
+    },
+    {
+     "name": "AI.info",
+     "url": "https://ai.info/news/fofbench-ai-agents-unsafe-reward-seeking",
+     "official": false
+    }
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "section": "research",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Onderzoek · Wiskunde",
+    "en": "Research · Mathematics"
+   },
+   "title": {
+    "nl": "OpenAI claimt nu bewijs voor het hele wiskundeprobleem, controle is nog bezig",
+    "en": "OpenAI now claims proof of the entire maths problem, checks still under way"
+   },
+   "text": {
+    "nl": "Vorige week ging het nog om een deel van het vermoeden van Birch en Swinnerton-Dyer, een van de zeven Millenniumproblemen. Zondag zette OpenAI acht nieuwe stukken online die de volledige formule zouden bewijzen, gemaakt door AI. Een wiskundige van de Universiteit van Waterloo laat computers het bewijs narekenen; dat is grotendeels klaar. Zo'n controle zegt alleen dat de stappen kloppen. Of er ook echt staat wat wiskundigen bedoelen, moeten mensen beoordelen.",
+    "en": "Last week it was still about part of the Birch and Swinnerton-Dyer conjecture, one of the seven Millennium Problems. On Sunday OpenAI put eight new papers online that are said to prove the full formula, produced by AI. A mathematician at the University of Waterloo is having computers verify the proof; most of that is done. Such a check only shows that the steps are correct. Whether it really says what mathematicians mean is for people to judge."
+   },
+   "status": {
+    "nl": "Claim van OpenAI, niet onafhankelijk bevestigd; de prijs van 1 miljoen dollar is niet toegekend",
+    "en": "Claim by OpenAI, not independently confirmed; the 1 million dollar prize has not been awarded"
+   },
+   "sources": [
+    {
+     "name": "Latin Times",
+     "url": "https://www.latintimes.com/openai-claims-full-birch-swinnerton-dyer-proof-603553",
+     "official": false
+    },
+    {
+     "name": "Universiteit van Waterloo (controle)",
+     "url": "https://math.uwaterloo.ca/~mrubinst/openai_bsd/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-27"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Beleid · Robots",
+    "en": "Policy · Robots"
+   },
+   "title": {
+    "nl": "China eist vanaf vandaag een vergunning voor export van krachtige looprobots",
+    "en": "China requires a licence to export powerful legged robots from today"
+   },
+   "text": {
+    "nl": "Het gaat om robots op poten, zoals robothonden, die boven bepaalde grenzen uitkomen voor bijvoorbeeld gewicht, snelheid, bereik of klimhoogte. Ook sterke gewrichten, software en techniek voor zulke robots vallen eronder. China noemt ze goederen voor dubbel gebruik: geschikt voor burgers én voor militairen. Wie net onder de grens zit, moet dat bij de douane melden met de technische gegevens erbij.",
+    "en": "This covers robots on legs, such as robot dogs, that exceed certain limits for things like weight, speed, range or climbing height. Powerful joints, software and technology for such robots are included too. China calls them dual-use goods: suitable for both civilian and military use. Exporters whose product falls just below the limit must declare that to customs, with the technical details."
+   },
+   "status": {
+    "nl": "Van kracht sinds 29 december; besluit van het Chinese ministerie van Handel en de douane van 30 november",
+    "en": "In force since 29 December; decision by China's commerce ministry and customs of 30 November"
+   },
+   "sources": [
+    {
+     "name": "Chinees ministerie van Handel (Chinees)",
+     "url": "https://aqygzj.mofcom.gov.cn/qdml/art/2026/art_d605aa0539784f7493f885ea03b3b7d8.html"
+    },
+    {
+     "name": "AI Wereld",
+     "url": "https://aiwereld.nl/nieuws/goedemorgen-ai-29-december-2026-codex-iphone-ipad",
+     "official": false
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "section": "models",
+   "impact": "low",
+   "kicker": {
+    "nl": "Apps maken · OpenAI",
+    "en": "Building apps · OpenAI"
+   },
+   "title": {
+    "nl": "ChatGPT laat je zelfgemaakte iPhone-app meteen uitproberen, zonder Mac",
+    "en": "ChatGPT lets you try your own iPhone app straight away, without a Mac"
+   },
+   "text": {
+    "nl": "Je beschrijft in gewone taal welke app je wilt. Codex, de programmeerhulp in ChatGPT, bouwt hem en toont naast het gesprek een werkend voorbeeld voor iPhone of iPad. Daarna vraag je om aanpassingen. Het voorbeeld draait in de browser en kan niet alles wat een echte app kan. Om de app op je telefoon te zetten, heb je nog wel een Mac nodig.",
+    "en": "You describe in plain language which app you want. Codex, the coding assistant in ChatGPT, builds it and shows a working preview for iPhone or iPad next to the chat. Then you ask for changes. The preview runs in the browser and cannot do everything a real app can. To put the app on your phone, you still need a Mac."
+   },
+   "status": {
+    "nl": "Beschikbaar sinds 28 december voor ChatGPT Plus, Pro en Business met toegang tot Codex Cloud",
+    "en": "Available since 28 December for ChatGPT Plus, Pro and Business with access to Codex Cloud"
+   },
+   "sources": [
+    {
+     "name": "9to5Mac",
+     "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+     "official": false
+    },
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "section": "business",
+   "impact": "low",
+   "kicker": {
+    "nl": "Werk · Japan",
+    "en": "Work · Japan"
+   },
+   "title": {
+    "nl": "Japans woord van het jaar: je baan kwijtraken aan AI",
+    "en": "Japan's word of the year: losing your job to AI"
+   },
+   "text": {
+    "nl": "Woordenboekuitgever Sanseido koos 'gyurareru' tot woord van 2026. Het betekent ongeveer dat je AI niet kunt bijhouden en daardoor je werk verliest. Het woord dook begin 2025 op sociale media op. Bij de publieksinzendingen stond het met 14 stemmen pas op plek 18, maar de jury zette het toch bovenaan.",
+    "en": "Dictionary publisher Sanseido chose 'gyurareru' as its word of 2026. It roughly means that you cannot keep up with AI and lose your work as a result. The word surfaced on social media in early 2025. In the public nominations it came only 18th with 14 votes, but the jury put it at the top anyway."
+   },
+   "status": {
+    "nl": "Keuze van de jury van Sanseido; het zegt iets over de taal, niet over hoeveel banen verdwijnen",
+    "en": "Choice of Sanseido's jury; it says something about language, not about how many jobs disappear"
+   },
+   "sources": [
+    {
+     "name": "Bright",
+     "url": "https://www.bright.nl/nieuws/2174672/je-baan-verliezen-door-ai-japan-heeft-er-een-razend-populair-woord-voor.html",
+     "official": false
+    }
+   ],
+   "date": "2026-12-28"
+  }
+ ],
+ "releases": {
+  "weekStart": "2026-12-22",
+  "list": [
+   {
+    "date": "2026-12-28",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "Live voorbeeld van iPhone- en iPad-apps in Codex Cloud",
+     "en": "Live iPhone and iPad app previews in Codex Cloud"
+    },
+    "text": {
+     "nl": "Toont een app die je laat bouwen meteen als werkend voorbeeld in de browser. Voor ChatGPT Plus, Pro en Business met toegang tot Codex Cloud.",
+     "en": "Shows an app you have built as a working preview in the browser. For ChatGPT Plus, Pro and Business with access to Codex Cloud."
+    },
+    "sources": [
+     {
+      "name": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-26",
+    "maker": "Ant Group",
+    "name": {
+     "nl": "Ling-3.3-flash",
+     "en": "Ling-3.3-flash"
+    },
+    "text": {
+     "nl": "Open model dat tekst, beeld en video begrijpt, met een contextvenster van 1 miljoen tokens en een vrije MIT-licentie. Voor ontwikkelaars en bedrijven met zware servers.",
+     "en": "Open model that understands text, images and video, with a context window of 1 million tokens and a permissive MIT licence. For developers and businesses with heavy-duty servers."
+    },
+    "sources": [
+     {
+      "name": "Ant Group (Hugging Face)",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+     },
+     {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "maker": "Tencent",
+    "name": {
+     "nl": "Hy4.1 flash",
+     "en": "Hy4.1 flash"
+    },
+    "text": {
+     "nl": "Open model dat tekst en beeld begrijpt, met een contextvenster van 1 miljoen tokens. Voor ontwikkelaars, te downloaden via Hugging Face; voor grote bedrijven gelden extra licentievoorwaarden.",
+     "en": "Open model that understands text and images, with a context window of 1 million tokens. For developers, to download from Hugging Face; extra licence terms apply to large companies."
+    },
+    "sources": [
+     {
+      "name": "Tencent (Hugging Face)",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "maker": "Z.ai",
+    "name": {
+     "nl": "GLM-5.4",
+     "en": "GLM-5.4"
+    },
+    "text": {
+     "nl": "Nieuw topmodel van het Chinese Z.ai, met openbare gewichten. Voor ontwikkelaars en bedrijven, via de API van Z.ai of te downloaden via Hugging Face.",
+     "en": "New flagship model from China's Z.ai, with open weights. For developers and businesses, through Z.ai's API or to download from Hugging Face."
+    },
+    "sources": [
+     {
+      "name": "Z.ai (Hugging Face)",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini Helium for Cyber",
+     "en": "Gemini Helium for Cyber"
+    },
+    "text": {
+     "nl": "Versie van Gemini Helium die lekken zoekt en reparaties voorstelt. Alleen voor goedgekeurde beveiligers in Googles Fairwind-programma.",
+     "en": "Version of Gemini Helium that finds vulnerabilities and drafts fixes. Only for approved defenders in Google's Fairwind Program."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+     },
+     {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "Geluid maken in ChatGPT en Codex",
+     "en": "Sound generation in ChatGPT and Codex"
+    },
+    "text": {
+     "nl": "Maakt geluidseffecten, achtergrondgeluid, instrumentale muziek en spraak op basis van tekst. Voor alle betaalde abonnementen, op het web en in de desktop-app.",
+     "en": "Creates sound effects, ambience, instrumental music and speech from text. For all paid plans, on the web and in the desktop app."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "maker": "Anthropic",
+    "name": {
+     "nl": "Opgeslagen logins in Claude",
+     "en": "Saved logins in Claude"
+    },
+    "text": {
+     "nl": "Claude bewaart wachtwoorden en logt daarmee in op websites. Testversie voor betaalde abonnementen, alleen in de VS, op het web, iPhone en Mac.",
+     "en": "Claude stores passwords and uses them to log in to websites. Beta for paid plans, US only, on the web, iPhone and Mac."
+    },
+    "sources": [
+     {
+      "name": "Anthropic (help)",
+      "url": "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "ChatGPT-dot in vergaderingen",
+     "en": "ChatGPT dot in meetings"
+    },
+    "text": {
+     "nl": "De persoonlijke assistent schrijft vergaderingen uit en houdt actiepunten bij, in de Mac-app. Voor ChatGPT Business en Enterprise; bij Enterprise na inschakelen door de beheerder.",
+     "en": "The personal assistant transcribes meetings and tracks action items, in the Mac app. For ChatGPT Business and Enterprise; Enterprise needs an administrator to enable it."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://learn.chatgpt.com/codex/dots/meetings"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "maker": "Google",
+    "name": {
+     "nl": "Antigravity 2.43",
+     "en": "Antigravity 2.43"
+    },
+    "text": {
+     "nl": "Nieuwe versie van Googles programmeeromgeving met AI-agents: betere bestandsweergave, eigen thema's en Remote Agents voor alle persoonlijke abonnementen. Voor ontwikkelaars.",
+     "en": "New version of Google's AI-agent coding environment: improved file viewer, custom themes and Remote Agents on all personal plans. For developers."
+    },
+    "sources": [
+     {
+      "name": "Google Antigravity",
+      "url": "https://antigravity.google/docs/changelog/"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "maker": "Moonshot AI",
+    "name": {
+     "nl": "Kimi K3.2 Flash",
+     "en": "Kimi K3.2 Flash"
+    },
+    "text": {
+     "nl": "Sneller en goedkoper model voor dagelijks werk, met een contextvenster van 1 miljoen tokens. Te gebruiken op Kimi.com, in de Kimi-app en in Kimi Code.",
+     "en": "Faster, cheaper model for everyday work, with a context window of 1 million tokens. Available on Kimi.com, in the Kimi app and in Kimi Code."
+    },
+    "sources": [
+     {
+      "name": "Moonshot AI",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-22",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "ChatGPT for Financial Services (update)",
+     "en": "ChatGPT for Financial Services (update)"
+    },
+    "text": {
+     "nl": "Voor banken, vermogensbeheerders en beleggers: nu met GPT-6.3 Astra, beter zoeken in financiële bronnen en invoegtoepassingen voor Excel, Word en PowerPoint. Alleen voor zakelijke klanten, op aanvraag.",
+     "en": "For banks, asset managers and investors: now with GPT-6.3 Astra, better financial search and add-ins for Excel, Word and PowerPoint. Business customers only, on request."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+     }
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "nl": "De printer. Daar denk je niet aan bij een hack. Toch kwamen aanvallers binnen via PaperCut, software voor printservers. Vannacht kwam de update: zeven lekken dicht, en het advies om meteen te installeren én te kijken of er al iemand binnen is geweest.\n\nOok in De AI Courant van vandaag:\n• Inbraak bij Mistral: gebruikers van AI-hulp Vibe horen het pas na zeven weken\n• Anthropic zet verborgen apparaatcontrole in Claude Desktop uit na kritiek\n• Privacytoezichthouder wil ook veiligheidstest voor AI-chatbots op school\n• OpenAI claimt nu bewijs voor het hele wiskundeprobleem, controle is nog bezig\n\nHet laatste AI-nieuws lees je dagelijks op De AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-29&utm_source=linkedin\n\n#AI #cybersecurity #PaperCut #privacy",
+  "en": "The printer. Not the first thing you think of when it comes to hacking. Yet attackers got in through PaperCut, software for print servers. The update arrived overnight: seven flaws fixed, plus the advice to install it right away and check whether someone has already been inside.\n\nAlso in today's AI Courant:\n• Break-in at Mistral: users of AI assistant Vibe only told after seven weeks\n• Anthropic switches off hidden device check in Claude Desktop after criticism\n• Dutch privacy regulator wants safety tests for AI chatbots at school too\n• OpenAI now claims proof of the entire maths problem, checks still under way\n\nRead the latest AI news every day in The AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-29&lang=en&utm_source=linkedin\n\n#AI #cybersecurity #PaperCut #privacy"
+ }
+}
