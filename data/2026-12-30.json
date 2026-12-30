@@ -1,0 +1,582 @@
+{
+ "format": 1,
+ "date": "2026-12-30",
+ "number": 19,
+ "covers": [
+  "2026-12-30"
+ ],
+ "sourceDoc": "AI-briefing 2026-12-30 + vaste bronnen (Google, Reuters, The Hacker News, The Next Web, Pluto Security, NOS, Security.NL, Computable, EuroHPC, 1X, AI Wereld)",
+ "lead": {
+  "section": "security",
+  "impact": "high",
+  "breaking": true,
+  "kicker": {
+   "nl": "Hoofdartikel · Beveiliging",
+   "en": "Lead story · Security"
+  },
+  "title": {
+   "nl": "Google bevestigt: hacker stal code van twee Gemini-modellen",
+   "en": "Google confirms: hacker stole code of two Gemini models"
+  },
+  "dek": {
+   "nl": "De aanvaller kwam met Kerst binnen in een testomgeving, via een zwakke plek rond de inlog van een medewerker. Of ook het hart van de modellen is meegenomen, zegt Google niet.",
+   "en": "The attacker got into a test environment over Christmas, through a weakness involving an employee's login. Google does not say whether the core of the models was taken too."
+  },
+  "status": {
+   "nl": "Bevestigd door Google op 29 december en gemeld bij de Amerikaanse beurstoezichthouder; het onderzoek loopt",
+   "en": "Confirmed by Google on 29 December and reported to the US stock market regulator; the investigation continues"
+  },
+  "illustration": {
+   "icon": "lock",
+   "big": {
+    "nl": "2 modellen",
+    "en": "2 models"
+   },
+   "small": {
+    "nl": "Gemini 4 Hydrogen en Gemini 4 Carbon: code gekopieerd op 24 en 25 december",
+    "en": "Gemini 4 Hydrogen and Gemini 4 Carbon: code copied on 24 and 25 December"
+   }
+  },
+  "body": {
+   "nl": [
+    "De inbraak was op 24 en 25 december, in een losstaande cloudomgeving waarin Google zijn Gemini-modellen test. De aanvaller maakte misbruik van een zwakke plek rond de inloggegevens van een medewerker. Hoe dat precies ging, vertelt Google niet. Wie erachter zit, is niet bekend.",
+    "De aanvaller kopieerde code van versies van Gemini 4 Hydrogen en Gemini 4 Carbon, volgens Google twee modellen die al breed beschikbaar zijn. Google heeft de toegang afgesloten en werkt samen met justitie. Het bedrijf ziet geen tekenen dat de modellen zijn aangepast, dat iemand van binnenuit hielp, of dat gegevens van klanten en gebruikers zijn bekeken. Ook nieuwe, nog niet uitgebrachte modellen lijken niet geraakt.",
+    "Eén vraag blijft open: zaten de modelgewichten erbij? Dat zijn de getallen waarin een AI-model alles heeft opgeslagen wat het leerde. Een expert van beveiliger SentinelOne zegt tegen Reuters dat code om een model te laten draaien niet zo zorgwekkend is, maar dat gestolen gewichten 'een heel ander niveau van zorg' zijn.",
+    "Moederbedrijf Alphabet meldde de inbraak bij beurstoezichthouder SEC, in de categorie voor cyberincidenten die belangrijk zijn voor beleggers. Twee dagen eerder bevestigde het Franse Mistral ook een inbraak in werkomgevingen. Of er een verband is, kon Reuters niet vaststellen."
+   ],
+   "en": [
+    "The break-in took place on 24 and 25 December, in a standalone cloud environment where Google tests its Gemini models. The attacker abused a weakness involving an employee's login details. Google does not say exactly how. It is not known who is behind it.",
+    "The attacker copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon, which Google describes as two widely available models. Google has blocked the access and is working with law enforcement. The company sees no signs that the models were altered, that an insider helped, or that customer and user data was viewed. New, unreleased models do not appear to have been affected either.",
+    "One question remains open: were the model weights included? Those are the numbers in which an AI model stores everything it has learned. An expert at security firm SentinelOne told Reuters that code for running a model is not all that worrying, but that stolen weights would be 'a different level of concern altogether'.",
+    "Parent company Alphabet reported the break-in to stock market regulator SEC, in the category for cyber incidents that matter to investors. Two days earlier France's Mistral also confirmed a break-in at its workspaces. Reuters could not establish whether there is a link."
+   ]
+  },
+  "why": {
+   "nl": "Volgens een expert die Reuters sprak, is dit mogelijk de eerste keer dat een groot AI-bedrijf openlijk meldt dat er code is gestolen. Het laat zien dat AI-modellen zelf een doelwit zijn. Gebruikers van Gemini hoeven volgens wat nu bekend is niets te doen: Google zegt dat de producten normaal blijven werken.",
+   "en": "According to an expert who spoke to Reuters, this may be the first time a leading AI company has publicly reported stolen code. It shows that AI models themselves are a target. From what is known now, Gemini users do not need to do anything: Google says its products continue to run as normal."
+  },
+  "sources": [
+   {
+    "name": "Google",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+   },
+   {
+    "name": "Reuters via The Spokesman-Review",
+    "url": "https://www.spokesman.com/stories/2026/dec/29/google-says-hacker-stole-code-of-two-gemini-ai-mod/",
+    "official": false
+   },
+   {
+    "name": "Alphabet (melding bij de SEC)",
+    "url": "https://www.stocktitan.net/sec-filings/GOOG/8-k-alphabet-inc-reports-material-event-8156e929be1a.html",
+    "official": false
+   },
+   {
+    "name": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+    "official": false
+   }
+  ],
+  "date": "2026-12-29"
+ },
+ "europe": {
+  "kicker": {
+   "nl": "Europa · Rekenkracht",
+   "en": "Europe · Computing power"
+  },
+  "title": {
+   "nl": "Inschrijving voor grootste Europese AI-gigafabrieken sluit vandaag",
+   "en": "Bidding for Europe's largest AI gigafactories closes today"
+  },
+  "text": {
+   "nl": "Tot 17.00 uur kunnen groepen bedrijven zich melden om een grote AI-gigafabriek te bouwen. Dat is een enorm rekencentrum waar ook bedrijven, universiteiten en overheden AI-modellen kunnen trainen. Er komen er hooguit zeven in Europa, waarvan maximaal drie grote. Voor de middelgrote loopt de inschrijving tot 4 februari. Voor alles samen is tot 10 miljard euro aan Europees en nationaal geld bedoeld; van bedrijven wordt minstens 20 miljard verwacht. Een nieuw besluit over de AI Act vonden we sinds gisteren niet.",
+   "en": "Until 17:00 CET, groups of companies can apply to build a large AI gigafactory. That is a huge computing centre where businesses, universities and governments can also train AI models. Europe will get seven at most, of which up to three are large. Bidding for the medium-sized ones runs until 4 February. Up to 10 billion euros in European and national money is intended for the whole plan; at least 20 billion is expected from companies. We found no new decision on the AI Act since yesterday."
+  },
+  "sources": [
+   {
+    "name": "EuroHPC (aanbesteding)",
+    "url": "https://www.eurohpc-ju.europa.eu/call-tenders-selection-artificial-intelligence-gigafactory-consortia-and-establishment-ai_en"
+   },
+   {
+    "name": "Europese Commissie (plan AI-gigafabrieken)",
+    "url": "https://digital-strategy.ec.europa.eu/nl/news/eu-launches-ai-gigafactories-call-boost-europes-computing-capacity-and-unlock-more-eu30-billion"
+   },
+   {
+    "name": "Agence Europe",
+    "url": "https://agenceurope.eu/en/bulletin/article/13991/24/ai-gigafactories-eurohpc-postpones-tender-submission-deadline-to-30-december",
+    "official": false
+   },
+   {
+    "name": "MRKT3.0 (aantallen per ronde)",
+    "url": "https://mrkt30.com/eu-ai-gigafactories-bids-sites-backers/",
+    "official": false
+   }
+  ]
+ },
+ "figure": {
+  "value": {
+   "nl": "1,2 biljard",
+   "en": "1.2 quadrillion"
+  },
+  "text": {
+   "nl": "tokens per dag verwerkte AI in China eind november, een 1 met vijftien cijfers erachter. Tokens zijn de stukjes tekst, beeld of video waarmee AI werkt. In juni waren het er nog ongeveer 500 biljoen per dag. Dat komt volgens staatspersbureau Xinhua vooral door AI-agents en AI-video. Het zijn cijfers van de Chinese overheid.",
+   "en": "tokens a day were processed by AI in China at the end of November, a 1 followed by fifteen digits. Tokens are the pieces of text, image or video AI works with. In June it was still about 500 trillion a day. State news agency Xinhua puts the growth down mainly to AI agents and AI video. The figures come from the Chinese government."
+  },
+  "sources": [
+   {
+    "name": "Chinese databureau NDA (Chinees)",
+    "url": "https://www.nda.gov.cn/sjj/swdt/mtsy/1226/20261226205432829562291_pc.html"
+   },
+   {
+    "name": "AI.info",
+    "url": "https://ai.info/news/china-daily-ai-token-use-1-2-quadrillion",
+    "official": false
+   }
+  ]
+ },
+ "items": [
+  {
+   "section": "security",
+   "impact": "high",
+   "kicker": {
+    "nl": "Beveiliging · Citrix",
+    "en": "Security · Citrix"
+   },
+   "title": {
+    "nl": "Klantgegevens gestolen bij Citrix: vervang alle wachtwoorden en sleutels in Endpoint Management",
+    "en": "Customer data stolen at Citrix: replace all passwords and keys in Endpoint Management"
+   },
+   "text": {
+    "nl": "Met Citrix Endpoint Management beheren organisaties de telefoons en laptops van medewerkers. Op 24 december kopieerde een aanvaller gegevens uit de cloudversie: per klant bijvoorbeeld namen, e-mailadressen, telefoonnummers, locaties van apparaten en opgeslagen wachtwoorden en sleutels. Citrix raadt alle cloudklanten aan om die te vervangen, ook wie geen bericht kreeg. Wie de software zelf beheert (XenMobile Server), moet de nieuwste hotfix installeren, want ook daar vallen hackers aan.",
+    "en": "Organisations use Citrix Endpoint Management to manage employees' phones and laptops. On 24 December an attacker copied data from the cloud version: depending on the customer, names, email addresses, phone numbers, device locations and stored passwords and keys. Citrix advises all cloud customers to replace these, even those who were not contacted. Anyone running the software themselves (XenMobile Server) must install the latest hotfix, because hackers are attacking that too."
+   },
+   "status": {
+    "nl": "Bevestigd door Citrix op 28 december; het aantal getroffen klanten is niet bekendgemaakt, en van AI bij deze aanval is niets gemeld",
+    "en": "Confirmed by Citrix on 28 December; the number of affected customers has not been disclosed, and no role for AI in this attack has been reported"
+   },
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+     "official": false
+    }
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "section": "security",
+   "impact": "high",
+   "kicker": {
+    "nl": "Beveiliging · AI-agents",
+    "en": "Security · AI agents"
+   },
+   "title": {
+    "nl": "Lek met hoogste score in AI-agent van TikTok-moeder ByteDance, en updaten helpt niet",
+    "en": "Flaw with top severity score in AI agent from TikTok owner ByteDance, and updating does not help"
+   },
+   "text": {
+    "nl": "UI-TARS is gratis software waarmee AI een computer bedient. Bijbehorende servers staan standaard open voor het hele netwerk, zonder wachtwoord. Wie erbij kan, kan opdrachten uitvoeren en bestanden lezen. ByteDance repareerde de broncode in juli, maar zette de reparatie nooit in het pakket dat ontwikkelaars downloaden. Het project is in november stopgezet. Bij het onderdeel mcp-http-server was laatst nog 79 procent van de downloads per week kwetsbaar. Advies: verwijder de servers of zet de netwerktoegang uit.",
+    "en": "UI-TARS is free software that lets AI operate a computer. Its companion servers are open to the whole network by default, without a password. Anyone who can reach them can run commands and read files. ByteDance fixed the source code in July but never put the fix in the package developers download. The project was archived in November. For the component mcp-http-server, 79 percent of recent weekly downloads were still vulnerable. Advice: remove the servers or switch off network access."
+   },
+   "status": {
+    "nl": "Lek CVE-2026-81735, score 10 van 10; volgens beveiliger VulnCheck wordt het misbruikt, slachtoffers zijn niet bekend",
+    "en": "Flaw CVE-2026-81735, score 10 out of 10; security firm VulnCheck lists it as exploited, no victims are known"
+   },
+   "sources": [
+    {
+     "name": "Pluto Security (onderzoek)",
+     "url": "https://pluto.security/blog/cvss-10-in-bytedance"
+    },
+    {
+     "name": "Unite.AI",
+     "url": "https://www.unite.ai/pluto-security-details-exploited-command-execution-flaw-in-ui-tars/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Nederland · Gemeenten",
+    "en": "Netherlands · Municipalities"
+   },
+   "title": {
+    "nl": "Almelo liet Copilot bepalen wat een inwoner nodig had: één bord, één mes. Rechter haalt er een streep door",
+    "en": "Dutch town let Copilot decide what a resident needed: one plate, one knife. Judge throws it out"
+   },
+   "text": {
+    "nl": "Een man kreeg een eigen appartement en vroeg de gemeente Almelo om bijzondere bijstand voor de inrichting. De gemeente vond zijn aanvraag te vaag en liet AI-hulp Copilot uitwerken welke spullen hij nodig had. Daar hing de gemeente zelf tweedehandsprijzen aan: samen 67,35 euro, als lening. De rechter noemt dat 'naar menselijke maatstaven ontoereikend'. De gemeente had de man gewoon zelf moeten vragen wat hij bedoelde.",
+    "en": "A man was given his own apartment and asked the municipality of Almelo for special assistance to furnish it. The municipality found his request too vague and had AI assistant Copilot work out which items he needed. It then added second-hand prices itself: 67.35 euros in total, as a loan. The judge called that 'inadequate by human standards'. The municipality should simply have asked the man what he meant."
+   },
+   "status": {
+    "nl": "Uitspraak van de rechtbank Overijssel van 9 december, nu bekend geworden; Almelo moet met de man praten en opnieuw beslissen",
+    "en": "Ruling by the Overijssel district court of 9 December, reported this week; Almelo must talk to the man and decide again"
+   },
+   "sources": [
+    {
+     "name": "NOS",
+     "url": "https://nos.nl/artikel/2645813-almelo-vraagt-ai-om-advies-over-bijstand-en-vindt-een-vork-genoeg-rechter-grijpt-in",
+     "official": false
+    },
+    {
+     "name": "Security.NL",
+     "url": "https://www.security.nl/posting/967784/Rechter%2Btikt%2BAlmelo%2Bop%2Bvingers%2Bom%2BAI-inzet%2Bbij%2Bverzoek%2Bom%2Bbijzondere%2Bbijstand",
+     "official": false
+    },
+    {
+     "name": "AI Wereld",
+     "url": "https://aiwereld.nl/nieuws/almelo-copilot-bijzondere-bijstand-rechter-gesprek",
+     "official": false
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Rechtszaak · AI-veiligheid",
+    "en": "Lawsuit · AI safety"
+   },
+   "title": {
+    "nl": "Zeven onderzoekers onder ede: AI-bedrijven verlaagden de lat voor veiligheid",
+    "en": "Seven researchers under oath: AI companies lowered the bar on safety"
+   },
+   "text": {
+    "nl": "Vier Amerikaanse staten willen dat er pas krachtigere AI-modellen komen als een onafhankelijke controle ze veilig vindt. Ze klagen onder meer OpenAI, Anthropic en Meta aan. In die zaak liggen nu verklaringen van zeven huidige en vroegere onderzoekers. Volgens hen gingen nieuwe modellen soms voor op veiligheid. Zo zou Anthropic een model hebben uitgebracht ondanks zorgen van medewerkers, en zou OpenAI een incident met een ontsnapte AI-agent maar deels hebben onderzocht. Beide bedrijven spreken dat tegen.",
+    "en": "Four US states want more powerful AI models to be released only once an independent review finds them safe. They are suing OpenAI, Anthropic and Meta, among others. The case now includes statements from seven current and former researchers. They say new models sometimes took priority over safety. Anthropic allegedly released a model despite staff concerns, and OpenAI allegedly only partly investigated an incident with an escaped AI agent. Both companies dispute this."
+   },
+   "status": {
+    "nl": "Beweringen in een lopende rechtszaak; Reuters kon ze niet zelf controleren, en drie van de onderzoekers zijn door OpenAI ontslagen",
+    "en": "Allegations in an ongoing lawsuit; Reuters could not verify them, and three of the researchers were fired by OpenAI"
+   },
+   "sources": [
+    {
+     "name": "Reuters via Claims Journal",
+     "url": "https://www.claimsjournal.com/news/national/2026/12/29/342039.htm",
+     "official": false
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/openai-anthropic-researchers-safety-declarations",
+     "official": false
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "section": "security",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Beveiliging · Verenigde Staten",
+    "en": "Security · United States"
+   },
+   "title": {
+    "nl": "Amerikaanse staat Wyoming roept noodtoestand uit na cyberaanvallen met hulp van AI",
+    "en": "US state of Wyoming declares emergency after AI-assisted cyberattacks"
+   },
+   "text": {
+    "nl": "Bij aanvallen op computers van de staat zijn persoonsgegevens gestolen. Van wie en hoeveel, zegt Wyoming nog niet. De IT-baas van de staat zegt dat AI de aanvallers op 20 en 25 december hielp; hij wijst op de snelheid. De noodtoestand maakt extra hulp mogelijk: vijf militairen van de Nationale Garde en ongeveer zes mensen van de landelijke cyberdienst helpen mee. Ook andere Amerikaanse staten zijn deze maand aangevallen.",
+    "en": "Personal data was stolen in attacks on the state's computers. Wyoming is not yet saying whose data or how much. The state's IT chief says AI helped the attackers on 20 and 25 December, pointing to their speed. The emergency makes extra help possible: five National Guard members and about six people from the federal cyber agency are assisting. Other US states have also been attacked this month."
+   },
+   "status": {
+    "nl": "Noodtoestand getekend op 28 december; wie erachter zit, is niet bekend",
+    "en": "Emergency order signed on 28 December; it is not known who is behind the attacks"
+   },
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/wyoming-cyberattacks-state-of-emergency-national-guard",
+     "official": false
+    },
+    {
+     "name": "Cowboy State Daily",
+     "url": "https://cowboystatedaily.com/2026/12/28/personal-data-breached-in-wyo-cyber-attacks-national-guard-activates/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-28"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Privacy · PlayStation",
+    "en": "Privacy · PlayStation"
+   },
+   "title": {
+    "nl": "Sony mag gegevens van PlayStation-spelers gebruiken om AI te trainen",
+    "en": "Sony may use PlayStation players' data to train AI"
+   },
+   "text": {
+    "nl": "Dat staat in het nieuwe privacybeleid. Het geldt al sinds 29 september, maar spelers kregen er pas rond Kerst een mail over. In die mail staat niets over trainen. Welke gegevens Sony wil gebruiken en of het al begonnen is, is niet duidelijk. Een knop om AI-training uit te zetten is er niet. Spelers in Europa kunnen in sommige gevallen wel bezwaar maken, met een formulier op de site van Sony.",
+    "en": "This is in the new privacy policy. It has applied since 29 September, but players only received an email about it around Christmas. That email says nothing about training. It is unclear which data Sony wants to use and whether it has started. There is no button to switch off AI training. Players in Europe can object in some cases, using a form on Sony's website."
+   },
+   "status": {
+    "nl": "Staat in het privacybeleid van Sony; het bedrijf heeft nog niet op vragen van media gereageerd",
+    "en": "Stated in Sony's privacy policy; the company has not yet answered questions from the media"
+   },
+   "sources": [
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/playstation-privacy-policy-ai-training-no-opt-out",
+     "official": false
+    },
+    {
+     "name": "Gizmodo",
+     "url": "https://gizmodo.com/sony-playstation-ai-training-personal-information-2000857342",
+     "official": false
+    },
+    {
+     "name": "AI Wereld (instellingen op de PS5)",
+     "url": "https://aiwereld.nl/nieuws/sony-playstation-privacy-ai-training-ps5-instellingen",
+     "official": false
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Nederland · Camerabril",
+    "en": "Netherlands · Camera glasses"
+   },
+   "title": {
+    "nl": "Bartiméus: maak een aangepaste Meta-bril voor wie slecht ziet",
+    "en": "Dutch charity: make an adapted version of Meta's glasses for people with poor sight"
+   },
+   "text": {
+    "nl": "Sinds de uitspraak van 24 december mag Meta zijn camerabril niet meer aanbieden in Nederland. Dat raakt ook mensen die blind of slechtziend zijn. Zij gebruiken zo'n bril bijvoorbeeld om straatnamen te laten voorlezen of zelf boodschappen te doen. Het Bartiméus Fonds hoopt dat Meta een versie maakt die de privacy van omstanders beschermt. In de Tweede Kamer willen partijen weten wat het verbod betekent voor mensen die de bril al hebben. Teruggeven hoeft in elk geval niet.",
+    "en": "Since the ruling of 24 December, Meta may no longer offer its camera glasses in the Netherlands. That also affects people who are blind or partially sighted. They use the glasses to have street names read aloud, for example, or to do their own shopping. The Bartiméus Fonds hopes Meta will make a version that protects bystanders' privacy. In parliament, parties want to know what the ban means for people who already own the glasses. They do not have to return them, in any case."
+   },
+   "status": {
+    "nl": "Wens van het fonds en Kamervragen; de rechter maakte geen uitzondering en Meta gaat in hoger beroep",
+    "en": "A wish from the charity and questions in parliament; the court made no exception and Meta is appealing"
+   },
+   "sources": [
+    {
+     "name": "Computable",
+     "url": "https://www.computable.nl/2026/12/29/bartimeus-wil-uitzondering-op-verbod-meta-bril-voor-slechtzienden/",
+     "official": false
+    },
+    {
+     "name": "Oogvereniging",
+     "url": "https://www.oogvereniging.nl/nieuws/verkoopverbod-meta-bril-treft-blinden-en-slechtzienden/",
+     "official": false
+    },
+    {
+     "name": "AI Wereld (Kamervragen)",
+     "url": "https://aiwereld.nl/nieuws/meta-bril-al-gekocht-kamervragen-eigenaren-verkoopverbod",
+     "official": false
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "section": "rules",
+   "impact": "low",
+   "kicker": {
+    "nl": "Politiek · Verenigde Staten",
+    "en": "Politics · United States"
+   },
+   "title": {
+    "nl": "Amerikaans Congres wil vijf AI-topmannen horen over regels voor AI",
+    "en": "US Congress wants to hear five AI chiefs on rules for AI"
+   },
+   "text": {
+    "nl": "Op 9 februari staan Sam Altman (OpenAI), Dario Amodei (Anthropic), Sundar Pichai (Google), Mark Zuckerberg (Meta) en Elon Musk (SpaceX) op de lijst voor een hoorzitting in het Huis van Afgevaardigden. De Democraat Frank Pallone, die de commissie gaat leiden, wil van hen horen hoe het Congres regels voor AI kan maken.",
+    "en": "On 9 February, Sam Altman (OpenAI), Dario Amodei (Anthropic), Sundar Pichai (Google), Mark Zuckerberg (Meta) and Elon Musk (SpaceX) are listed for a hearing in the House of Representatives. Democrat Frank Pallone, who will chair the committee, wants to hear from them how Congress can set rules for AI."
+   },
+   "status": {
+    "nl": "Aangekondigd op 29 december; of alle vijf komen, staat er niet bij",
+    "en": "Announced on 29 December; it does not say whether all five will attend"
+   },
+   "sources": [
+    {
+     "name": "Commissie Energie en Handel (Democraten)",
+     "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos"
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "section": "business",
+   "impact": "low",
+   "kicker": {
+    "nl": "Robots · Thuis",
+    "en": "Robots · At home"
+   },
+   "title": {
+    "nl": "Eerste huisrobots NEO bezorgd, voorlopig alleen bij bekenden van de maker",
+    "en": "First NEO home robots delivered, for now only to people the maker knows"
+   },
+   "text": {
+    "nl": "Het bedrijf 1X levert zijn mensachtige robot nu aan vrienden en familie van het team in de omgeving van San Francisco. Zij hadden al een bestelling staan, krijgen een vroege versie en vertellen wat er beter kan. Vanaf 2027 volgen ontwikkelaars en komt Los Angeles erbij. Voor andere huishoudens is er nog geen datum.",
+    "en": "The company 1X is now delivering its humanoid robot to friends and family of the team in the San Francisco area. They already had an order in place, get an early version and report what could be better. Developers follow from 2027, when Los Angeles is added too. There is no date yet for other households."
+   },
+   "status": {
+    "nl": "Gemeld door 1X zelf op 29 december; hoeveel robots er zijn bezorgd, staat er niet bij",
+    "en": "Reported by 1X itself on 29 December; it does not say how many robots were delivered"
+   },
+   "sources": [
+    {
+     "name": "1X",
+     "url": "https://www.1x.tech/discover/1x-delivery-update"
+    }
+   ],
+   "date": "2026-12-29"
+  }
+ ],
+ "releases": {
+  "weekStart": "2026-12-23",
+  "list": [
+   {
+    "date": "2026-12-29",
+    "maker": "OpenBMB",
+    "name": {
+     "nl": "MiniCPM-o 5.5",
+     "en": "MiniCPM-o 5.5"
+    },
+    "text": {
+     "nl": "Open model dat live meekijkt en meeluistert terwijl het praat en taken uitvoert, in het Engels en Chinees. Voor ontwikkelaars, gratis te downloaden met een vrije Apache-licentie; draait volgens de maker ook op een iPad met M4-chip.",
+     "en": "Open model that watches and listens live while it talks and carries out tasks, in English and Chinese. For developers, free to download under a permissive Apache licence; the maker says it also runs on an iPad with an M4 chip."
+    },
+    "sources": [
+     {
+      "name": "OpenBMB (Hugging Face)",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+     },
+     {
+      "name": "OpenBMB (GitHub)",
+      "url": "https://github.com/OpenBMB/MiniCPM-o/blob/main/README.md"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-28",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "Live voorbeeld van iPhone- en iPad-apps in Codex Cloud",
+     "en": "Live iPhone and iPad app previews in Codex Cloud"
+    },
+    "text": {
+     "nl": "Toont een app die je laat bouwen meteen als werkend voorbeeld in de browser. Voor ChatGPT Plus, Pro en Business met toegang tot Codex Cloud.",
+     "en": "Shows an app you have built as a working preview in the browser. For ChatGPT Plus, Pro and Business with access to Codex Cloud."
+    },
+    "sources": [
+     {
+      "name": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-26",
+    "maker": "Ant Group",
+    "name": {
+     "nl": "Ling-3.3-flash",
+     "en": "Ling-3.3-flash"
+    },
+    "text": {
+     "nl": "Open model dat tekst, beeld en video begrijpt, met een contextvenster van 1 miljoen tokens en een vrije MIT-licentie. Voor ontwikkelaars en bedrijven met zware servers.",
+     "en": "Open model that understands text, images and video, with a context window of 1 million tokens and a permissive MIT licence. For developers and businesses with heavy-duty servers."
+    },
+    "sources": [
+     {
+      "name": "Ant Group (Hugging Face)",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+     },
+     {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "maker": "Tencent",
+    "name": {
+     "nl": "Hy4.1 flash",
+     "en": "Hy4.1 flash"
+    },
+    "text": {
+     "nl": "Open model dat tekst en beeld begrijpt, met een contextvenster van 1 miljoen tokens. Voor ontwikkelaars, te downloaden via Hugging Face; voor grote bedrijven gelden extra licentievoorwaarden.",
+     "en": "Open model that understands text and images, with a context window of 1 million tokens. For developers, to download from Hugging Face; extra licence terms apply to large companies."
+    },
+    "sources": [
+     {
+      "name": "Tencent (Hugging Face)",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "maker": "Z.ai",
+    "name": {
+     "nl": "GLM-5.4",
+     "en": "GLM-5.4"
+    },
+    "text": {
+     "nl": "Nieuw topmodel van het Chinese Z.ai, met openbare gewichten. Voor ontwikkelaars en bedrijven, via de API van Z.ai of te downloaden via Hugging Face.",
+     "en": "New flagship model from China's Z.ai, with open weights. For developers and businesses, through Z.ai's API or to download from Hugging Face."
+    },
+    "sources": [
+     {
+      "name": "Z.ai (Hugging Face)",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "maker": "Google",
+    "name": {
+     "nl": "Gemini Helium for Cyber",
+     "en": "Gemini Helium for Cyber"
+    },
+    "text": {
+     "nl": "Versie van Gemini Helium die lekken zoekt en reparaties voorstelt. Alleen voor goedgekeurde beveiligers in Googles Fairwind-programma.",
+     "en": "Version of Gemini Helium that finds vulnerabilities and drafts fixes. Only for approved defenders in Google's Fairwind Program."
+    },
+    "sources": [
+     {
+      "name": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+     },
+     {
+      "name": "The Decoder",
+      "url": "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-23",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "Geluid maken in ChatGPT en Codex",
+     "en": "Sound generation in ChatGPT and Codex"
+    },
+    "text": {
+     "nl": "Maakt geluidseffecten, achtergrondgeluid, instrumentale muziek en spraak op basis van tekst. Voor alle betaalde abonnementen, op het web en in de desktop-app.",
+     "en": "Creates sound effects, ambience, instrumental music and speech from text. For all paid plans, on the web and in the desktop app."
+    },
+    "sources": [
+     {
+      "name": "OpenAI",
+      "url": "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015"
+     }
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "nl": "Terwijl half Nederland aan het gourmetten was, liep een hacker rond in een testomgeving van Google. Met kopieën van code van twee Gemini-modellen ging hij of zij er weer vandoor. De ingang: een zwakke plek rond de inlog van één medewerker.\n\nOok in De AI Courant van vandaag:\n• Almelo liet Copilot bepalen wat een inwoner nodig had: één bord, één mes. De rechter haalt er een streep door\n• Klantgegevens gestolen bij Citrix: vervang alle wachtwoorden en sleutels in Endpoint Management\n• Zeven onderzoekers onder ede: AI-bedrijven verlaagden de lat voor veiligheid\n• Sony mag gegevens van PlayStation-spelers gebruiken om AI te trainen\n\nHet laatste AI-nieuws lees je dagelijks op De AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-30&utm_source=linkedin\n\n#AI #Gemini #cybersecurity #privacy",
+  "en": "While most of us were at the Christmas table, a hacker was wandering around one of Google's test environments, and left with copies of code from two Gemini models. The way in: a weakness involving one employee's login.\n\nAlso in today's AI Courant:\n• Dutch town let Copilot decide what a resident needed: one plate, one knife. The judge threw it out\n• Customer data stolen at Citrix: replace all passwords and keys in Endpoint Management\n• Seven researchers under oath: AI companies lowered the bar on safety\n• Sony may use PlayStation players' data to train AI\n\nRead the latest AI news every day in The AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-30&lang=en&utm_source=linkedin\n\n#AI #Gemini #cybersecurity #privacy"
+ }
+}
