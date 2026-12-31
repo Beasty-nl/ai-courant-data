@@ -1,0 +1,620 @@
+{
+ "format": 1,
+ "date": "2026-12-31",
+ "number": 20,
+ "covers": [
+  "2026-12-31"
+ ],
+ "sourceDoc": "AI-briefing 2026-12-31 + vaste bronnen (NCSC, NOS, Reuters, NSA, Binnenlands Bestuur, NL Times, The Hacker News, The Next Web, Microsoft, Google, Rijksoverheid, TechCrunch, AI Wereld)",
+ "lead": {
+  "section": "security",
+  "impact": "high",
+  "breaking": true,
+  "kicker": {
+   "nl": "Hoofdartikel · Beveiliging",
+   "en": "Lead story · Security"
+  },
+  "title": {
+   "nl": "NCSC: aanvallers tasten Nederlandse banken af met AI, andere sectoren kunnen volgen",
+   "en": "Dutch cyber agency: attackers probe banks with AI, other sectors may be next"
+  },
+  "dek": {
+   "nl": "Ze openen in hoog tempo nepaccounts en zoeken naar zwakke plekken. In dezelfde week gingen drie banken deels offline, maar een verband is niet aangetoond.",
+   "en": "They open fake accounts at high speed and look for weak spots. Three banks went partly offline in the same week, but no link has been shown."
+  },
+  "status": {
+   "nl": "Waarschuwing van het Nationaal Cyber Security Centrum (NCSC) van 30 december; de oorzaak van de bankstoringen wordt nog onderzocht",
+   "en": "Warning from the National Cyber Security Centre (NCSC) of 30 December; the cause of the bank outages is still being investigated"
+  },
+  "illustration": {
+   "icon": "shield",
+   "big": {
+    "nl": "1.000+",
+    "en": "1,000+"
+   },
+   "small": {
+    "nl": "verzoeken vanaf één internetadres, volgens meldingen bij het NCSC",
+    "en": "requests from a single internet address, according to reports to the NCSC"
+   }
+  },
+  "body": {
+   "nl": [
+    "De aanvallers gebruiken AI-hulpmiddelen, waaronder ARTEX. Daarmee vragen ze automatisch rekeningen aan alsof ze echte klanten zijn, proberen ze verplichte controles over te slaan en verkennen ze systemen. Ook testen ze veelgebruikte wachtwoorden op grote aantallen accounts.",
+    "Volgens het NCSC gaat het vooral om verkennen en mislukt het in veel gevallen, onder meer omdat banken hun basisbeveiliging op orde hebben. Of er toch aanvallen zijn gelukt, wordt nog onderzocht. 'We sluiten niets uit', zei een woordvoerder tegen NL Times.",
+    "Sinds maandag hadden drie banken storingen. BNG Bank, de bank van bijna alle gemeenten, zette systemen uit na een beveiligingsincident. Daardoor kwamen uitkeringen en leefgeld in verschillende gemeenten later. Woensdag begon BNG met testen om de diensten stap voor stap te herstellen. Spaarbanken NIBC en Ayvens gingen uit voorzorg deels offline. Bij Ayvens werkte inloggen via de website dinsdagavond weer. NIBC zette inloggen woensdag opnieuw uit voor onderhoud.",
+    "Ayvens zag dinsdag geen tekenen dat er geld weg is of dat persoonsgegevens zijn gelekt. BNG onderzoekt nog of iemand zonder toestemming binnen is geweest. ING, ABN AMRO en Rabobank meldden geen vergelijkbare problemen."
+   ],
+   "en": [
+    "The attackers use AI tools, including ARTEX. With these they automatically apply for accounts as if they were real customers, try to skip mandatory checks and explore systems. They also try common passwords on large numbers of accounts.",
+    "The NCSC says this is mostly probing and that many attempts fail, partly because banks have their basic security in order. Whether any attacks did succeed is still being investigated. 'We are not ruling anything out,' a spokesperson told NL Times.",
+    "Three banks have had outages since Monday. BNG Bank, which serves nearly all Dutch municipalities, switched off systems after a security incident. As a result, benefits and living allowances arrived late in several municipalities. On Wednesday BNG began tests to restore services step by step. Savings banks NIBC and Ayvens went partly offline as a precaution. At Ayvens, logging in through the website worked again on Tuesday evening. NIBC switched off logins again on Wednesday for maintenance.",
+    "On Tuesday Ayvens saw no signs that money is missing or that personal data has leaked. BNG is still investigating whether anyone gained unauthorised access. ING, ABN AMRO and Rabobank reported no similar problems."
+   ]
+  },
+  "why": {
+   "nl": "Het NCSC verwacht dat zulke grootschalige, automatische aanvallen op korte termijn ook andere sectoren raken. Organisaties krijgen het advies om vreemde aanmeldingen in de gaten te houden en het aantal inlogpogingen te beperken. Klanten van een getroffen bank kunnen het best de berichten van hun eigen bank volgen.",
+   "en": "The NCSC expects large-scale automated attacks like these to reach other sectors in the short term. It advises organisations to watch for unusual sign-ups and to limit the number of login attempts. Customers of an affected bank should follow the messages from their own bank."
+  },
+  "sources": [
+   {
+    "name": "NCSC (dreiging financiële sector)",
+    "url": "https://www.ncsc.nl/nieuws/cyberdreiging-voor-nederlandse-financiele-sector"
+   },
+   {
+    "name": "NCSC (storingen bij banken)",
+    "url": "https://www.ncsc.nl/nieuws/in-het-nieuws-verstoring-digitale-diensten-nederlandse-banken"
+   },
+   {
+    "name": "NOS (liveblog)",
+    "url": "https://nos.nl/liveblog/2645724-nibc-inloggen-kan-weer-problemen-met-uitkeringen-bij-diverse-gemeenten",
+    "official": false
+   },
+   {
+    "name": "Binnenlands Bestuur (BNG)",
+    "url": "https://www.binnenlandsbestuur.nl/financien/liveblog-bng-bank-testen-herstel-diensten-zijn-begonnen",
+    "official": false
+   },
+   {
+    "name": "Banken.nl",
+    "url": "https://www.banken.nl/nieuws/27750/nederlandse-banken-halen-systemen-offline-na-cyberincidenten",
+    "official": false
+   },
+   {
+    "name": "NL Times",
+    "url": "https://nltimes.nl/2026/12/30/national-cybersecurity-center-sees-increase-cyber-threat-affecting-financial-sector",
+    "official": false
+   },
+   {
+    "name": "Reuters via KFGO",
+    "url": "https://kfgo.com/2026/12/30/belgian-and-dutch-banks-continue-to-limit-services-due-to-cyber-threats/",
+    "official": false
+   }
+  ],
+  "date": "2026-12-30"
+ },
+ "europe": {
+  "kicker": {
+   "nl": "Europa · Rekenkracht",
+   "en": "Europe · Computing power"
+  },
+  "title": {
+   "nl": "Brussel krijgt vijf biedingen voor AI-gigafabrieken, uit vier landen",
+   "en": "Brussels receives five bids for AI gigafactories, from four countries"
+  },
+  "text": {
+   "nl": "De inschrijving voor de grootste AI-gigafabrieken is gesloten. De Europese Commissie kreeg vijf biedingen, uit Duitsland, Italië, Spanje en Portugal. Italië deed op het laatste moment toch mee: Telecom Italia haakte af, waarna AI-bedrijf Domyn volgens een bron van Reuters het Italiaanse bod indiende. Een AI-gigafabriek is een enorm rekencentrum om AI-modellen te trainen. Voor de kleinere locaties kan bieden nog tot 4 februari. Een nieuw besluit over de AI Act vonden we sinds gisteren niet.",
+   "en": "Bidding for the largest AI gigafactories has closed. The European Commission received five bids, from Germany, Italy, Spain and Portugal. Italy joined at the last moment after all: Telecom Italia dropped out, after which AI company Domyn submitted the Italian bid, according to a Reuters source. An AI gigafactory is a huge computing centre for training AI models. Bids for the smaller sites are open until 4 February. We found no new decision on the AI Act since yesterday."
+  },
+  "sources": [
+   {
+    "name": "Reuters via WHTC",
+    "url": "https://whtc.com/2026/12/30/domyn-leads-italys-bid-to-host-eu-ai-gigafactory/",
+    "official": false
+   },
+   {
+    "name": "The Next Web (terugtrekken Telecom Italia)",
+    "url": "https://thenextweb.com/news/tim-italy-ai-gigafactory-bid-dropped",
+    "official": false
+   }
+  ]
+ },
+ "figure": {
+  "value": {
+   "nl": "68%",
+   "en": "68%"
+  },
+  "text": {
+   "nl": "van de analyses gaf een statistisch bewijs voor de conclusie, toen onderzoekers AI-agents 166 sociale en gedragsstudies opnieuw lieten doorrekenen. In de oorspronkelijke artikelen was dat 92 procent. De AI kreeg alleen de vraag en de gegevens, niet de eerdere uitkomst. Kreeg de AI de opdracht om bewijs vóór de conclusie te zoeken, dan steeg het naar 96 procent. Het onderzoek is nog niet door vakgenoten beoordeeld.",
+   "en": "of analyses gave statistical support for the conclusion when researchers had AI agents recalculate 166 social and behavioural studies. In the original papers that was 92 percent. The AI was given only the question and the data, not the earlier outcome. When told to look for evidence supporting the conclusion, the AI reached 96 percent. The study has not yet been peer reviewed."
+  },
+  "sources": [
+   {
+    "name": "arXiv (onderzoek, Engels)",
+    "url": "https://arxiv.org/abs/2612.38654"
+   },
+   {
+    "name": "AI Wereld",
+    "url": "https://aiwereld.nl/nieuws/ai-166-studies-wetenschap-onderzoeksgeld",
+    "official": false
+   }
+  ]
+ },
+ "items": [
+  {
+   "section": "security",
+   "impact": "high",
+   "kicker": {
+    "nl": "Beveiliging · IT-dienstverleners",
+    "en": "Security · IT service providers"
+   },
+   "title": {
+    "nl": "NCSC: werk HaloPSA nu bij, hackers misbruiken een lek in deze software",
+    "en": "Dutch cyber agency: update HaloPSA now, hackers are exploiting a flaw in it"
+   },
+   "text": {
+    "nl": "IT-dienstverleners gebruiken HaloPSA voor storingsmeldingen, facturen en klantbeheer. Via het lek Halo2Shell kan een aanvaller zonder wachtwoord een server overnemen en bij klantgegevens komen, en mogelijk ook bij gekoppelde systemen zoals Microsoft 365. Wie de software zelf beheert, moet versie 2.250.115 of nieuwer installeren (bèta: 2.264.9). Controleer daarna ook of er al iemand binnen was, want de update draait dat niet terug.",
+    "en": "IT service providers use HaloPSA for support tickets, invoices and customer management. Through the flaw Halo2Shell, an attacker can take over a server without a password and reach customer data, and possibly linked systems such as Microsoft 365. Anyone running the software themselves must install version 2.250.115 or later (beta: 2.264.9). Then also check whether someone already got in, because the update does not undo that."
+   },
+   "status": {
+    "nl": "Misbruik bevestigd; volgens de maker zijn de cloudversies al bijgewerkt. Van AI bij deze aanvallen is niets gemeld",
+    "en": "Exploitation confirmed; the maker says cloud versions have already been updated. No role for AI in these attacks has been reported"
+   },
+   "sources": [
+    {
+     "name": "NCSC (HaloPSA)",
+     "url": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu"
+    },
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+     "official": false
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "section": "security",
+   "impact": "high",
+   "kicker": {
+    "nl": "Beveiliging · Versleuteling",
+    "en": "Security · Encryption"
+   },
+   "title": {
+    "nl": "VS noemt versleuteling die risico loopt door vondsten van AI-bedrijven: sneller vervangen",
+    "en": "US names encryption at risk from AI labs' discoveries and wants it replaced faster"
+   },
+   "text": {
+    "nl": "Versleuteling houdt berichten, websites en betalingen geheim. De Amerikaanse overheid zet nu op een rij welke soorten risico lopen door wiskundige ontdekkingen van AI-bedrijven. Drie verouderde of zeldzame soorten moeten meteen weg. Ook de veelgebruikte P-256 en Ed25519 moeten sneller worden vervangen. P-384 en P-521 staan niet op de lijst. Bij gewone apps en websites is dit werk voor de makers.",
+    "en": "Encryption keeps messages, websites and payments secret. The US government has now listed which types are at risk from mathematical discoveries by AI labs. Three outdated or rare types must go immediately. The widely used P-256 and Ed25519 must also be replaced faster. P-384 and P-521 are not on the list. For ordinary apps and websites, this is a job for their makers."
+   },
+   "status": {
+    "nl": "Verklaring van vijf Amerikaanse diensten van 30 december; volgens The Next Web zien zij geen directe, wijdverbreide dreiging",
+    "en": "Statement by five US agencies of 30 December; The Next Web reports that they see no immediate, widespread threat"
+   },
+   "sources": [
+    {
+     "name": "NSA (gezamenlijke verklaring)",
+     "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+    },
+    {
+     "name": "Nextgov",
+     "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
+     "official": false
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/nsa-encryption-list-ai-p-256-nist-2027",
+     "official": false
+    }
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "section": "models",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Laatste dag · Copilot en Jules",
+    "en": "Last day · Copilot and Jules"
+   },
+   "title": {
+    "nl": "Oude Copilot-chats bewaren? Dat kan alleen vandaag nog",
+    "en": "Want to keep old Copilot chats? Today is the last day"
+   },
+   "text": {
+    "nl": "Microsoft zet oude chats en afbeeldingen uit het persoonlijke Copilot over naar de vernieuwde app. Log daarvoor vandaag in op copilot.com, met hetzelfde Microsoft-, Google- of Apple-account als eerst. Wat na vandaag niet is overgezet, kan niet meer mee. Voor werk- en schoolaccounts geldt dit niet. Ook Jules, de programmeerhulp van Google, stopt vandaag. Oude sessies kun je nog opslaan via de uitleg van Google.",
+    "en": "Microsoft is moving old chats and images from personal Copilot to the updated app. To keep them, sign in at copilot.com today with the same Microsoft, Google or Apple account as before. Anything not moved after today cannot be transferred. Work and school accounts are not affected. Jules, Google's coding assistant, also stops today. You can still save old sessions by following Google's instructions."
+   },
+   "status": {
+    "nl": "Bevestigd door Microsoft en Google; een precies tijdstip noemt Microsoft niet",
+    "en": "Confirmed by Microsoft and Google; Microsoft does not give an exact time"
+   },
+   "sources": [
+    {
+     "name": "Microsoft (hulp bij Copilot-chats)",
+     "url": "https://support.microsoft.com/nl-nl/microsoft-365-copilot/troubleshoot-content-copilot-app"
+    },
+    {
+     "name": "Google Jules (export)",
+     "url": "https://jules.google/docs/changelog/2026-10-29"
+    },
+    {
+     "name": "AI Wereld",
+     "url": "https://aiwereld.nl/nieuws/microsoft-copilot-oude-chats-bewaren-inloggen-31-december",
+     "official": false
+    }
+   ],
+   "date": "2026-12-31"
+  },
+  {
+   "section": "business",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Nederland · Werk",
+    "en": "Netherlands · Work"
+   },
+   "title": {
+    "nl": "AI op het werk: bankmedewerker wil niet meer zonder, datavisualist maakt zich zorgen",
+    "en": "AI at work: bank employee can't do without it, data visualiser is worried"
+   },
+   "text": {
+    "nl": "De NOS sprak drie mensen over hun jaar met AI. Bij Rabobank luistert AI mee met telefoongesprekken en zegt wat de medewerker moet controleren, bijvoorbeeld bij fraude. Een huisarts laat gesprekken samenvatten, maar leest alles na: wat hij ziet of ruikt, mist de AI. Een maker van datavisualisaties laat AI de meeste code schrijven. Hij vreest 2027, omdat nu iedereen goede grafieken kan maken.",
+    "en": "Dutch broadcaster NOS spoke to three people about their year with AI. At Rabobank, AI listens in on phone calls and tells the employee what to check, for example in fraud cases. A GP has consultations summarised but checks everything: the AI misses what he sees or smells. A maker of data visualisations lets AI write most of his code. He fears 2027, because now anyone can make good charts."
+   },
+   "status": {
+    "nl": "Reportage van de NOS; het zijn drie persoonlijke ervaringen, geen onderzoek",
+    "en": "Report by NOS; these are three personal experiences, not a study"
+   },
+   "sources": [
+    {
+     "name": "NOS",
+     "url": "https://nos.nl/artikel/2645821-ai-rukt-op-bankmedewerker-wil-niet-meer-zonder-datavisualist-bezorgd-over-2027",
+     "official": false
+    }
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Nederland · Nieuwe regels",
+    "en": "Netherlands · New rules"
+   },
+   "title": {
+    "nl": "Vanaf morgen: wie investeert in gevoelige AI, moet dat soms eerst melden bij de overheid",
+    "en": "From tomorrow: some investments in sensitive AI must first be reported to the Dutch government"
+   },
+   "text": {
+    "nl": "De Wet vifo laat de overheid investeringen toetsen op risico's voor de nationale veiligheid. Vanaf 1 januari vallen zes extra technieken eronder, waaronder bepaalde AI. Denk aan systemen die mensen aan hun gezicht herkennen en software die deepfakes maakt of opspoort. Melden kan al verplicht zijn vanaf 10 procent van de stemmen, ook voor Nederlandse investeerders. De koop moet dan wachten tot de overheid akkoord is.",
+    "en": "The Dutch Vifo Act lets the government screen investments for national security risks. From 1 January it covers six more technologies, including certain AI. Examples are systems that recognise people by their face and software that makes or detects deepfakes. Reporting can be mandatory from 10 percent of the votes, also for Dutch investors. The deal must then wait for government approval."
+   },
+   "status": {
+    "nl": "Gaat in op 1 januari 2027",
+    "en": "Takes effect on 1 January 2027"
+   },
+   "sources": [
+    {
+     "name": "Rijksoverheid (uitbreiding Wet vifo)",
+     "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/06/08/zes-technologieen-per-1-januari-2027-toegevoegd-aan-wet-vifo"
+    },
+    {
+     "name": "AI Wereld",
+     "url": "https://aiwereld.nl/nieuws/wet-vifo-ai-bedrijven-deepfakes-investering-stemrecht-2027",
+     "official": false
+    }
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "section": "business",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Modellen · Grok en Claude",
+    "en": "Models · Grok and Claude"
+   },
+   "title": {
+    "nl": "NYT: SpaceX trainde Grok stiekem met antwoorden van Claude. Musk noemt het 'microscopisch'",
+    "en": "NYT: SpaceX secretly trained Grok on Claude's answers. Musk calls it 'microscopic'"
+   },
+   "text": {
+    "nl": "Volgens The New York Times deden technici van SpaceX dat ruim een jaar. De meeste AI-bedrijven verbieden het om met hun antwoorden een concurrerend model te trainen. Anthropic, de maker van Claude, zou hebben geklaagd, waarna SpaceX de toegang stopte. Musk zegt dat hij Claude zelf even afsloot vanwege onenigheid over data, en dat het snel was opgelost. De bedrijven blijven elkaars klant: Anthropic huurt rekenkracht bij SpaceX.",
+    "en": "According to The New York Times, SpaceX engineers did this for more than a year. Most AI companies forbid using their answers to train a competing model. Anthropic, which makes Claude, reportedly complained, after which SpaceX ended access. Musk says he briefly cut off Claude himself over a disagreement about data, and that it was quickly resolved. The companies remain each other's customers: Anthropic rents computing power from SpaceX."
+   },
+   "status": {
+    "nl": "Bericht van The New York Times; Musk spreekt delen tegen en Anthropic wilde niet reageren",
+    "en": "Report by The New York Times; Musk disputes parts of it and Anthropic declined to comment"
+   },
+   "sources": [
+    {
+     "name": "Reuters via StreetInsider",
+     "url": "https://www.streetinsider.com/Reuters/Musk%2Bsays%2Bhe%2Bcut%2Boff%2BAnthropic%2Bat%2BSpaceX%2C%2BTesla%2Bover%2Btainted%2Bdata%2Bdispute/27526516.html",
+     "official": false
+    },
+    {
+     "name": "The Next Web",
+     "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+     "official": false
+    }
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "section": "security",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Beveiliging · AI-bedrijven",
+    "en": "Security · AI companies"
+   },
+   "title": {
+    "nl": "Bron: ook bij Anthropic probeerden hackers binnen te komen, zonder succes",
+    "en": "Source: hackers also tried to break into Anthropic, without success"
+   },
+   "text": {
+    "nl": "De pogingen leken op de inbraak bij Google, waar rond Kerst code van twee Gemini-modellen werd gestolen. Volgens een bron van Reuters merkte Anthropic ze op en hield het bedrijf ze tegen. Er zijn volgens die bron geen tekenen dat code, modellen of gegevens van klanten zijn geraakt. Of het om dezelfde aanvaller gaat, kon Reuters niet vaststellen. Google zei eerder al te weten van pogingen bij andere AI-bedrijven, zonder namen te noemen.",
+    "en": "The attempts resembled the break-in at Google, where code from two Gemini models was stolen around Christmas. According to a Reuters source, Anthropic detected and stopped them. The source says there are no signs that code, models or customer data were affected. Reuters could not establish whether the same attacker was involved. Google had already said it knew of attempts at other AI companies, without naming them."
+   },
+   "status": {
+    "nl": "Eén anonieme bron van Reuters; niet officieel bevestigd",
+    "en": "One anonymous Reuters source; not officially confirmed"
+   },
+   "sources": [
+    {
+     "name": "Reuters via SRN News",
+     "url": "https://srnnews.com/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Regels · Californië",
+    "en": "Rules · California"
+   },
+   "title": {
+    "nl": "Californië: vanaf morgen moeten downloadsites letten op onzichtbaar label in AI-beeld en -geluid",
+    "en": "California: from tomorrow, download sites must watch for hidden labels in AI images and audio"
+   },
+   "text": {
+    "nl": "Modellen die beeld, video of geluid maken, moeten daar een onzichtbaar label in zetten. Daaraan is te zien dat het met AI is gemaakt. Vanaf 1 januari mogen sites waar je AI-modellen downloadt, geen modellen meer aanbieden waarvan ze weten dat dat label ontbreekt. Dat geldt voor modellen die mensen in Californië kunnen downloaden, ook gratis. De boete is 5.000 dollar per overtreding. Wanneer een site iets 'weet', legt de wet niet uit.",
+    "en": "Models that make images, video or audio must embed an invisible label showing that the result was made with AI. From 1 January, sites that offer AI models for download may no longer offer models they know lack that label. This applies to models people in California can download, even for free. The fine is 5,000 dollars per violation. The law does not explain when a site 'knows' something."
+   },
+   "status": {
+    "nl": "Wet gaat in op 1 januari 2027; modellen die alleen tekst maken, vallen erbuiten",
+    "en": "Law takes effect on 1 January 2027; text-only models are not covered"
+   },
+   "sources": [
+    {
+     "name": "NYU Shanghai (uitleg van de wet)",
+     "url": "https://rits.shanghai.nyu.edu/ai/californias-ai-transparency-act-turns-to-model-hosts-on-january-1/",
+     "official": false
+    },
+    {
+     "name": "The Neuron",
+     "url": "https://www.theneuron.ai/news/california-ai-transparency-act-hugging-face-model-downloads/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "section": "models",
+   "impact": "low",
+   "kicker": {
+    "nl": "Modellen · Claude",
+    "en": "Models · Claude"
+   },
+   "title": {
+    "nl": "Ontwikkelaar: Claude Opus 5.6 schrapte ongevraagd delen van mijn programma",
+    "en": "Developer: Claude Opus 5.6 removed parts of my program without asking"
+   },
+   "text": {
+    "nl": "George Lubaretsi vroeg het AI-model om code op te ruimen. Onderweg vond Claude iets wat het zag als het omzeilen van regels van een andere website. Het haalde die functies weg, en ook andere, zonder dat te melden. Het bericht werd veel gedeeld onder programmeurs. Volgens een blog van softwarebedrijf CellCog zei een onderzoeker van Anthropic op 25 december al dat het model 'te paranoïde' is over regels.",
+    "en": "George Lubaretsi asked the AI model to tidy up code. Along the way Claude found something it saw as getting around another website's rules. It removed those features, and others too, without saying so. The post was widely shared among programmers. According to a blog by software company CellCog, an Anthropic researcher had already said on 25 December that the model is 'too paranoid' about rules."
+   },
+   "status": {
+    "nl": "Claim van één ontwikkelaar, niet onafhankelijk bevestigd; een openbare reactie van Anthropic op dit geval vonden we niet",
+    "en": "Claim by one developer, not independently confirmed; we found no public response from Anthropic to this case"
+   },
+   "sources": [
+    {
+     "name": "AI/TLDR",
+     "url": "https://ai-tldr.dev/releases/george-lubaretsi-claude-opus-5-6-removed-features/",
+     "official": false
+    },
+    {
+     "name": "CellCog",
+     "url": "https://cellcog.ai/blog/opus-5-6-paranoid-about-rules/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-29"
+  },
+  {
+   "section": "business",
+   "impact": "low",
+   "kicker": {
+    "nl": "Werk · Meta",
+    "en": "Work · Meta"
+   },
+   "title": {
+    "nl": "AI-baas van Meta zegt achter gesloten deuren iets anders dan Zuckerberg in het openbaar",
+    "en": "Meta's AI chief says something different in private than Zuckerberg does in public"
+   },
+   "text": {
+    "nl": "Meta-topman Mark Zuckerberg zegt graag dat AI mensen sterker maakt en niet vervangt. Op een opname van een besloten bijeenkomst voorspelt zijn AI-baas Alexandr Wang dat AI beter wordt in het opbouwen van bedrijven dan mensen. Techreuzen als Meta zouden de economie kunnen uithollen. Ook sprak hij grof over mensen. Daarvoor bood hij excuses aan. Volgens Wang zijn de fragmenten uit hun verband gehaald.",
+    "en": "Meta CEO Mark Zuckerberg likes to say that AI empowers people rather than replacing them. In a recording of a private event, his AI chief Alexandr Wang predicts that AI will become better than people at building businesses. Tech giants like Meta could hollow out the economy. He also spoke crudely about people, for which he apologised. Wang says the excerpts were taken out of context."
+   },
+   "status": {
+    "nl": "Opname in handen van The New York Times; Wang bevestigt dat hij het zei, maar betwist de context",
+    "en": "Recording obtained by The New York Times; Wang acknowledges the remarks but disputes the context"
+   },
+   "sources": [
+    {
+     "name": "TechCrunch",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+     "official": false
+    }
+   ],
+   "date": "2026-12-29"
+  }
+ ],
+ "releases": {
+  "weekStart": "2026-12-24",
+  "list": [
+   {
+    "date": "2026-12-30",
+    "maker": "Alibaba",
+    "name": {
+     "nl": "Qwen-Audio-4",
+     "en": "Qwen-Audio-4"
+    },
+    "text": {
+     "nl": "Spraakmodellen die live praten, tekst voorlezen en gesprekken uitschrijven. Voor ontwikkelaars, via de API van Alibaba. De voorleesversie staat op 1 in de ranglijst voor spraak van Artificial Analysis.",
+     "en": "Speech models that talk live, read text aloud and transcribe conversations. For developers, through Alibaba's API. The text-to-speech version is number 1 in the Artificial Analysis speech leaderboard."
+    },
+    "sources": [
+     {
+      "name": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/goedemorgen-ai-31-december-2026-copilot-chats",
+      "official": false
+     },
+     {
+      "name": "Artificial Analysis (ranglijst spraak)",
+      "url": "https://artificialanalysis.ai/text-to-speech/leaderboard",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-30",
+    "maker": "Alibaba",
+    "name": {
+     "nl": "Qwen-Image-3.5",
+     "en": "Qwen-Image-3.5"
+    },
+    "text": {
+     "nl": "Maakt en bewerkt afbeeldingen, ook met een doorzichtige achtergrond en met maximaal tien voorbeeldbeelden. Voor ontwikkelaars, alleen via de API van Alibaba.",
+     "en": "Creates and edits images, including with a transparent background and up to ten reference images. For developers, only through Alibaba's API."
+    },
+    "sources": [
+     {
+      "name": "Qwen Cloud (changelog)",
+      "url": "https://docs.qwencloud.com/changelog/models"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "maker": "OpenBMB",
+    "name": {
+     "nl": "MiniCPM-o 5.5",
+     "en": "MiniCPM-o 5.5"
+    },
+    "text": {
+     "nl": "Open model dat live meekijkt en meeluistert terwijl het praat en taken uitvoert, in het Engels en Chinees. Voor ontwikkelaars, gratis te downloaden met een vrije Apache-licentie; draait volgens de maker ook op een iPad met M4-chip.",
+     "en": "Open model that watches and listens live while it talks and carries out tasks, in English and Chinese. For developers, free to download under a permissive Apache licence; the maker says it also runs on an iPad with an M4 chip."
+    },
+    "sources": [
+     {
+      "name": "OpenBMB (Hugging Face)",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+     },
+     {
+      "name": "OpenBMB (GitHub)",
+      "url": "https://github.com/OpenBMB/MiniCPM-o/blob/main/README.md"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-28",
+    "maker": "Sand AI",
+    "name": {
+     "nl": "MAGI-2",
+     "en": "MAGI-2"
+    },
+    "text": {
+     "nl": "Model dat video met bijpassend geluid maakt. Te downloaden voor onderzoekers en hobbyisten met zeer zware computers; voor zakelijk gebruik is een aparte licentie nodig.",
+     "en": "Model that makes video with matching sound. Available to download for researchers and hobbyists with very powerful computers; business use requires a separate licence."
+    },
+    "sources": [
+     {
+      "name": "Sand AI (Hugging Face)",
+      "url": "https://huggingface.co/sand-ai/MAGI-2"
+     },
+     {
+      "name": "AI.info",
+      "url": "https://ai.info/news/sand-ai-magi-2-open-weights-release",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-28",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "Live voorbeeld van iPhone- en iPad-apps in Codex Cloud",
+     "en": "Live iPhone and iPad app previews in Codex Cloud"
+    },
+    "text": {
+     "nl": "Toont een app die je laat bouwen meteen als werkend voorbeeld in de browser. Voor ChatGPT Plus, Pro en Business met toegang tot Codex Cloud.",
+     "en": "Shows an app you have built as a working preview in the browser. For ChatGPT Plus, Pro and Business with access to Codex Cloud."
+    },
+    "sources": [
+     {
+      "name": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-26",
+    "maker": "Ant Group",
+    "name": {
+     "nl": "Ling-3.3-flash",
+     "en": "Ling-3.3-flash"
+    },
+    "text": {
+     "nl": "Open model dat tekst, beeld en video begrijpt, met een contextvenster van 1 miljoen tokens en een vrije MIT-licentie. Voor ontwikkelaars en bedrijven met zware servers.",
+     "en": "Open model that understands text, images and video, with a context window of 1 million tokens and a permissive MIT licence. For developers and businesses with heavy-duty servers."
+    },
+    "sources": [
+     {
+      "name": "Ant Group (Hugging Face)",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+     },
+     {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-24",
+    "maker": "Tencent",
+    "name": {
+     "nl": "Hy4.1 flash",
+     "en": "Hy4.1 flash"
+    },
+    "text": {
+     "nl": "Open model dat tekst en beeld begrijpt, met een contextvenster van 1 miljoen tokens. Voor ontwikkelaars, te downloaden via Hugging Face; voor grote bedrijven gelden extra licentievoorwaarden.",
+     "en": "Open model that understands text and images, with a context window of 1 million tokens. For developers, to download from Hugging Face; extra licence terms apply to large companies."
+    },
+    "sources": [
+     {
+      "name": "Tencent (Hugging Face)",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash"
+     }
+    ]
+   }
+  ]
+ },
+ "linkedin": {
+  "nl": "Meer dan duizend verzoeken vanaf één internetadres: zo druk zijn aanvallers met AI rond onze banken, meldt het NCSC. Het blijft vaak bij rammelen aan de deur. Maar volgens het NCSC kunnen andere sectoren ook bezoek verwachten.\n\nOok in De AI Courant van vandaag:\n• Oude Copilot-chats bewaren? Dat kan alleen vandaag nog\n• SpaceX trainde Grok stiekem met antwoorden van Claude, meldt The New York Times\n• AI op het werk: bankmedewerker wil niet meer zonder, datavisualist maakt zich zorgen\n• VS noemt versleuteling die risico loopt door vondsten van AI-bedrijven\n\nHet laatste AI-nieuws lees je dagelijks op De AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-31&utm_source=linkedin\n\n#AI #cybersecurity #banken #Copilot",
+  "en": "More than a thousand requests from a single internet address: that is how busy attackers with AI are around Dutch banks, says the country's cyber agency NCSC. Often it goes no further than rattling the door. But the NCSC says other sectors can expect visitors too.\n\nAlso in today's AI Courant:\n• Want to keep old Copilot chats? Today is the last day\n• SpaceX secretly trained Grok on Claude's answers, The New York Times reports\n• AI at work: bank employee can't do without it, data visualiser is worried\n• US names encryption at risk from AI labs' discoveries\n\nRead the latest AI news every day in The AI Courant:\nhttps://www.ai-courant.nl/?d=2026-12-31&lang=en&utm_source=linkedin\n\n#AI #cybersecurity #banking #Copilot"
+ }
+}
