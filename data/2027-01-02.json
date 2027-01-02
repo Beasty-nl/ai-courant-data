@@ -1,0 +1,832 @@
+{
+ "format": 1,
+ "date": "2027-01-02",
+ "number": 22,
+ "covers": [
+  "2027-01-01",
+  "2027-01-02"
+ ],
+ "sourceDoc": "AI-briefing 2027-01-02 + vaste bronnen",
+ "lead": {
+  "section": "security",
+  "impact": "high",
+  "breaking": false,
+  "kicker": {
+   "nl": "Cyberdreiging · Banken",
+   "en": "Cyber threat · Banks"
+  },
+  "title": {
+   "nl": "Rabobank beperkt spaarrekeningen om cyberdreiging, ruim 200 Italiaanse banken offline tot maandag",
+   "en": "Rabobank restricts savings accounts over cyber threat, more than 200 Italian banks offline until Monday"
+  },
+  "dek": {
+   "nl": "Klanten van Rabobank kunnen even geen spaarrekening openen, wijzigen of sluiten. Bij hun geld kunnen ze wel. In Italië ligt online bankieren stil na een aanval waarbij volgens het getroffen bedrijf AI is gebruikt.",
+   "en": "Rabobank customers temporarily cannot open, change or close a savings account. They can still reach their money. In Italy online banking is down after an attack in which, according to the company hit, AI was used."
+  },
+  "status": {
+   "nl": "Maatregelen bevestigd door de banken; of de aanvallen met elkaar te maken hebben, is niet bekend",
+   "en": "Measures confirmed by the banks; whether the attacks are connected is not known"
+  },
+  "illustration": {
+   "icon": "lock",
+   "big": {
+    "nl": "223 banken",
+    "en": "223 banks"
+   },
+   "small": {
+    "nl": "gebruiken de systemen van het Italiaanse IT-bedrijf CSE, dat rond Kerst werd aangevallen",
+    "en": "use the systems of Italian IT company CSE, which was attacked around Christmas"
+   }
+  },
+  "image": "bank",
+  "body": {
+   "nl": [
+    "Rabobank maakte de beperking op nieuwjaarsdag bekend, uit voorzorg vanwege \"aanhoudende cyberdreigingen\". Geld opnemen en bijstorten op een spaarrekening kan nog gewoon. Hoe lang de maatregel duurt, zegt de bank niet. Eerder deze week meldde Rabobank nog geen last te hebben van de problemen bij andere banken.",
+    "Bij NIBC is het spaarplatform opnieuw offline. ASN Bank neemt even geen nieuwe klanten aan. BNG Bank, de bank van bijna alle gemeenten, blijft zeker tot maandag verstoord. Volgens BNG is voor alle bekende klanten met dringende betalingen, zoals uitkeringen, een andere oplossing gevonden.",
+    "In Italië is de storing veel groter. IT-bedrijf CSE, dat de systemen van 223 banken beheert, werd rond Kerst aangevallen. Ongeveer vijf miljoen klanten konden toen niet online bankieren. Nu liggen de onlinediensten stil voor onderhoud, tot maandag 4 januari om 7.00 uur. Volgens de topman van CSE gebruikten de aanvallers AI en is er geen geld of klantinformatie gestolen.",
+    "De Nederlandsche Bank heeft nog geen gezamenlijke oorzaak gevonden, maar zegt dat AI wel een rol lijkt te spelen: aanvallers vinden en misbruiken zwakke plekken daarmee sneller. Of dat ook voor Rabobank geldt, is niet bekend. Er zijn volgens DNB geen aanwijzingen dat het betalingsverkeer breder verstoord raakt."
+   ],
+   "en": [
+    "Rabobank announced the restriction on New Year's Day, as a precaution because of \"persistent cyber threats\". Withdrawing and depositing savings still works as usual. The bank does not say how long the measure will last. Earlier this week Rabobank said it was not affected by the problems at other banks.",
+    "At NIBC the savings platform is offline again. ASN Bank is temporarily not accepting new customers. BNG Bank, which serves nearly all Dutch municipalities, will remain disrupted until at least Monday. BNG says another solution has been found for all known customers with urgent payments, such as benefits.",
+    "In Italy the outage is much larger. IT company CSE, which runs the systems of 223 banks, was attacked around Christmas. About five million customers were then unable to bank online. Online services are now down for maintenance until 7 a.m. on Monday 4 January. According to the head of CSE, the attackers used AI and no money or customer data was stolen.",
+    "The Dutch central bank (DNB) has not yet found a common cause, but says AI does appear to play a role: it lets attackers find and exploit weak spots faster. Whether that also applies to Rabobank is not known. DNB sees no signs of wider disruption to payments."
+   ]
+  },
+  "why": {
+   "nl": "Eén aanval op een gedeelde IT-leverancier kan honderden banken tegelijk raken. DNB raadt aan om een tweede betaalmiddel bij de hand te houden en alleen de officiële kanalen van je bank te volgen. Het algemene advies is genoeg contant geld voor 72 uur: 70 euro per volwassene en 30 euro per kind.",
+   "en": "One attack on a shared IT supplier can hit hundreds of banks at once. DNB advises keeping a second means of payment at hand and following only your bank's official channels. The general advice is enough cash for 72 hours: 70 euros per adult and 30 euros per child."
+  },
+  "sources": [
+   {
+    "name": "NL Times (Rabobank en NIBC)",
+    "url": "https://nltimes.nl/2027/01/01/rabobank-limits-savings-services-nibc-takes-platform-offline-amid-cyber-threat",
+    "official": false
+   },
+   {
+    "name": "Newsbit (verklaring Rabobank)",
+    "url": "https://newsbit.nl/welke-bank-is-de-volgende-cyberdreiging-treft-nu-rabobank/",
+    "official": false
+   },
+   {
+    "name": "DNB (cyberincidenten bij banken)",
+    "url": "https://www.dnb.nl/algemeen-nieuws/nieuws-2026/dnb-werkt-nauw-samen-met-betrokken-partijen-bij-cyberincidenten"
+   },
+   {
+    "name": "Binnenlands Bestuur (BNG Bank)",
+    "url": "https://www.binnenlandsbestuur.nl/financien/liveblog-bng-bank-nog-geen-dienstverlening-voor-maandag",
+    "official": false
+   },
+   {
+    "name": "The Record (banken in Europa)",
+    "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+    "official": false
+   },
+   {
+    "name": "Newsweek (Italiaanse banken)",
+    "url": "https://www.newsweek.com/italian-banks-face-four-day-online-service-shutdown-amid-cyberattack-fears-12905139",
+    "official": false
+   }
+  ],
+  "date": "2027-01-02"
+ },
+ "europe": {
+  "kicker": {
+   "nl": "Europa · Rekenkracht",
+   "en": "Europe · Computing power"
+  },
+  "title": {
+   "nl": "Duits cloudbedrijf IONOS doet niet mee aan AI-gigafabrieken: risico te groot",
+   "en": "German cloud company IONOS stays out of AI gigafactories: too much risk"
+  },
+  "text": {
+   "nl": "IONOS wilde samen met bouwbedrijf Hochtief meebieden op een van de grote Europese rekencentra voor AI, maar trekt zich terug. Het bedrijf zou jarenlang ruimte moeten vrijhouden voor de overheid, tegen een vaste prijs, zonder te weten hoeveel daarvan wordt gebruikt. De vijf biedingen die er wel zijn, gaan volgens de planning op 7 januari open. Er zijn hooguit drie grote locaties te verdelen. Nieuwe besluiten over de AI Act vonden we niet. Wel sluit op 8 januari de inspraak over het verbod op AI-naaktbeelden.",
+   "en": "IONOS planned to bid with construction company Hochtief for one of the large European computing centres for AI, but is pulling out. The company would have to reserve capacity for the public sector for years, at a fixed price, without knowing how much would be used. The five bids that were made are due to be opened on 7 January. At most three large sites are available. We found no new decisions on the AI Act. The consultation on the ban on AI-made nude images does close on 8 January."
+  },
+  "sources": [
+   {
+    "name": "IONOS (persbericht via TradingView)",
+    "url": "https://www.tradingview.com/news/eqs:290e5d9c1094b:0-ionos-continues-to-expand-its-own-ai-capacities-and-will-not-participate-in-the-eu-tender-for-ai-gigafactories/"
+   },
+   {
+    "name": "Tech Times (biedingen en planning)",
+    "url": "https://www.techtimes.com/articles/333232/20270101/eu-ai-gigafactory-bids-only-germany-signals-full-funding-match-bigger-second-phase.htm",
+    "official": false
+   },
+   {
+    "name": "Europese Commissie (inspraak tot 8 januari)",
+    "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+   }
+  ]
+ },
+ "figure": {
+  "value": {
+   "nl": "5.000+",
+   "en": "5,000+"
+  },
+  "text": {
+   "nl": "datalekken door cyberaanvallen zijn in 2026 gemeld in Nederland, ongeveer twee keer zoveel als de circa 2.500 in 2025. Het is een voorlopige schatting van de Autoriteit Persoonsgegevens. De precieze oorzaak is niet bekend, maar de toezichthouder denkt dat AI meespeelt, omdat het ingewikkelde aanvallen makkelijker maakt.",
+   "en": "data breaches caused by cyberattacks were reported in the Netherlands in 2026, about twice the roughly 2,500 in 2025. It is a provisional estimate by the Dutch Data Protection Authority. The exact cause is not known, but the regulator thinks AI plays a part because it makes complex attacks easier."
+  },
+  "sources": [
+   {
+    "name": "Business AM (cijfers van de AP)",
+    "url": "https://businessam.be/aantal-datalekken-door-cyberaanvallen-in-nederland-verdubbelde-in-2026-tot-meer-dan-5-000/",
+    "official": false
+   }
+  ]
+ },
+ "items": [
+  {
+   "section": "security",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Datalek · Sollicitanten",
+    "en": "Data breach · Job applicants"
+   },
+   "title": {
+    "nl": "Gesolliciteerd bij NS, Albert Heijn of de Efteling? Je gegevens zijn mogelijk gestolen",
+    "en": "Applied for a job at Dutch rail, Albert Heijn or Efteling? Your data may have been stolen"
+   },
+   "text": {
+    "nl": "Hackers kwamen binnen bij Ubeeo, een Rotterdams bedrijf waarmee ruim 250 organisaties hun sollicitaties verwerken. Het kan gaan om gegevens van tienduizenden mensen, zoals naam, adres en e-mailadres. Ook KVK, Erasmus MC, Odido en waterschappen zijn klant. De daders eisen losgeld en dreigen alles te publiceren. Organisaties lichten sollicitanten zelf in. Let extra op vreemde mails of telefoontjes over je sollicitatie.",
+    "en": "Hackers got into Ubeeo, a Rotterdam company that handles job applications for more than 250 organisations. It may involve data on tens of thousands of people, such as name, address and email address. The Chamber of Commerce (KVK), Erasmus MC hospital, Odido and water boards are also customers. The attackers demand a ransom and threaten to publish everything. Organisations are informing applicants themselves. Be extra alert to odd emails or calls about your application."
+   },
+   "status": {
+    "nl": "Inbraak bevestigd; Ubeeo onderzoekt nog wat er is meegenomen. Een rol van AI is niet gemeld",
+    "en": "Break-in confirmed; Ubeeo is still investigating what was taken. No role of AI has been reported"
+   },
+   "sources": [
+    {
+     "name": "DutchNews (omvang en losgeld)",
+     "url": "https://www.dutchnews.nl/2027/01/hackers-may-have-data-on-tens-of-thousands-of-job-applicants/",
+     "official": false
+    },
+    {
+     "name": "NL Times (getroffen organisaties)",
+     "url": "https://nltimes.nl/2027/01/01/shinyhunters-claims-recruitment-platform-hack-affecting-thousands-dutch-applicants",
+     "official": false
+    }
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "section": "security",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Privacy · Claude",
+    "en": "Privacy · Claude"
+   },
+   "title": {
+    "nl": "Anthropic stuurde 2,5 jaar lang titels van Claude-chats naar een ander bedrijf",
+    "en": "Anthropic sent titles of Claude chats to another company for two and a half years"
+   },
+   "text": {
+    "nl": "De titels gingen naar Sift, dat helpt om nepaccounts op te sporen. Een titel kan letterlijk stukken van je vraag bevatten. Bij sommige mensen ging ook de locatie van hun telefoon mee. Hele gesprekken zijn volgens Anthropic niet gedeeld. Het gebeurde per ongeluk en de gegevens worden gewist. Werk de app op je telefoon bij en start de computerapp opnieuw. Los hiervan klaagden twee klanten Anthropic aan over de verborgen apparaatcontrole van december.",
+    "en": "The titles went to Sift, which helps to detect fake accounts. A title can contain literal parts of your question. For some people the location of their phone was sent too. Anthropic says full conversations were not shared. It happened by accident and the data is being deleted. Update the app on your phone and restart the desktop app. Separately, two customers sued Anthropic over December's hidden device check."
+   },
+   "status": {
+    "nl": "Lek bevestigd door Anthropic; de rechtszaak is ingediend, een rechter heeft nog niets beslist",
+    "en": "Sharing confirmed by Anthropic; the lawsuit has been filed, no judge has ruled yet"
+   },
+   "sources": [
+    {
+     "name": "The Hacker News (gedeelde chattitels)",
+     "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+     "official": false
+    },
+    {
+     "name": "Digital Trends (rechtszaak)",
+     "url": "https://www.digitaltrends.com/computing/anthropic-claude-desktop-class-action-lawsuit/",
+     "official": false
+    }
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "section": "security",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Privacy · ChatGPT",
+    "en": "Privacy · ChatGPT"
+   },
+   "title": {
+    "nl": "ChatGPT-app stuurde code van programmeurs door, ook als ze dat hadden uitgezet",
+    "en": "ChatGPT app sent programmers' code to OpenAI, even when they had switched that off"
+   },
+   "text": {
+    "nl": "Wie de computerapp van ChatGPT aan een programmeerproject liet werken, stuurde na elke opdracht ongemerkt gewijzigde code mee naar OpenAI. Dat kwam door een fout in een update van juni. Ook wie het delen van gegevens had uitgezet, had er last van. OpenAI zegt dat de fout is hersteld en de code is gewist. Stond er een wachtwoord of sleutel in je code? Dan is het verstandig die te vervangen.",
+    "en": "Anyone who let the ChatGPT desktop app work on a programming project unknowingly sent changed code to OpenAI after every prompt. The cause was a bug in a June update. People who had switched off data sharing were affected too. OpenAI says the bug is fixed and the code has been deleted. Did your code contain a password or key? Then it is wise to replace it."
+   },
+   "status": {
+    "nl": "Bevestigd door OpenAI; hoeveel gebruikers het zijn, is niet bekendgemaakt",
+    "en": "Confirmed by OpenAI; the number of users has not been disclosed"
+   },
+   "sources": [
+    {
+     "name": "SiliconANGLE",
+     "url": "https://siliconangle.com/2026/12/31/chatgpt-desktop-bug-sent-users-code-to-openai-servers/",
+     "official": false
+    }
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "section": "security",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Cyberaanvallen · VS",
+    "en": "Cyberattacks · US"
+   },
+   "title": {
+    "nl": "Vijf Amerikaanse staten in noodtoestand na cyberaanvallen, werklozen wachten op uitkering",
+    "en": "Five US states declare emergencies after cyberattacks, jobless people wait for benefits"
+   },
+   "text": {
+    "nl": "Virginia is de vijfde staat in een maand die de noodtoestand uitroept, na Maryland, Missouri, Kansas en Wyoming. Aanvallers richten zich vaak op systemen voor werkloosheidsuitkeringen. Volgens persbureau AP zijn die in december in minstens 17 staten geraakt, waardoor duizenden mensen niet bij hun uitkering konden. Gouverneur Abigail Spanberger zegt dat AI de aanvallen sneller en groter maakt.",
+    "en": "Virginia is the fifth state in a month to declare an emergency, after Maryland, Missouri, Kansas and Wyoming. Attackers often target systems for unemployment benefits. News agency AP reports that these were hit in at least 17 states in December, leaving thousands of people unable to collect benefits. Governor Abigail Spanberger says AI makes the attacks faster and larger."
+   },
+   "status": {
+    "nl": "Noodtoestand bevestigd; er loopt een strafrechtelijk onderzoek",
+    "en": "Emergency confirmed; a criminal investigation is under way"
+   },
+   "sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
+     "official": false
+    }
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "section": "work",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Werk · Californië",
+    "en": "Work · California"
+   },
+   "title": {
+    "nl": "Ontslag door AI? In Californië moeten grote werkgevers dat nu zwart op wit zetten",
+    "en": "Laid off because of AI? Large employers in California must now put it in writing"
+   },
+   "text": {
+    "nl": "Californië verplicht werkgevers al om een massaontslag vooraf te melden. Sinds 1 januari moet daar ook in staan of AI of andere automatisering een belangrijke oorzaak is. De werkgever noemt dan hoeveel banen dat zijn, welk werk wordt overgenomen en door wat voor techniek. De staat gaat de cijfers elk kwartaal publiceren. Zo komt er voor het eerst officiële informatie over ontslagen door AI.",
+    "en": "California already requires employers to report mass layoffs in advance. Since 1 January the notice must also say whether AI or other automation is a major cause. The employer then states how many jobs are involved, which work is taken over and by what kind of technology. The state will publish the figures every quarter. That will provide official information on layoffs caused by AI."
+   },
+   "status": {
+    "nl": "Wet geldt sinds 1 januari 2027, alleen in Californië",
+    "en": "Law in force since 1 January 2027, in California only"
+   },
+   "sources": [
+    {
+     "name": "National Law Review (uitleg van de wet)",
+     "url": "https://natlawreview.com/article/california-amends-calwarn-act-require-ai-and-automation-disclosures-layoff-notices",
+     "official": false
+    }
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "section": "models",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Nieuw model · SpaceX",
+    "en": "New model · SpaceX"
+   },
+   "title": {
+    "nl": "SpaceX opent Grok 5 voor testers: op plek 4 in onafhankelijke ranglijst",
+    "en": "SpaceX opens Grok 5 to testers: number 4 in independent ranking"
+   },
+   "text": {
+    "nl": "Grok 5 is vooral bedoeld voor programmeren, techniek en kantoorwerk. Je kunt je aanmelden voor de test, maar wanneer iedereen erbij kan, is niet bekend. In de Intelligence Index van Artificial Analysis haalt het model 60 punten. Claude Opus 5.6 staat bovenaan met 65, gevolgd door Claude Fable 5.2 en GPT-6.3 Astra. De voorganger Grok 4.7 had volgens SpaceX 34 punten.",
+    "en": "Grok 5 is mainly intended for programming, engineering and office work. You can apply to join the test, but it is not known when everyone will get access. The model scores 60 points in the Artificial Analysis Intelligence Index. Claude Opus 5.6 leads with 65, followed by Claude Fable 5.2 and GPT-6.3 Astra. Its predecessor Grok 4.7 had 34 points, according to SpaceX."
+   },
+   "status": {
+    "nl": "Testversie sinds 31 december, op aanvraag; stand van de ranglijst op 2 januari",
+    "en": "Test version since 31 December, on request; ranking as of 2 January"
+   },
+   "sources": [
+    {
+     "name": "SpaceX (aankondiging Grok 5)",
+     "url": "https://spacexsi.com/news/grok-5"
+    },
+    {
+     "name": "Artificial Analysis (ranglijst)",
+     "url": "https://artificialanalysis.ai/leaderboards/models",
+     "official": false
+    },
+    {
+     "name": "AI Wereld (toegang in Nederland)",
+     "url": "https://aiwereld.nl/nieuws/grok-5-is-uit-in-beta-dit-kan-de-nieuwe-ai-van-spacex",
+     "official": false
+    }
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "section": "business",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Zakelijk · Gegevens",
+    "en": "Business · Data"
+   },
+   "title": {
+    "nl": "'Niets bewaren' geldt niet vanzelf voor nieuwste Claude: gegevens blijven 30 dagen staan",
+    "en": "'Zero retention' does not automatically cover the newest Claude: data is kept for 30 days"
+   },
+   "text": {
+    "nl": "Sommige bedrijven hebben met Anthropic afgesproken dat hun vragen en antwoorden niet worden bewaard. Voor Claude Opus 5.6 is 30 dagen bewaren nu toch de standaard, ook via de clouddiensten van Amazon, Google en Microsoft. Anthropic wil zo aanvallen opsporen die over veel vragen zijn verspreid. Bedrijven kunnen soms een uitzondering krijgen of Opus 5.5 blijven gebruiken. Voor de gewone Claude-apps verandert er niets.",
+    "en": "Some businesses have agreed with Anthropic that their questions and answers are not kept. For Claude Opus 5.6, keeping them for 30 days is now the default after all, including through the cloud services of Amazon, Google and Microsoft. Anthropic wants to detect attacks that are spread over many prompts. Businesses can sometimes get an exception or keep using Opus 5.5. Nothing changes for the regular Claude apps."
+   },
+   "status": {
+    "nl": "Beleid van Anthropic, beschreven door The Decoder; het bedrijf zegt niet met deze gegevens te trainen",
+    "en": "Anthropic policy, as described by The Decoder; the company says it does not train on this data"
+   },
+   "sources": [
+    {
+     "name": "The Decoder",
+     "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+     "official": false
+    }
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Beleid · China",
+    "en": "Policy · China"
+   },
+   "title": {
+    "nl": "Chinese AI-wet nu te lezen: auteursrecht geldt ook bij het trainen van AI",
+    "en": "China's AI bill is now public: copyright also applies to training AI"
+   },
+   "text": {
+    "nl": "Maandag meldden we dat China aan een brede AI-wet werkt. Nu staat de hele tekst online. Makers mogen gegevens gebruiken die ze op een legale manier hebben gekregen, maar voor boeken, muziek en ander werk blijft het auteursrecht gelden. Is niet duidelijk van wie een tekst of beeld uit AI is, dan krijgt de gebruiker de rechten. De hoogste boete is 10 miljoen yuan. Reageren kan tot en met 29 januari.",
+    "en": "On Monday we reported that China is working on a broad AI law. The full text is now online. Developers may use data they obtained lawfully, but copyright still applies to books, music and other works. If it is unclear who owns a text or image made by AI, the rights go to the user. The maximum fine is 10 million yuan. Comments are open through 29 January."
+   },
+   "status": {
+    "nl": "Wetsvoorstel; de tekst kan nog veranderen",
+    "en": "Bill; the text may still change"
+   },
+   "sources": [
+    {
+     "name": "China IP Law Update (uitleg per artikel)",
+     "url": "https://chinaiplawupdate.com/2026/12/chinas-draft-ai-law-and-intellectual-property-training-data-ai-output-and-open-questions/",
+     "official": false
+    }
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "section": "rules",
+   "impact": "medium",
+   "kicker": {
+    "nl": "Beleid · New York",
+    "en": "Policy · New York"
+   },
+   "title": {
+    "nl": "New York: makers van de krachtigste AI moeten ernstige incidenten binnen 72 uur melden",
+    "en": "New York: makers of the most powerful AI must report serious incidents within 72 hours"
+   },
+   "text": {
+    "nl": "Sinds 1 januari geldt in New York de RAISE Act. Die is er voor makers van de zwaarste AI-modellen die in de staat worden gebruikt. Zij moeten een ernstig veiligheidsincident binnen 72 uur melden. Is er direct gevaar voor mensenlevens, dan moet de politie of een andere hulpdienst het binnen 24 uur weten. De boete kan oplopen tot 1 miljoen dollar, en bij herhaling tot 3 miljoen.",
+    "en": "The RAISE Act has applied in New York since 1 January. It covers makers of the most powerful AI models used in the state. They must report a serious safety incident within 72 hours. If lives are in immediate danger, police or another public safety agency must be told within 24 hours. The fine can reach 1 million dollars, and 3 million for repeat violations."
+   },
+   "status": {
+    "nl": "Wet geldt sinds 1 januari 2027, alleen in de staat New York",
+    "en": "Law in force since 1 January 2027, in New York State only"
+   },
+   "sources": [
+    {
+     "name": "Wiley (uitleg van de wet)",
+     "url": "https://www.wiley.law/alert-New-York-Finalizes-RAISE-Act-for-Frontier-AI-Models-Law-Takes-Effect-January-1-2027",
+     "official": false
+    }
+   ],
+   "date": "2027-01-02"
+  },
+  {
+   "section": "business",
+   "impact": "low",
+   "kicker": {
+    "nl": "Games · Steam",
+    "en": "Games · Steam"
+   },
+   "title": {
+    "nl": "Bijna de helft van de nieuwe games op Steam meldt dat er AI in zit",
+    "en": "Nearly half of new games on Steam say they contain AI"
+   },
+   "text": {
+    "nl": "In 2026 verschenen ruim 36.000 games in de onlinewinkel Steam. Bij bijna 45 procent staat dat er AI is gebruikt, bijvoorbeeld voor beeld of stemmen. Een jaar eerder was dat 22 procent. Dat zegt niet hoeveel AI erin zit: één plaatje is al genoeg voor de melding. Andersom hoeven makers niet altijd te melden dat AI hielp bij het programmeren.",
+    "en": "More than 36,000 games appeared in the online store Steam in 2026. Nearly 45 percent state that AI was used, for example for images or voices. A year earlier it was 22 percent. That does not say how much AI is in them: a single picture is enough for the label. Conversely, makers do not always have to report that AI helped with the programming."
+   },
+   "status": {
+    "nl": "Telling van SteamDB op basis van wat makers zelf opgeven",
+    "en": "Count by SteamDB based on what makers declare themselves"
+   },
+   "sources": [
+    {
+     "name": "SteamDB (games met AI-melding)",
+     "url": "https://steamdb.info/stats/releases/?tagid=1368160",
+     "official": false
+    },
+    {
+     "name": "AI Wereld (vergelijking met 2025)",
+     "url": "https://aiwereld.nl/nieuws/steam-games-ai-vermelding-2026-verdubbeling-steamdb",
+     "official": false
+    }
+   ],
+   "date": "2027-01-02"
+  }
+ ],
+ "releases": {
+  "weekStart": "2026-12-26",
+  "list": [
+   {
+    "date": "2026-12-31",
+    "maker": "SpaceX",
+    "name": {
+     "nl": "Grok 5 (testversie)",
+     "en": "Grok 5 (beta)"
+    },
+    "text": {
+     "nl": "Model voor programmeren, techniek en kantoorwerk. Voor consumenten en bedrijven, voorlopig alleen op aanvraag. Staat op 4 in de Intelligence Index van Artificial Analysis.",
+     "en": "Model for programming, engineering and office work. For consumers and businesses, for now only on request. Number 4 in the Artificial Analysis Intelligence Index."
+    },
+    "sources": [
+     {
+      "name": "SpaceX (aankondiging)",
+      "url": "https://spacexsi.com/news/grok-5"
+     },
+     {
+      "name": "Artificial Analysis (ranglijst)",
+      "url": "https://artificialanalysis.ai/leaderboards/models",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-31",
+    "maker": "River AI",
+    "name": {
+     "nl": "River-1-Base",
+     "en": "River-1-Base"
+    },
+    "text": {
+     "nl": "Zeer groot open basismodel voor tekst en code, dat bedrijven zelf verder kunnen trainen. Geen kant-en-klare chatbot. Voor ontwikkelaars met zware servers; ook zakelijk gebruik mag.",
+     "en": "Very large open base model for text and code that businesses can train further themselves. Not a ready-made chatbot. For developers with heavy-duty servers; business use is allowed."
+    },
+    "sources": [
+     {
+      "name": "River AI (aankondiging)",
+      "url": "https://river.ai/river-1-base"
+     },
+     {
+      "name": "River AI (Hugging Face)",
+      "url": "https://huggingface.co/riverai-org/River-1-Base"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-30",
+    "maker": "Alibaba",
+    "name": {
+     "nl": "Qwen-Audio-4",
+     "en": "Qwen-Audio-4"
+    },
+    "text": {
+     "nl": "Spraakmodellen die live praten, tekst voorlezen en gesprekken uitschrijven. Voor ontwikkelaars, via de API van Alibaba. De voorleesversie staat op 1 in de ranglijst voor spraak van Artificial Analysis.",
+     "en": "Speech models that talk live, read text aloud and transcribe conversations. For developers, through Alibaba's API. The text-to-speech version is number 1 in the Artificial Analysis speech leaderboard."
+    },
+    "sources": [
+     {
+      "name": "AI Wereld",
+      "url": "https://aiwereld.nl/nieuws/goedemorgen-ai-31-december-2026-copilot-chats",
+      "official": false
+     },
+     {
+      "name": "Artificial Analysis (ranglijst spraak)",
+      "url": "https://artificialanalysis.ai/text-to-speech/leaderboard",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-30",
+    "maker": "Alibaba",
+    "name": {
+     "nl": "Qwen-Image-3.5",
+     "en": "Qwen-Image-3.5"
+    },
+    "text": {
+     "nl": "Maakt en bewerkt afbeeldingen, ook met een doorzichtige achtergrond en met maximaal tien voorbeeldbeelden. Voor ontwikkelaars, alleen via de API van Alibaba.",
+     "en": "Creates and edits images, including with a transparent background and up to ten reference images. For developers, only through Alibaba's API."
+    },
+    "sources": [
+     {
+      "name": "Qwen Cloud (changelog)",
+      "url": "https://docs.qwencloud.com/changelog/models"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-29",
+    "maker": "OpenBMB",
+    "name": {
+     "nl": "MiniCPM-o 5.5",
+     "en": "MiniCPM-o 5.5"
+    },
+    "text": {
+     "nl": "Open model dat live meekijkt en meeluistert terwijl het praat en taken uitvoert, in het Engels en Chinees. Voor ontwikkelaars, gratis te downloaden met een vrije Apache-licentie; draait volgens de maker ook op een iPad met M4-chip.",
+     "en": "Open model that watches and listens live while it talks and carries out tasks, in English and Chinese. For developers, free to download under a permissive Apache licence; the maker says it also runs on an iPad with an M4 chip."
+    },
+    "sources": [
+     {
+      "name": "OpenBMB (Hugging Face)",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+     },
+     {
+      "name": "OpenBMB (GitHub)",
+      "url": "https://github.com/OpenBMB/MiniCPM-o/blob/main/README.md"
+     }
+    ]
+   },
+   {
+    "date": "2026-12-28",
+    "maker": "Sand AI",
+    "name": {
+     "nl": "MAGI-2",
+     "en": "MAGI-2"
+    },
+    "text": {
+     "nl": "Model dat video met bijpassend geluid maakt. Te downloaden voor onderzoekers en hobbyisten met zeer zware computers; voor zakelijk gebruik is een aparte licentie nodig.",
+     "en": "Model that makes video with matching sound. Available to download for researchers and hobbyists with very powerful computers; business use requires a separate licence."
+    },
+    "sources": [
+     {
+      "name": "Sand AI (Hugging Face)",
+      "url": "https://huggingface.co/sand-ai/MAGI-2"
+     },
+     {
+      "name": "AI.info",
+      "url": "https://ai.info/news/sand-ai-magi-2-open-weights-release",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-28",
+    "maker": "OpenAI",
+    "name": {
+     "nl": "Live voorbeeld van iPhone- en iPad-apps in Codex Cloud",
+     "en": "Live iPhone and iPad app previews in Codex Cloud"
+    },
+    "text": {
+     "nl": "Toont een app die je laat bouwen meteen als werkend voorbeeld in de browser. Voor ChatGPT Plus, Pro en Business met toegang tot Codex Cloud.",
+     "en": "Shows an app you have built as a working preview in the browser. For ChatGPT Plus, Pro and Business with access to Codex Cloud."
+    },
+    "sources": [
+     {
+      "name": "9to5Mac",
+      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "official": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-26",
+    "maker": "Ant Group",
+    "name": {
+     "nl": "Ling-3.3-flash",
+     "en": "Ling-3.3-flash"
+    },
+    "text": {
+     "nl": "Open model dat tekst, beeld en video begrijpt, met een contextvenster van 1 miljoen tokens en een vrije MIT-licentie. Voor ontwikkelaars en bedrijven met zware servers.",
+     "en": "Open model that understands text, images and video, with a context window of 1 million tokens and a permissive MIT licence. For developers and businesses with heavy-duty servers."
+    },
+    "sources": [
+     {
+      "name": "Ant Group (Hugging Face)",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+     },
+     {
+      "name": "Pandaily",
+      "url": "https://pandaily.com/ant-group-inclusionai-ling-3-3-flash-multimodal-moe-open-source",
+      "official": false
+     }
+    ]
+   }
+  ]
+ },
+ "term": {
+  "nr": 1,
+  "name": {
+   "nl": "Taalmodel (LLM)",
+   "en": "Language model (LLM)"
+  },
+  "what": {
+   "nl": "Het rekenprogramma achter chatbots als ChatGPT, Claude en Gemini. LLM staat voor large language model, een groot taalmodel.",
+   "en": "The program behind chatbots such as ChatGPT, Claude and Gemini. LLM stands for large language model."
+  },
+  "how": {
+   "nl": "Het model heeft enorme hoeveelheden tekst verwerkt en daaruit patronen geleerd. Bij elke vraag voorspelt het stukje voor stukje welke tekst het best volgt. Het zoekt dus niet vanzelf iets op in een database.",
+   "en": "The model has processed huge amounts of text and learned patterns from it. For every question it predicts, piece by piece, which text fits best. So it does not automatically look things up in a database."
+  },
+  "example": {
+   "nl": "Begin met 'De hoofdstad van Frankrijk is' en het model vult 'Parijs' aan, omdat die combinatie heel vaak voorkomt.",
+   "en": "Start with 'The capital of France is' and the model adds 'Paris', because that combination is very common."
+  },
+  "sources": [
+   {
+    "name": "Anthropic (begrippenlijst)",
+    "url": "https://platform.claude.com/docs/en/about-claude/glossary"
+   }
+  ]
+ },
+ "agenda": [
+  {
+   "date": "2027-01-08",
+   "text": {
+    "nl": "Laatste dag om bij de EU te reageren op de uitleg van het verbod op AI-naaktbeelden.",
+    "en": "Last day to respond to the EU's guidance on the ban on AI-made nude images."
+   },
+   "sources": [
+    {
+     "name": "Europese Commissie",
+     "url": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "text": {
+    "nl": "Laatste dag om te reageren op de vragenlijst waarmee gebruikers van AI met een hoog risico nagaan wat die doet met grondrechten.",
+    "en": "Last day to respond to the questionnaire that helps users of high-risk AI check its effect on fundamental rights."
+   },
+   "sources": [
+    {
+     "name": "Europese Commissie",
+     "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "text": {
+    "nl": "Laatste dag om je AI aan te melden voor de Nederlandse proeftuin met toezichthouders.",
+    "en": "Last day to apply with your AI for the Dutch sandbox with regulators."
+   },
+   "sources": [
+    {
+     "name": "DARS",
+     "url": "https://dars.rdi.nl/over-dars/aanmelden-dars"
+    }
+   ]
+  },
+  {
+   "date": "2027-08-02",
+   "text": {
+    "nl": "Elk EU-land moet een proeftuin voor AI hebben.",
+    "en": "Every EU country must have an AI sandbox."
+   },
+   "sources": [
+    {
+     "name": "Europese Commissie",
+     "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act"
+    }
+   ]
+  },
+  {
+   "date": "2027-12-02",
+   "text": {
+    "nl": "De EU-regels voor AI met een hoog risico gaan gelden, bijvoorbeeld bij werving, onderwijs en kredieten.",
+    "en": "The EU rules for high-risk AI start to apply, for example in recruitment, education and lending."
+   },
+   "sources": [
+    {
+     "name": "Raad van de EU",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/06/29/artificial-intelligence-council-gives-final-green-light-to-simplify-and-streamline-rules/"
+    }
+   ]
+  },
+  {
+   "date": "2027-12-11",
+   "text": {
+    "nl": "De Europese cyberwet CRA geldt volledig: apps, software en slimme apparaten moeten aan veiligheidseisen voldoen.",
+    "en": "The EU's Cyber Resilience Act applies in full: apps, software and smart devices must meet security requirements."
+   },
+   "sources": [
+    {
+     "name": "Europese Commissie",
+     "url": "https://digital-strategy.ec.europa.eu/en/policies/cyber-resilience-act"
+    }
+   ]
+  }
+ ],
+ "prices": {
+  "list": [
+   {
+    "date": "2027-01-01",
+    "maker": "Google",
+    "change": "up",
+    "name": {
+     "nl": "Gemini 3.6 en 3.8 Flash voor ontwikkelaars",
+     "en": "Gemini 3.6 and 3.8 Flash for developers"
+    },
+    "text": {
+     "nl": "De introductieprijs stopt. Een miljoen tokens invoer gaat van 0,75 naar 1,50 dollar, uitvoer van 3,75 naar 7,50 dollar. Dit geldt voor de API, niet voor een abonnement op de Gemini-app.",
+     "en": "The introductory price ends. A million input tokens goes from $0.75 to $1.50, output from $3.75 to $7.50. This applies to the API, not to a Gemini app subscription."
+    },
+    "sources": [
+     {
+      "name": "Google (prijslijst)",
+      "url": "https://aistudio.google.com/docs/pricing"
+     }
+    ]
+   },
+   {
+    "date": "2027-01-01",
+    "maker": "Microsoft",
+    "change": "up",
+    "name": {
+     "nl": "Copilot-tegoed voor bedrijven",
+     "en": "Copilot credits for businesses"
+    },
+    "text": {
+     "nl": "Een pakket van 25.000 Copilot Credits gaat van 200 naar 250 dollar per maand.",
+     "en": "A pack of 25,000 Copilot Credits goes from $200 to $250 a month."
+    },
+    "sources": [
+     {
+      "name": "ITAM Review",
+      "url": "https://itassetmanagement.net/itam-news/microsoft-raises-copilot-credit-packs-to-250-and-limits-pre-purchase-plans-to-ea/"
+     }
+    ]
+   }
+  ]
+ },
+ "top5": [
+  {
+   "date": "2026-12-28",
+   "title": {
+    "nl": "Trump tekent de chipwet niet, maar laat hem wel doorgaan: ASML krijgt ermee te maken",
+    "en": "Trump won't sign the chip law but lets it go ahead, with consequences for ASML"
+   },
+   "text": {
+    "nl": "De Amerikaanse president noemde de wet schadelijk, maar hield hem niet tegen.",
+    "en": "The US president called the law damaging but did not stop it."
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "title": {
+    "nl": "PaperCut dicht zeven lekken na aanvallen op printservers: installeer de update nu",
+    "en": "PaperCut fixes seven flaws after attacks on print servers: install the update now"
+   },
+   "text": {
+    "nl": "Beheerders moesten niet alleen updaten, maar ook nagaan of er al iemand binnen was.",
+    "en": "Administrators had to update and also check whether someone had already got in."
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "title": {
+    "nl": "Google bevestigt: hacker stal code van twee Gemini-modellen",
+    "en": "Google confirms: hacker stole code of two Gemini models"
+   },
+   "text": {
+    "nl": "De aanvaller kwam met Kerst binnen in een testomgeving.",
+    "en": "The attacker got into a test environment over Christmas."
+   }
+  },
+  {
+   "date": "2026-12-30",
+   "title": {
+    "nl": "Almelo liet Copilot bepalen wat een inwoner nodig had: één bord, één mes. Rechter haalt er een streep door",
+    "en": "Dutch town let Copilot decide what a resident needed: one plate, one knife. Judge throws it out"
+   },
+   "text": {
+    "nl": "De gemeente moet met de inwoner praten en opnieuw beslissen.",
+    "en": "The municipality must talk to the resident and decide again."
+   }
+  },
+  {
+   "date": "2027-01-02",
+   "title": {
+    "nl": "Rabobank beperkt spaarrekeningen om cyberdreiging, ruim 200 Italiaanse banken offline tot maandag",
+    "en": "Rabobank restricts savings accounts over cyber threat, more than 200 Italian banks offline until Monday"
+   },
+   "text": {
+    "nl": "De onrust rond banken hield de hele week aan, in Nederland en daarbuiten.",
+    "en": "The unrest around banks lasted all week, in the Netherlands and beyond."
+   }
+  }
+ ],
+ "linkedin": {
+  "nl": "Goede voornemens voor 2027: meer sparen. Bij Rabobank kun je daar alleen even geen nieuwe rekening voor openen, uit voorzorg vanwege cyberdreiging. In Italië zijn ruim 200 banken zelfs tot maandag niet online bereikbaar. Bij je spaargeld kun je bij Rabobank gelukkig wel gewoon.\n\nOok in De AI Courant van vandaag:\n• Gesolliciteerd bij NS, Albert Heijn of de Efteling? Je gegevens zijn mogelijk gestolen\n• Anthropic stuurde 2,5 jaar lang titels van Claude-chats naar een ander bedrijf\n• Ontslag door AI? In Californië moeten grote werkgevers dat nu zwart op wit zetten\n• SpaceX opent Grok 5 voor testers: op plek 4 in onafhankelijke ranglijst\n\nHet laatste AI-nieuws lees je dagelijks op De AI Courant:\nhttps://www.ai-courant.nl/?d=2027-01-02&utm_source=linkedin\n\n#AI #cybersecurity #banken",
+  "en": "New Year's resolution for 2027: save more. At Dutch bank Rabobank you just cannot open a new account for it right now, as a precaution against cyber threats. In Italy more than 200 banks are even offline until Monday. Fortunately, Rabobank customers can still get to their savings as usual.\n\nAlso in today's AI Courant:\n• Applied for a job at Dutch rail, Albert Heijn or Efteling? Your data may have been stolen\n• Anthropic sent titles of Claude chats to another company for two and a half years\n• Laid off because of AI? Large employers in California must now put it in writing\n• SpaceX opens Grok 5 to testers: number 4 in independent ranking\n\nRead the latest AI news every day in The AI Courant:\nhttps://www.ai-courant.nl/?d=2027-01-02&lang=en&utm_source=linkedin\n\n#AI #cybersecurity #banking"
+ }
+}
